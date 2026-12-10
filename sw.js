@@ -1,2 +1,42 @@
+﻿
 importScripts('./station-icons.js');
-const CACHE='ceska-radia-1.7.0';const ASSETS=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./station-icons.js',...Object.values(stationIcons)];self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('ceska-radia-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||new URL(r.url).origin!==self.location.origin||r.destination==='audio'||r.headers.has('range'))return;const url=new URL(r.url);if(r.mode==='navigate'){e.respondWith(fetch(r).catch(()=>caches.match('./index.html')));return}if(!ASSETS.some(p=>new URL(p,self.registration.scope).href===url.href))return;e.respondWith(caches.match(r).then(v=>v||fetch(r)));});
+
+const CACHE = 'ceska-radia-1.8.0';
+const path = name => new URL(name, self.registration.scope).href;
+const shell = ['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./station-icons.js','./station-artwork.json',...Object.values(stationIcons)];
+const shellUrls = new Set(shell.map(path));
+const newArtwork = path('./assets/station-icons/');
+const artworkManifest = path('./station-artwork.json');
+
+self.addEventListener('install', event => {
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(shell)).then(() => self.skipWaiting()));
+});
+self.addEventListener('activate', event => {
+  event.waitUntil(caches.keys().then(keys => Promise.all(
+    keys.filter(key => key.startsWith('ceska-radia-') && key !== CACHE).map(key => caches.delete(key))
+  )).then(() => self.clients.claim()));
+});
+async function fetchAndRemember(request) {
+  const response = await fetch(request);
+  if (response.ok) {
+    const cache = await caches.open(CACHE);
+    await cache.put(request, response.clone());
+  }
+  return response;
+}
+self.addEventListener('fetch', event => {
+  const request = event.request;
+  if (request.method !== 'GET' || new URL(request.url).origin !== self.location.origin ||
+      request.destination === 'audio' || request.headers.has('range')) return;
+
+  if (request.mode === 'navigate') {
+    event.respondWith(fetch(request).catch(() => caches.match(path('./index.html'))));
+  } else if (request.url === artworkManifest) {
+    event.respondWith(fetchAndRemember(request).catch(() => caches.match(request)));
+  } else if (request.url.startsWith(newArtwork)) {
+    event.respondWith(caches.match(request).then(cached => cached || fetchAndRemember(request)));
+  } else if (shellUrls.has(request.url)) {
+    event.respondWith(caches.match(request).then(cached => cached || fetch(request)));
+  }
+});
+

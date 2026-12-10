@@ -1,0 +1,174 @@
+{
+  "styles": {
+    "chrom": "Chrom",
+    "neon": "Neonový",
+    "classic3d": "Klasický 3D",
+    "spatial3d": "Prostorové 3D"
+  },
+  "stations": {
+    "evropa 2": {
+      "name": "Evropa 2",
+      "icons": {
+        "chrom": "assets/station-icons/chrom-evropa2.webp",
+        "neon": "assets/station-icons/neon-evropa2.webp",
+        "classic3d": "assets/station-icons/classic3d-evropa2.webp",
+        "spatial3d": "assets/station-icons/spatial3d-evropa2.webp"
+      }
+    },
+    "frekvence 1": {
+      "name": "Frekvence 1",
+      "icons": {
+        "chrom": "assets/station-icons/chrom-frekvence1.webp",
+        "neon": "assets/station-icons/neon-frekvence1.webp",
+        "classic3d": "assets/station-icons/classic3d-frekvence1.webp",
+        "spatial3d": "assets/station-icons/spatial3d-frekvence1.webp"
+      }
+    },
+    "radio kiss": {
+      "name": "Rádio Kiss",
+      "icons": {
+        "chrom": "assets/station-icons/chrom-kiss.webp",
+        "neon": "assets/station-icons/neon-kiss.webp",
+        "classic3d": "assets/station-icons/classic3d-kiss.webp",
+        "spatial3d": "assets/station-icons/spatial3d-kiss.webp"
+      }
+    },
+    "radio impuls": {
+      "name": "Rádio Impuls",
+      "icons": {
+        "chrom": "assets/station-icons/chrom-impuls.webp",
+        "neon": "assets/station-icons/neon-impuls.webp",
+        "classic3d": "assets/station-icons/classic3d-impuls.webp",
+        "spatial3d": "assets/station-icons/spatial3d-impuls.webp"
+      }
+    },
+    "radio blanik": {
+      "name": "Rádio Blaník",
+      "icons": {
+        "chrom": "assets/station-icons/chrom-blanik.webp",
+        "neon": "assets/station-icons/neon-blanik.webp",
+        "classic3d": "assets/station-icons/classic3d-blanik.webp",
+        "spatial3d": "assets/station-icons/spatial3d-blanik.webp"
+      }
+    },
+    "hitradio orion": {
+      "name": "Hitrádio Orion",
+      "icons": {
+        "chrom": "assets/station-icons/chrom-orion.webp",
+        "neon": "assets/station-icons/neon-orion.webp",
+        "spatial3d": "assets/station-icons/spatial3d-orion.webp"
+      }
+    },
+    "fajn radio": {
+      "name": "Fajn Rádio",
+      "icons": {
+        "chrom": "assets/station-icons/chrom-fajn.webp",
+        "neon": "assets/station-icons/neon-fajn.webp",
+        "spatial3d": "assets/station-icons/spatial3d-fajn.webp"
+      }
+    },
+    "radio cas rock": {
+      "name": "Rádio Čas Rock",
+      "icons": {
+        "chrom": "assets/station-icons/chrom-casrock.webp",
+        "neon": "assets/station-icons/neon-casrock.webp",
+        "spatial3d": "assets/station-icons/spatial3d-casrock.webp"
+      }
+    },
+    "radio beat": {
+      "name": "Radio Beat",
+      "icons": {
+        "chrom": "assets/station-icons/chrom-beat.webp",
+        "neon": "assets/station-icons/neon-beat.webp",
+        "spatial3d": "assets/station-icons/spatial3d-beat.webp"
+      }
+    },
+    "country radio": {
+      "name": "Country Radio",
+      "icons": {
+        "chrom": "assets/station-icons/chrom-country.webp",
+        "neon": "assets/station-icons/neon-country.webp",
+        "classic3d": "assets/station-icons/classic3d-country.webp",
+        "spatial3d": "assets/station-icons/spatial3d-country.webp"
+      }
+    },
+    "cro radiozurnal": {
+      "name": "ČRo Radiožurnál",
+      "icons": {
+        "chrom": "assets/station-icons/chrom-radiozurnal.webp",
+        "classic3d": "assets/station-icons/classic3d-radiozurnal.webp",
+        "spatial3d": "assets/station-icons/spatial3d-radiozurnal.webp"
+      }
+    },
+    "cro dvojka": {
+      "name": "ČRo Dvojka",
+      "icons": {
+        "chrom": "assets/station-icons/chrom-dvojka.webp",
+        "spatial3d": "assets/station-icons/spatial3d-dvojka.webp"
+      }
+    },
+    "cro ostrava": {
+      "name": "ČRo Ostrava",
+      "icons": {
+        "chrom": "assets/station-icons/chrom-ostrava.webp",
+        "spatial3d": "assets/station-icons/spatial3d-ostrava.webp"
+      }
+    },
+    "radio cas": {
+      "name": "Rádio Čas",
+      "icons": {
+        "chrom": "assets/station-icons/chrom-cas.webp",
+        "neon": "assets/station-icons/neon-cas.webp",
+        "spatial3d": "assets/station-icons/spatial3d-cas.webp"
+      }
+    },
+    "radio spin": {
+      "name": "Rádio Spin",
+      "icons": {
+        "spatial3d": "assets/station-icons/spatial3d-spin.webp"
+      }
+    },
+    "hitradio zlin": {
+      "name": "Rádio Zlín",
+      "icons": {
+        "spatial3d": "assets/station-icons/spatial3d-zlin.webp"
+      }
+    },
+    "hitradio vysocina": {
+      "name": "Rádio Vysočina",
+      "icons": {
+        "spatial3d": "assets/station-icons/spatial3d-vysocina.webp"
+      }
+    },
+    "radio jih": {
+      "name": "Rádio Jih",
+      "icons": {
+        "spatial3d": "assets/station-icons/spatial3d-jih.webp"
+      }
+    },
+    "rock radio": {
+      "name": "Rock Radio",
+      "icons": {
+        "spatial3d": "assets/station-icons/spatial3d-rockradio.webp"
+      }
+    },
+    "cro vltava": {
+      "name": "ČRo Vltava",
+      "icons": {
+        "spatial3d": "assets/station-icons/spatial3d-vltava.webp"
+      }
+    },
+    "cro plus": {
+      "name": "ČRo Plus",
+      "icons": {
+        "spatial3d": "assets/station-icons/spatial3d-plus.webp"
+      }
+    },
+    "cro d-dur": {
+      "name": "ČRo D-Dur",
+      "icons": {
+        "spatial3d": "assets/station-icons/spatial3d-ddur.webp"
+      }
+    }
+  }
+}

@@ -62,3 +62,17 @@ Streamy a loga poskytují externí zdroje, jejich dostupnost se může měnit.
 - Zvýraznění aktuálně hrající stanice se objeví při živém přehrávání. Pořadí oblíbených a uložené stanice používají stejné klíče.
 - Rádio Čas je ve vestavěném seznamu samostatně. Rádio Čas Rock používá ověřený náhradní stream po chybě 404 na původní adrese. Oba streamy při kontrole vracely HTTP 200 s audio/mpeg a samostatnými názvy stanic v hlavičkách Icecast.
 - Testy ověřily 14 předvoleb, odlišné klíče, ikony a streamy obou stanic Čas, uložení pořadí oblíbených, návrat připojení a zpracování metadat. Všech 11 PNG má 512 × 512 px a shodný obsah s balíčkem. Instalace na fyzickém telefonu a tabletu nebyla součástí ověření.
+
+## Verze 1.8.0
+
+- Nastavení odděluje **Pozadí** a **Styl ikon**. Chrom, Neonový, Klasický 3D a Prostorové 3D mají živý náhled zvolené stanice. Styl se ukládá v prohlížeči a změna znovu nenavazuje stream.
+- Použito 54 dodaných ikon v průhledném WebP (512 × 512 px, celkem přibližně 3,4 MB). Základní pokrytí je Chrom 14/14, Neonový 11/14, Klasický 3D 7/14 a Prostorové 3D 14/14. Prostorové 3D má také všech osm rozšíření. Náhrady používají grafiku téže stanice a v náhledu jsou označené.
+- Katalog obsahuje ověřené volitelné stanice Rádio Spin, Hitrádio Zlín, Hitrádio Vysočina, Rádio Jih, Rock Radio, ČRo Vltava, ČRo Plus a ČRo D-Dur. Základních předvoleb zůstává 14.
+- Prstenec obklopuje hlavní ikonu. Tvoří ho dvě kružnice, radiální spektrum, záře a jemné částice. Při dostupné analýze reaguje na frekvence zvuku. Při přímém přehrávání běží klidný dekorativní pohyb. Pozastavení, skrytá karta a omezení pohybu plynulou animaci vypínají.
+- Ověřeno stažení zvukových dat z HTTPS streamů osmi volitelných stanic. Kontrola JavaScriptu a regresní simulace oblíbených, návratu připojení a metadat prošly. Výkon na fyzickém telefonu nebyl měřen.
+
+### Doplnění ikon
+
+Přidejte průhledný soubor WebP nebo PNG do assets/station-icons a jeho relativní cestu pod zvolený styl u stanice v station-artwork.json. Klíče stanic zůstávají stejné jako při ukládání oblíbených. Pro nové obrázky použijte unikátní název souboru, aby je dříve nainstalovaná aplikace načetla bez staré cache. Programový kód se kvůli doplnění ikon měnit nemusí.
+
+V místním prohlížeči byl ověřen přechod z Chromu na Neonový styl během živého vysílání Evropy 2. Pozadí i přehrávání zůstaly aktivní. Rozložení prstence a ovládání se vešlo do emulace 390 × 844, 844 × 390 a 1024 × 768 bez svislého posuvu.
