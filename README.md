@@ -55,3 +55,10 @@ Streamy a loga poskytují externí zdroje, jejich dostupnost se může měnit.
 - Evropa 2 a Frekvence 1 používají aktuální titul a interpreta z rozhraní Active Radio. U ostatních stanic se používají dostupná metadata Icecast a ICY.
 - Rozložení se přizpůsobuje šířce, výšce a orientaci displeje. Nabídka Instalace popisuje postup pro počítač, Android, iPhone a iPad.
 - Kontroly syntaxe přehrávače a service workeru a simulace oblíbených, návratu připojení a metadat prošly. Aktuální skladbu jsme ověřili v odpovědích rozhraní obou stanic. Instalace na fyzickém telefonu a tabletu nebyla součástí tohoto ověření.
+
+## Změny ve verzi 1.7.0
+
+- Hlavní přehrávač, seznam a oblíbené používají 11 schválených 3D ikon. Obrázky 512 × 512 px jsou uložené v assets/stations a zahrnuté do mezipaměti PWA. Pro ostatní stanice se používá dostupné logo nebo typografická dlaždice.
+- Zvýraznění aktuálně hrající stanice se objeví při živém přehrávání. Pořadí oblíbených a uložené stanice používají stejné klíče.
+- Rádio Čas je ve vestavěném seznamu samostatně. Rádio Čas Rock používá ověřený náhradní stream po chybě 404 na původní adrese. Oba streamy při kontrole vracely HTTP 200 s audio/mpeg a samostatnými názvy stanic v hlavičkách Icecast.
+- Testy ověřily 14 předvoleb, odlišné klíče, ikony a streamy obou stanic Čas, uložení pořadí oblíbených, návrat připojení a zpracování metadat. Všech 11 PNG má 512 × 512 px a shodný obsah s balíčkem. Instalace na fyzickém telefonu a tabletu nebyla součástí ověření.
