@@ -1,0 +1,35 @@
+﻿# Rádio
+
+Česká internetová rádia jako instalovatelná webová aplikace. [Otevřít přehrávač](https://mbiolek.github.io/radio/).
+
+## Použití
+
+- Vyberte stanici a spusťte poslech. Srdíčko přidá ikonu stanice do spodní lišty.
+- Android a tablet s Chrome používají nabídku **Instalovat aplikaci**. Na iPhonu nebo iPadu použijte v Safari **Sdílet → Přidat na plochu**.
+- V nastavení **Auto a zvuk** lze nastavit kvalitu, náhradní streamy a udržení rozsvíceného displeje. Zámek displeje vyžaduje HTTPS a podporu v popředí.
+- Interpret a skladba se zobrazí, pokud je stream poskytne přes Icecast nebo ICY a prohlížeč k nim získá přístup. Sloupce jsou dekorativní animace.
+
+## Vývoj
+
+Statické soubory v kořeni, bez závislostí a sestavování. Pro úplný lokální provoz použijte HTTP server na localhostu. GitHub Pages používají větev main a kořen repozitáře. Při změně souborů aplikace zvyšte verzi mezipaměti v sw.js. Service worker ukládá prostředí aplikace, živý zvuk vyžaduje internet.
+
+## Změny ve verzi 1.4.1
+
+- Nahrazeny dvě nefunkční adresy Rádia Impuls adresou z oficiálního přehrávače. Staré adresy se odfiltrují i z uloženého katalogu.
+- Oblíbené stanice se zobrazují jako ikony při běžném poslechu. Tlačítka pro přístup k seznamům zůstávají dostupná a lišta se na nízkých displejích zmenší.
+- Po návratu připojení se znovu zkouší první stream podle nastavené kvality. Přepnutí stanice zastaví animaci před navázáním nového přehrávání.
+- Zpřesněno zpracování metadat, obnovení po vadné uložené hodnotě oblíbených a aktualizace mezipaměti PWA.
+- Základ vzhledu, barevné motivy a instalační ikony pocházejí z dodané verze 1.4.
+
+## Testy 10. prosince 2026
+
+| Kontrola | Výsledek |
+| --- | --- |
+| Integrita vstupního ZIP | SHA-256 odpovídá metadatům Google Disku. |
+| 25 původních streamů | 23 odpovědí 200 se zvukovými daty, dvě adresy Impulsu vracely 404. |
+| Nová adresa Impulsu | HTTP 200, audio/mpeg, přes 180 kB za osm sekund. |
+| JavaScript | Syntaktická kontrola skriptu přehrávače a service workeru prošla. |
+| Simulace v Node.js | Prošlo načtení 13 předvoleb, oprava poškozených oblíbených, spodní lišta, volba streamu Impuls, přechod offline/online, skladba a interpret a pozastavení. |
+| Mobil a tablet | Fyzické zařízení nebylo součástí tohoto ověření. Je třeba ověřit instalaci v Safari/Chrome a chování zámku displeje při změně aplikace. |
+
+Streamy a loga poskytují externí zdroje, jejich dostupnost se může měnit.
