@@ -47,3 +47,11 @@ Streamy a loga poskytují externí zdroje, jejich dostupnost se může měnit.
 - Ozubené kolečko obsahuje záložky Pozadí a Rádia. V Rádiích lze otevřít vlastní seznam, přidávat stanice a tlačítky Dříve a Později měnit pořadí oblíbených. Pořadí se ukládá v prohlížeči.
 - Loga v přehrávači, seznamu i oblíbených mají prostorové dlaždice. Barevná dlaždice s názvem se používá také jako náhrada nedostupného loga.
 - Kontrola syntaxe a simulace v Node.js ověřily skrytí prázdné spodní lišty, posun oblíbených v obou směrech, uložení pořadí, volbu streamu, výpadek a metadata.
+
+## Změny ve verzi 1.6.0
+
+- Světlé keramické ikony používají typografické značky stanic. Klíče stanic a oblíbené zůstávají kompatibilní se staršími verzemi.
+- Pulzující prstenec využívá frekvence skutečného zvuku u podporovaných streamů. Při nepovolené analýze se přehrává přímý stream a prstenec zůstává klidný.
+- Evropa 2 a Frekvence 1 používají aktuální titul a interpreta z rozhraní Active Radio. U ostatních stanic se používají dostupná metadata Icecast a ICY.
+- Rozložení se přizpůsobuje šířce, výšce a orientaci displeje. Nabídka Instalace popisuje postup pro počítač, Android, iPhone a iPad.
+- Kontroly syntaxe přehrávače a service workeru a simulace oblíbených, návratu připojení a metadat prošly. Aktuální skladbu jsme ověřili v odpovědích rozhraní obou stanic. Instalace na fyzickém telefonu a tabletu nebyla součástí tohoto ověření.
