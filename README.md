@@ -40,3 +40,10 @@ Streamy a loga poskytují externí zdroje, jejich dostupnost se může měnit.
 - GitHub Pages vrátily HTTP 200 pro přehrávač, manifest, service worker a obě ikony. Kontrolní součet nasazeného HTML odpovídal ověřenému souboru.
 - V Chrome se Evropa 2 připojila k živému MP3 streamu (128 kb/s). Po přidání mezi oblíbené se její ikona zobrazila ve spodní liště.
 - [První běh GitHub Pages](https://github.com/mbiolek/radio/actions/runs/48606060729)
+
+## Změny ve verzi 1.5.0
+
+- Spodní navigaci nahrazují samotné ikony oblíbených stanic. Delší řada se posouvá vodorovně.
+- Ozubené kolečko obsahuje záložky Pozadí a Rádia. V Rádiích lze otevřít vlastní seznam, přidávat stanice a tlačítky Dříve a Později měnit pořadí oblíbených. Pořadí se ukládá v prohlížeči.
+- Loga v přehrávači, seznamu i oblíbených mají prostorové dlaždice. Barevná dlaždice s názvem se používá také jako náhrada nedostupného loga.
+- Kontrola syntaxe a simulace v Node.js ověřily skrytí prázdné spodní lišty, posun oblíbených v obou směrech, uložení pořadí, volbu streamu, výpadek a metadata.
