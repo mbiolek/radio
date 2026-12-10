@@ -33,3 +33,10 @@ Statické soubory v kořeni, bez závislostí a sestavování. Pro úplný loká
 | Mobil a tablet | Fyzické zařízení nebylo součástí tohoto ověření. Je třeba ověřit instalaci v Safari/Chrome a chování zámku displeje při změně aplikace. |
 
 Streamy a loga poskytují externí zdroje, jejich dostupnost se může měnit.
+
+
+### Ověření veřejné verze
+
+- GitHub Pages vrátily HTTP 200 pro přehrávač, manifest, service worker a obě ikony. Kontrolní součet nasazeného HTML odpovídal ověřenému souboru.
+- V Chrome se Evropa 2 připojila k živému MP3 streamu (128 kb/s). Po přidání mezi oblíbené se její ikona zobrazila ve spodní liště.
+- [První běh GitHub Pages](https://github.com/mbiolek/radio/actions/runs/48606060729)
