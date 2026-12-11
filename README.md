@@ -81,3 +81,8 @@ V místním prohlížeči byl ověřen přechod z Chromu na Neonový styl během
 
 - Spodní oblast je dostupná i v nové mobilní instalaci bez oblíbených. Tlačítko **Přidat oblíbené** otevře seznam stanic. Uložené stanice se zobrazují v dosavadním pořadí a řada se posouvá vodorovně.
 - Při přehrávání je prstenec jasnější a jeho vnější spektrum má delší paprsky. Slabší frekvence jsou lépe viditelné.
+
+## Změny ve verzi 1.8.2
+
+- V nabídce **Nastavení → Pozadí** přibyla Zima se sněhem, Vánoce a Silvestr. Volba se ukládá stejně jako u stávajících pozadí.
+- Obrázky jsou uložené v repozitáři a service worker je ukládá pro zobrazení bez internetu.
