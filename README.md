@@ -86,3 +86,8 @@ V místním prohlížeči byl ověřen přechod z Chromu na Neonový styl během
 
 - V nabídce **Nastavení → Pozadí** přibyla Zima se sněhem, Vánoce a Silvestr. Volba se ukládá stejně jako u stávajících pozadí.
 - Obrázky jsou uložené v repozitáři a service worker je ukládá pro zobrazení bez internetu.
+
+## Změny ve verzi 1.8.3
+
+- Zimní pozadí doplnil padající sníh, vánoční motiv blikající světýlka a silvestrovskou oblohu animovaný ohňostroj.
+- Animace lze vypnout v nabídce **Nastavení → Pozadí → Animace pozadí**. Pozastaví se také na skryté kartě a při systémovém omezení pohybu.
