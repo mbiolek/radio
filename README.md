@@ -76,3 +76,8 @@ Streamy a loga poskytují externí zdroje, jejich dostupnost se může měnit.
 Přidejte průhledný soubor WebP nebo PNG do assets/station-icons a jeho relativní cestu pod zvolený styl u stanice v station-artwork.json. Klíče stanic zůstávají stejné jako při ukládání oblíbených. Pro nové obrázky použijte unikátní název souboru, aby je dříve nainstalovaná aplikace načetla bez staré cache. Programový kód se kvůli doplnění ikon měnit nemusí.
 
 V místním prohlížeči byl ověřen přechod z Chromu na Neonový styl během živého vysílání Evropy 2. Pozadí i přehrávání zůstaly aktivní. Rozložení prstence a ovládání se vešlo do emulace 390 × 844, 844 × 390 a 1024 × 768 bez svislého posuvu.
+
+## Verze 1.8.1
+
+- Spodní oblast je dostupná i v nové mobilní instalaci bez oblíbených. Tlačítko **Přidat oblíbené** otevře seznam stanic. Uložené stanice se zobrazují v dosavadním pořadí a řada se posouvá vodorovně.
+- Při přehrávání je prstenec jasnější a jeho vnější spektrum má delší paprsky. Slabší frekvence jsou lépe viditelné.

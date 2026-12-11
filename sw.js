@@ -1,7 +1,7 @@
 ﻿
 importScripts('./station-icons.js');
 
-const CACHE = 'ceska-radia-1.8.0';
+const CACHE = 'ceska-radia-1.8.1';
 const path = name => new URL(name, self.registration.scope).href;
 const shell = ['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./station-icons.js','./station-artwork.json',...Object.values(stationIcons)];
 const shellUrls = new Set(shell.map(path));
