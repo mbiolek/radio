@@ -1,7 +1,7 @@
 ﻿
 importScripts('./station-icons.js');
 
-const CACHE = 'ceska-radia-1.8.3-icon4';
+const CACHE = 'ceska-radia-1.8.3.1';
 const path = name => new URL(name, self.registration.scope).href;
 const shell = ['./','./index.html','./manifest.webmanifest','./radio-icon-192.png','./radio-icon-512.png','./radio-icon-apple.png','./radio-icon-maskable.png','./station-icons.js','./station-artwork.json','./season-winter.jpg','./season-christmas.jpg','./season-newyear.jpg',...Object.values(stationIcons)];
 const shellUrls = new Set(shell.map(path));
@@ -9,7 +9,7 @@ const newArtwork = path('./assets/station-icons/');
 const artworkManifest = path('./station-artwork.json');
 
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(shell)).then(() => self.skipWaiting()));
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(shell.map(name => new Request(path(name), {cache:'reload'})))).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', event => {
   event.waitUntil(caches.keys().then(keys => Promise.all(
@@ -30,7 +30,7 @@ self.addEventListener('fetch', event => {
       request.destination === 'audio' || request.headers.has('range')) return;
 
   if (request.mode === 'navigate') {
-    event.respondWith(fetch(request).catch(() => caches.match(path('./index.html'))));
+    event.respondWith(fetch(request, {cache:'no-cache'}).catch(() => caches.match(path('./index.html'))));
   } else if (request.url === artworkManifest) {
     event.respondWith(fetchAndRemember(request).catch(() => caches.match(request)));
   } else if (request.url.startsWith(newArtwork)) {
