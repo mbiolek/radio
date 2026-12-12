@@ -98,3 +98,10 @@ V místním prohlížeči byl ověřen přechod z Chromu na Neonový styl během
 - Volba **Podle pozadí** (výchozí) přepíná efekt podle zvoleného pozadí: Zima → sněhová vločka, Vánoce → věnec se světýlky a hvězdou, Silvestr → ohňostroj. Ostatní pozadí používají prstenec.
 - Všechny efekty reagují na frekvence zvuku u podporovaných streamů, jinak běží klidný dekorativní pohyb. Ohňostroj a vlnky odpalují na basové údery. Vypnutá hudební animace, skrytá karta a systémové omezení pohybu animaci zastaví.
 - Volba vizualizace se ukládá v prohlížeči a je součástí zálohy nastavení.
+
+## Verze 1.9.1
+
+- Automatické pozadí používá místní čas zařízení. Běžné denní motivy se střídají v 6:00, 10:00, 14:00 a 18:00. V zimních měsících se mezi 22:00 a 6:00 zobrazuje zimní motiv. Vánoce se zobrazují 24.–26. prosince a Silvestr 31. prosince a 1. ledna.
+- Pozadí z galerie zůstává v úložišti prohlížeče v daném zařízení. Samotná fotografie není součástí exportu nastavení.
+- V záložce Instalace je celá obrazovka a sdílení odkazu. Pro zrcadlení na TV použijte funkci telefonu nebo prohlížeče. Přístup k neveřejné aplikaci se ověřuje i na novém zařízení.
+- Ověřena syntaxe přehrávače a service workeru a výběr pozadí na hranicích denních a svátečních režimů.

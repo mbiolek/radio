@@ -1,4 +1,4 @@
-<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#080d30"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" sizes="192x192" href="radio-icon-192.png"><link rel="apple-touch-icon" sizes="180x180" href="radio-icon-apple.png"><style>
+<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#080d30"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="manifest" crossorigin="use-credentials" href="manifest.webmanifest"><link rel="icon" type="image/png" sizes="192x192" href="radio-icon-192.png"><link rel="apple-touch-icon" sizes="180x180" href="radio-icon-apple.png"><style>
 :root{color-scheme:dark;--base:#080c2b;--cyan:#00cfff;--pink:#ff167b;--fg:#fff;--muted:#c5c7e9;--panel:#111637e8;--line:#ffffff39;font-family:system-ui,-apple-system,Segoe UI,sans-serif}*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--base);color:var(--fg)}body{min-height:100dvh;overflow-x:hidden}body[data-theme=aurora]{--base:#032522;--cyan:#46ffd0;--pink:#70f5a1;--panel:#082c2eea}body[data-theme=sunset]{--base:#271022;--cyan:#ffbc5f;--pink:#ff5375;--panel:#311426ef}body[data-theme=ocean]{--base:#00182e;--cyan:#27e5ff;--pink:#6b91ff;--panel:#07243de8}body[data-theme=violet]{--base:#1a092e;--cyan:#bca2ff;--pink:#f564fa;--panel:#221039ed}body[data-theme=midnight]{--base:#080b13;--cyan:#91a9ce;--pink:#d5e0ff;--panel:#151923f2}button,input{font:inherit}button{color:inherit;cursor:pointer;border:0;background:none;-webkit-tap-highlight-color:transparent}button:focus-visible,input:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}button:disabled{opacity:.42;cursor:default}svg{width:24px;height:24px;display:block;flex-shrink:0}button svg{margin:auto} .backdrop{position:fixed;inset:0;pointer-events:none;overflow:hidden;background:radial-gradient(ellipse at 2% 25%,color-mix(in srgb,var(--cyan) 28%,transparent),transparent 40%),radial-gradient(ellipse at 90% 55%,color-mix(in srgb,var(--pink) 28%,transparent),transparent 50%),var(--base)}.backdrop>svg{width:100%;height:100%;opacity:.8;filter:hue-rotate(var(--hue,0deg))}.glow{position:absolute;inset:-30%;background:radial-gradient(ellipse at 20% 45%,color-mix(in srgb,var(--cyan) 22%,transparent),transparent 36%),radial-gradient(ellipse at 78% 55%,color-mix(in srgb,var(--pink) 20%,transparent),transparent 39%);animation:drift 13s ease-in-out infinite alternate}body[data-theme=aurora]{--hue:95deg}body[data-theme=sunset]{--hue:150deg}body[data-theme=ocean]{--hue:-22deg}body[data-theme=violet]{--hue:32deg}body[data-theme=midnight] .backdrop>svg{opacity:.17}.app{position:relative;max-width:780px;margin:auto;min-height:100dvh;display:flex;flex-direction:column;padding: max(14px,env(safe-area-inset-top)) 20px max(14px,env(safe-area-inset-bottom));gap:10px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid #ffffff20;padding:8px 0 16px}.brand{display:flex;align-items:center;gap:12px;min-width:0}.brand-icon{width:39px;height:39px;color:var(--pink)}h1,h2,p{margin:0}h1{font-size:clamp(20px,5vw,29px);line-height:1.1;white-space:nowrap;letter-spacing:-.7px}.brand p{font-size:clamp(11px,3vw,15px);color:var(--muted);margin-top:5px}.headbuttons{display:flex;gap:7px}.round{width:43px;height:43px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;flex:none;background:#ffffff09}.round:hover,.pill:hover,.navbtn:hover{background:#ffffff1a}.pill{border:1px solid var(--line);border-radius:100px;padding:10px 15px;display:flex;align-items:center;justify-content:center;gap:8px;background:#ffffff0b;box-shadow:inset 0 0 13px #ffffff0a}.pill svg{width:20px;height:20px}main{display:flex;flex-direction:column;flex:1;min-height:0}.topline{display:flex;justify-content:space-between;align-items:center}.player{display:flex;flex-direction:column;align-items:center;justify-content:center;flex:1;gap:clamp(10px,2.1vh,22px);padding:14px 0 6px;text-align:center}.station-art{width:clamp(116px,25vh,240px);aspect-ratio:1;border-radius:22%;display:grid;place-items:center;overflow:hidden;background:linear-gradient(145deg,#102b71,#111437 58%,#a90039);border:1.5px solid var(--cyan);box-shadow:0 0 20px color-mix(in srgb,var(--cyan) 48%,transparent),0 0 37px color-mix(in srgb,var(--pink) 25%,transparent);position:relative}.station-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:10%;background:#fff;border-radius:18%;box-shadow:inset 0 0 0 1px #00000012}.station-art span{font-size:clamp(20px,4.7vw,34px);font-weight:850;line-height:1.1;padding:12px;overflow-wrap:anywhere;letter-spacing:-.6px}.station-art small{font-size:11px;letter-spacing:1px}.track{width:100%;min-height:94px}.live{display:inline-block;color:white;background:#9c1e52;border-radius:99px;font-weight:650;font-size:12px;padding:5px 13px;margin:0 0 9px}.track h2{font-size:clamp(24px,6.1vw,39px);line-height:1.14;overflow-wrap:anywhere;text-wrap:balance}.track #artist{color:var(--muted);font-size:clamp(15px,4.5vw,24px);margin-top:4px;overflow-wrap:anywhere}.track #stationName{font-size:13px;color:var(--muted);margin-top:5px}.visualizer{display:flex;align-items:flex-end;justify-content:center;gap:clamp(3px,.9vw,7px);height:clamp(52px,12vh,118px);width:min(100%,510px);border-bottom:1px solid #ff88e380;filter:drop-shadow(0 0 9px color-mix(in srgb,var(--pink) 65%,transparent));mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}.visualizer i{display:block;width:100%;max-width:11px;height:var(--bar);min-height:4px;transform-origin:bottom;border-radius:5px 5px 1px 1px;background:linear-gradient(to top,var(--pink),#fff);animation:beat var(--dur) ease-in-out infinite alternate;animation-delay:var(--delay);animation-play-state:paused;transform:scaleY(.18)}.visualizer i:nth-child(-n+14){background:linear-gradient(to top,var(--cyan),#d6faff)}body.playing.motion .visualizer i{animation-play-state:running}body:not(.motion) .glow{animation:none}.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;width:min(100%,410px)}.skip{width:44px;height:48px;display:grid;place-items:center}.skip svg{width:27px;height:27px}.play{width:76px;height:76px;background:radial-gradient(circle at 30% 16%,#ff91b9,var(--pink) 43%,#8c0b58);border:1px solid #ffbcdd;border-radius:50%;box-shadow:0 0 24px color-mix(in srgb,var(--pink) 66%,transparent);display:grid;place-items:center}.play svg{width:32px;height:32px}.favorite-on{color:#ff458a}.volume{display:flex;align-items:center;justify-content:center;gap:12px;width:min(100%,370px)}.volume svg{width:19px;height:19px}.volume input{width:100%;accent-color:var(--pink)}.notice{font-size:12px;line-height:1.35;color:#e3cce4;min-height:14px;max-width:450px}.notice:empty{min-height:0}footer{margin-top:auto;border-radius:30px 30px 20px 20px;border:1px solid var(--line);padding:3px 12px 12px;background:#15193670;box-shadow:0 -4px 23px color-mix(in srgb,var(--pink) 18%,transparent)}.handle{width:100%;height:28px;display:grid;place-items:center}.handle svg{height:20px}.footer-body{display:flex;flex-direction:column;gap:8px}nav{display:flex;border:1px solid #bca9ff80;border-radius:100px;padding:5px;gap:4px;background:linear-gradient(120deg,#7350d54d,#12439b44)}.navbtn{flex:1;padding:10px 4px;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:99px;white-space:nowrap;font-size:clamp(12px,3.8vw,16px)}.navbtn svg{width:21px;height:21px}.navbtn[aria-expanded=true]{background:#ffffff20}.favorite-dock{display:flex;align-items:center;gap:10px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;padding:4px 0 2px}.favorite-dock::-webkit-scrollbar{display:none}.dock-item{width:58px;min-width:58px;height:58px;border-radius:16px;border:1px solid #ffffff38;background:#ffffff10;display:grid;place-items:center;box-shadow:inset 0 0 0 1px #ffffff08}.dock-item.active{border-color:var(--cyan);box-shadow:0 0 0 2px color-mix(in srgb,var(--cyan) 55%,transparent),0 0 18px color-mix(in srgb,var(--pink) 28%,transparent)}.dock-item .station-logo{width:44px;height:44px;border-radius:12px}.drawer{position:fixed;z-index:5;bottom:0;left:50%;transform:translateX(-50%);width:min(100%,780px);max-height:76dvh;display:flex;flex-direction:column;background:var(--panel);backdrop-filter:blur(24px);border:1px solid var(--line);border-radius:26px 26px 0 0;box-shadow:0 -8px 45px #0008;padding:18px 17px max(14px,env(safe-area-inset-bottom));gap:10px}.drawer[hidden],img[hidden]{display:none}.drawer-head,.dialog-head{display:flex;align-items:center;justify-content:space-between;gap:10px}.drawer h2,dialog h2{font-size:21px}.searchline{display:flex;gap:8px}.searchline input{flex:1;min-width:0;background:#ffffff0d;color:white;border:1px solid var(--line);border-radius:15px;padding:11px 14px}.catalog,.fine{color:var(--muted);font-size:12px;line-height:1.45}.stations{overflow-y:auto;overscroll-behavior:contain;display:grid;gap:6px;min-height:0}.station-row{display:flex;align-items:center;gap:8px;padding:8px;border-radius:14px;border:1px solid transparent;background:#ffffff08}.station-row.selected{border-color:var(--cyan);background:#ffffff15}.station-select{display:flex;align-items:center;gap:11px;flex:1;text-align:left;min-width:0;padding:0}.station-logo{width:48px;height:48px;border-radius:12px;background:linear-gradient(145deg,var(--tile,#223362),#18203e 72%);display:grid;place-items:center;position:relative;overflow:hidden;flex:none;font-weight:800;font-size:11px;line-height:1.05;text-align:center;padding:5px}.station-logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:10%;background:white;border-radius:12px}.station-label{min-width:0}.station-label strong{display:block;overflow-wrap:anywhere;font-size:14px}.station-label small{display:block;font-size:11px;color:var(--muted);margin-top:3px}.station-row .round{width:38px;height:38px}.station-row .round svg{width:20px;height:20px}.empty{padding:24px 12px;color:var(--muted);text-align:center}dialog{border:1px solid var(--line);background:var(--panel);border-radius:24px;color:white;width:min(94vw,480px);max-height:90dvh;overflow:auto;padding:20px}dialog::backdrop{background:#0009;backdrop-filter:blur(4px)}dialog>p{margin:14px 0}.themes{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.theme{border:1px solid #ffffff40;border-radius:13px;overflow:hidden;padding:0;background:#ffffff0a;text-align:left}.theme.selected{outline:2px solid var(--cyan)}.swatch{height:57px;display:block;background:var(--sample)}.theme span:last-child{display:block;padding:9px;font-size:13px}.option{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid #ffffff19}.option input{accent-color:var(--pink);width:19px;height:19px}dialog .pill{width:100%}@keyframes drift{to{transform:translate(5%,8%) rotate(9deg)}}@keyframes beat{0%{transform:scaleY(.15)}100%{transform:scaleY(1)}}@media(min-width:650px){.app{padding-left:36px;padding-right:36px}.stations{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(orientation:landscape) and (max-height:600px){.app{max-width:1100px;padding:8px 20px;gap:3px}header{padding:0 0 5px}.brand p{display:none}.topline{position:absolute;right:20px;top:66px;gap:8px}.player{display:grid;grid-template-columns:minmax(110px,29%) 1fr;grid-template-rows:auto auto auto auto;gap:4px 24px;padding:5px 12px}.station-art{grid-column:1;grid-row:1/5;justify-self:center;width:min(27vw,42vh)}.track{grid-column:2;min-height:0}.track h2{font-size:23px}.track #artist{font-size:15px}.visualizer{grid-column:2;height:45px;justify-self:center}.controls{grid-column:2;justify-self:center}.play{height:52px;width:52px}.play svg{width:23px;height:23px}.volume{grid-column:2;justify-self:center}.notice{grid-column:1/-1}.topline .pill{font-size:11px;padding:5px}.topline .round{width:30px;height:30px}.topline{z-index:2;top:57px;right:auto;left:20px}.topline .pill svg{display:none}footer{padding:0 8px 4px}.handle{height:17px}.navbtn{padding:5px}.drawer{max-height:90dvh}}@media(max-width:370px){.app{padding-left:12px;padding-right:12px}.brand{gap:7px}.brand-icon{width:30px}.headbuttons{gap:4px}.headbuttons .round{width:36px;height:36px}}@media(prefers-reduced-motion:reduce){.glow,.visualizer i{animation:none!important}}
 .option select{margin-left:auto;max-width:65%;border:1px solid var(--line);border-radius:8px;background:#1a2243;color:white;padding:7px;font:inherit;font-size:12px}.option h3{margin:0}#streamInfo{margin:4px 0 0}.notice:not(:empty){padding:3px 8px;border-radius:8px;background:#0004}body.playing .visualizer i{animation-play-state:running}body.no-animation .visualizer i,body.no-animation .glow{animation-play-state:paused!important}.station-art span{text-align:center}.track h2,.track #artist{overflow-wrap:anywhere}.station-row .favorite-on{color:var(--pink)}.catalog{margin:0}.fine{margin:4px 0}#stationName{font-weight:600}
 
@@ -94,14 +94,26 @@ body[data-theme=christmas] .backdrop{background-position:center,15% 50%,center}
 .favorite-dock{width:100%;max-width:100%;flex-wrap:wrap;justify-content:center;gap:6px;overflow:visible}
 #favoriteDock{overflow:visible;touch-action:auto}
 .dock-item{flex:0 0 var(--dock-size);width:var(--dock-size);height:var(--dock-size);min-width:0}
-</style><title>Rádio 1.9.0 – Česká rádia</title></head><body data-theme="neon"><div class="backdrop" aria-hidden="true"><div class="glow"></div><svg viewBox="0 0 600 1000" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="wave"><stop stop-color="#00cfff"/><stop offset=".5" stop-color="#755bff"/><stop offset="1" stop-color="#ff19aa"/></linearGradient><filter id="light"><feGaussianBlur stdDeviation="9"/></filter></defs><g fill="none" stroke="url(#wave)"><path d="M-100 270 Q140 0 330 320 T740 200 M-120 690 Q120 780 250 530 T760 430" stroke-width="18" filter="url(#light)"/><path d="M-100 270 Q140 0 330 320 T740 200 M-120 690 Q120 780 250 530 T760 430" stroke-width="2.5"/><g opacity=".28" stroke-width="1"><path d="M-100 305 Q140 35 330 355 T740 235 M-100 315 Q140 45 330 365 T740 245 M-100 325 Q140 55 330 375 T740 255 M-120 715 Q120 805 250 555 T760 455 M-120 725 Q120 815 250 565 T760 465"/></g></g></svg><canvas id="seasonalCanvas" hidden></canvas></div><div class="app"><header><div class="brand"><svg class="brand-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="24" cy="16" r="3" fill="currentColor"/><path d="M18 42l6-20 6 20M20 33h8M13 8a12 12 0 0 0 0 17M35 8a12 12 0 0 1 0 17M6 3a21 21 0 0 0 0 27M42 3a21 21 0 0 1 0 27"/></svg><div><h1>Česká rádia</h1><p>Internetové rádio z celé ČR</p></div></div><div class="headbuttons"><button id="settingsOpen" class="round" aria-label="Nastavení" title="Nastavení"></button></div></header><main><section class="player" aria-label="Přehrávač"><div class="station-stage"><canvas id="visualizer" class="visualizer" aria-hidden="true"></canvas><div class="station-art" id="art"><span class="station-mark">RÁDIO</span></div></div><div class="track"><div class="live" id="state" role="status">Připraveno k poslechu</div><h2 id="song">Vyberte rádio</h2><p id="artist">České internetové stanice</p><p id="stationName"></p><p id="streamInfo" class="fine"></p></div><div class="controls"><button id="favorite" class="round" aria-label="Přidat mezi oblíbené" aria-pressed="false"></button><button id="previous" class="skip" aria-label="Předchozí stanice"></button><button id="play" class="play" aria-label="Přehrát"></button><button id="next" class="skip" aria-label="Další stanice"></button><button id="mute" class="round" aria-label="Ztlumit"></button></div><div class="volume"><span id="smallVolume"></span><input type="range" id="volume" min="0" max="100" value="75" aria-label="Hlasitost"><span id="largeVolume"></span></div><p id="notice" class="notice" role="status"></p></section></main><footer id="favoriteFooter"><div id="favoriteDock" class="favorite-dock" role="group" aria-label="Oblíbené stanice"></div></footer></div><section id="drawer" class="drawer" hidden aria-label="Seznam rádií"><div class="drawer-head"><h2 id="drawerTitle">Všechna rádia</h2><button id="catalogOpen" class="pill" aria-label="Přidat stanice">+ Přidat</button><button id="closeDrawer" class="round" aria-label="Skrýt seznam"></button></div><div class="searchline"><input id="search" type="search" placeholder="Hledat rádio…" aria-label="Hledat rádio"><button id="refresh" class="round" aria-label="Aktualizovat katalog"></button></div><p class="catalog" id="catalogStatus" role="status"></p><div id="stations" class="stations"></div><div class="pagebar"><button id="pagePrev" aria-label="Předchozí stránka">‹ Předchozí</button><span id="pageCount"></span><button id="pageNext" aria-label="Další stránka">Další ›</button></div></section><dialog id="settings"><div class="dialog-head"><h2>Nastavení rádia</h2><button id="settingsClose" class="round" aria-label="Zavřít"></button></div><div class="settings-tabs" aria-label="Nastavení"><button data-panel="appearance" aria-pressed="true">Pozadí</button><button data-panel="iconPanel" aria-pressed="false">Styl ikon</button><button data-panel="visualPanel" aria-pressed="false">Vizualizace</button><button data-panel="radioPanel" aria-pressed="false">Rádia</button><button data-panel="drive" aria-pressed="false">Auto a zvuk</button><button data-panel="installPanel" aria-pressed="false">Instalace</button></div><section id="appearance" class="settings-panel"><div class="themes" id="themes"></div><label class="option"><input type="checkbox" id="autoTheme"> Automaticky střídat pozadí (60 s)</label><label class="option"><input type="checkbox" id="animate"> Hudební animace</label><label class="option"><input type="checkbox" id="seasonMotion"> Animace pozadí</label></section><section id="iconPanel" class="settings-panel" hidden><div id="iconStyles" class="themes icon-styles" role="group" aria-label="Styl ikon"></div><p class="fine" id="iconStatus" role="status"></p></section><section id="visualPanel" class="settings-panel" hidden><div id="visualStyles" class="visual-styles" role="group" aria-label="Vizualizace kolem ikony"></div><p class="fine" id="visualStatus" role="status"></p></section><section id="radioPanel" class="settings-panel" hidden><div class="radio-actions"><button id="manageStations" class="pill">Moje rádia</button><button id="addStations" class="pill">Přidat rádio</button></div><div id="favoriteOrder" hidden><label for="orderStation">Pořadí oblíbených</label><select id="orderStation"></select><div class="radio-actions"><button id="moveEarlier" class="pill">← Dříve</button><button id="moveLater" class="pill">Později →</button></div><p id="orderStatus" class="fine" role="status"></p></div></section><section id="drive" class="settings-panel" hidden><label class="option">Kvalita <select id="quality"><option value="high">Nejvyšší dostupná</option><option value="auto">Automatická – kvalita / stabilita</option><option value="save">Úsporná</option></select></label><label class="option"><input type="checkbox" id="fallback"> Při výpadcích použít nižší kvalitu</label><label class="option"><input type="checkbox" id="wake"> Nezhasínat displej</label><p class="wake-state" id="wakeStatus">Ověřuji podporu displeje…</p><p class="fine">Po návratu signálu se rádio zkusí znovu připojit. Nastavení a výběr stanic měňte před jízdou.</p></section><section id="installPanel" class="settings-panel" hidden><button id="install" class="pill">Instalovat aplikaci</button><p class="fine" id="installHint"></p>
+
+body:is([data-theme=morning],[data-theme=day],[data-theme=afternoon],[data-theme=evening],[data-theme=personal]) .backdrop{background:var(--wallpaper) center/cover no-repeat}
+body:is([data-theme=morning],[data-theme=day],[data-theme=afternoon],[data-theme=evening],[data-theme=personal]) .backdrop>*{display:none}
+body[data-theme=personal] .backdrop{background-image:linear-gradient(#05092368,#050923bb),var(--wallpaper)}
+@media(min-width:1400px){.app{max-width:min(90vw,1800px)}}
+</style><title>Rádio 1.9.1 – Česká rádia</title></head><body data-theme="neon"><div class="backdrop" aria-hidden="true"><div class="glow"></div><svg viewBox="0 0 600 1000" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="wave"><stop stop-color="#00cfff"/><stop offset=".5" stop-color="#755bff"/><stop offset="1" stop-color="#ff19aa"/></linearGradient><filter id="light"><feGaussianBlur stdDeviation="9"/></filter></defs><g fill="none" stroke="url(#wave)"><path d="M-100 270 Q140 0 330 320 T740 200 M-120 690 Q120 780 250 530 T760 430" stroke-width="18" filter="url(#light)"/><path d="M-100 270 Q140 0 330 320 T740 200 M-120 690 Q120 780 250 530 T760 430" stroke-width="2.5"/><g opacity=".28" stroke-width="1"><path d="M-100 305 Q140 35 330 355 T740 235 M-100 315 Q140 45 330 365 T740 245 M-100 325 Q140 55 330 375 T740 255 M-120 715 Q120 805 250 555 T760 455 M-120 725 Q120 815 250 565 T760 465"/></g></g></svg><canvas id="seasonalCanvas" hidden></canvas></div><div class="app"><header><div class="brand"><svg class="brand-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="24" cy="16" r="3" fill="currentColor"/><path d="M18 42l6-20 6 20M20 33h8M13 8a12 12 0 0 0 0 17M35 8a12 12 0 0 1 0 17M6 3a21 21 0 0 0 0 27M42 3a21 21 0 0 1 0 27"/></svg><div><h1>Česká rádia</h1><p>Internetové rádio z celé ČR</p></div></div><div class="headbuttons"><button id="settingsOpen" class="round" aria-label="Nastavení" title="Nastavení"></button></div></header><main><section class="player" aria-label="Přehrávač"><div class="station-stage"><canvas id="visualizer" class="visualizer" aria-hidden="true"></canvas><div class="station-art" id="art"><span class="station-mark">RÁDIO</span></div></div><div class="track"><div class="live" id="state" role="status">Připraveno k poslechu</div><h2 id="song">Vyberte rádio</h2><p id="artist">České internetové stanice</p><p id="stationName"></p><p id="streamInfo" class="fine"></p></div><div class="controls"><button id="favorite" class="round" aria-label="Přidat mezi oblíbené" aria-pressed="false"></button><button id="previous" class="skip" aria-label="Předchozí stanice"></button><button id="play" class="play" aria-label="Přehrát"></button><button id="next" class="skip" aria-label="Další stanice"></button><button id="mute" class="round" aria-label="Ztlumit"></button></div><div class="volume"><span id="smallVolume"></span><input type="range" id="volume" min="0" max="100" value="75" aria-label="Hlasitost"><span id="largeVolume"></span></div><p id="notice" class="notice" role="status"></p></section></main><footer id="favoriteFooter"><div id="favoriteDock" class="favorite-dock" role="group" aria-label="Oblíbené stanice"></div></footer></div><section id="drawer" class="drawer" hidden aria-label="Seznam rádií"><div class="drawer-head"><h2 id="drawerTitle">Všechna rádia</h2><button id="catalogOpen" class="pill" aria-label="Přidat stanice">+ Přidat</button><button id="closeDrawer" class="round" aria-label="Skrýt seznam"></button></div><div class="searchline"><input id="search" type="search" placeholder="Hledat rádio…" aria-label="Hledat rádio"><button id="refresh" class="round" aria-label="Aktualizovat katalog"></button></div><p class="catalog" id="catalogStatus" role="status"></p><div id="stations" class="stations"></div><div class="pagebar"><button id="pagePrev" aria-label="Předchozí stránka">‹ Předchozí</button><span id="pageCount"></span><button id="pageNext" aria-label="Další stránka">Další ›</button></div></section><dialog id="settings"><div class="dialog-head"><h2>Nastavení rádia</h2><button id="settingsClose" class="round" aria-label="Zavřít"></button></div><div class="settings-tabs" aria-label="Nastavení"><button data-panel="appearance" aria-pressed="true">Pozadí</button><button data-panel="iconPanel" aria-pressed="false">Styl ikon</button><button data-panel="visualPanel" aria-pressed="false">Vizualizace</button><button data-panel="radioPanel" aria-pressed="false">Rádia</button><button data-panel="drive" aria-pressed="false">Auto a zvuk</button><button data-panel="installPanel" aria-pressed="false">Instalace</button></div><section id="appearance" class="settings-panel"><div class="themes" id="themes"></div><label class="option"><input type="checkbox" id="autoTheme"> Přizpůsobit pozadí času a období</label>
+<label class="option">Fotka z galerie <input id="wallpaperFile" type="file" accept="image/*"></label>
+<button id="personalWallpaper" class="pill" hidden>Použít vlastní fotku</button>
+<button id="removeWallpaper" class="pill" hidden>Odebrat vlastní fotku</button>
+<p id="wallpaperStatus" class="fine" role="status"></p><label class="option"><input type="checkbox" id="animate"> Hudební animace</label><label class="option"><input type="checkbox" id="seasonMotion"> Animace pozadí</label></section><section id="iconPanel" class="settings-panel" hidden><div id="iconStyles" class="themes icon-styles" role="group" aria-label="Styl ikon"></div><p class="fine" id="iconStatus" role="status"></p></section><section id="visualPanel" class="settings-panel" hidden><div id="visualStyles" class="visual-styles" role="group" aria-label="Vizualizace kolem ikony"></div><p class="fine" id="visualStatus" role="status"></p></section><section id="radioPanel" class="settings-panel" hidden><div class="radio-actions"><button id="manageStations" class="pill">Moje rádia</button><button id="addStations" class="pill">Přidat rádio</button></div><div id="favoriteOrder" hidden><label for="orderStation">Pořadí oblíbených</label><select id="orderStation"></select><div class="radio-actions"><button id="moveEarlier" class="pill">← Dříve</button><button id="moveLater" class="pill">Později →</button></div><p id="orderStatus" class="fine" role="status"></p></div></section><section id="drive" class="settings-panel" hidden><label class="option">Kvalita <select id="quality"><option value="high">Nejvyšší dostupná</option><option value="auto">Automatická – kvalita / stabilita</option><option value="save">Úsporná</option></select></label><label class="option"><input type="checkbox" id="fallback"> Při výpadcích použít nižší kvalitu</label><label class="option"><input type="checkbox" id="wake"> Nezhasínat displej</label><p class="wake-state" id="wakeStatus">Ověřuji podporu displeje…</p><p class="fine">Po návratu signálu se rádio zkusí znovu připojit. Nastavení a výběr stanic měňte před jízdou.</p></section><section id="installPanel" class="settings-panel" hidden><button id="install" class="pill">Instalovat aplikaci</button><p class="fine" id="installHint"></p>
+<button id="fullScreen" class="pill">Celá obrazovka</button>
+<button id="shareRadio" class="pill">Sdílet odkaz</button>
+<p id="displayStatus" class="fine" role="status">Na televizi použijte odesílání obrazovky v telefonu nebo funkci Odeslat v prohlížeči.</p>
 <button id="upgradeApp" class="pill" disabled>Zkontrolovat aktualizaci</button>
 <p id="upgradeStatus" class="fine" role="status"></p>
 <button id="exportBackup" class="pill">Stáhnout zálohu</button>
 <button id="importBackup" class="pill">Obnovit ze souboru</button>
 <input id="backupFile" type="file" accept=".json,application/json" hidden>
 <button id="restoreLocalBackup" class="pill" hidden>Obnovit zálohu před aktualizací</button>
-<p id="backupStatus" class="fine" role="status">Záloha ukládá oblíbené, přidané stanice a nastavení.</p><p class="fine">Rádio 1.9.0 · Katalog: Radio Browser.</p></section></dialog><audio id="audio" preload="none" playsinline></audio><audio id="analysisAudio" preload="none" crossorigin="anonymous" playsinline></audio><script src="station-icons.js"></script><script>
+<p id="backupStatus" class="fine" role="status">Záloha ukládá oblíbené, přidané stanice a nastavení.</p><p class="fine">Rádio 1.9.1 · Katalog: Radio Browser.</p></section></dialog><audio id="audio" preload="none" playsinline></audio><audio id="analysisAudio" preload="none" crossorigin="anonymous" playsinline></audio><script src="station-icons.js"></script><script>
 'use strict';
 const $=id=>document.getElementById(id);
 const directAudio=$('audio'), analysisAudio=$('analysisAudio');
@@ -155,7 +167,7 @@ const visualStyles=[
 ];
 const seasonalVisuals={winter:'snowflake',christmas:'wreath',newyear:'fireworks'};
 function resolvedVisual(style=prefs.visual){
-  if(style==='auto'||!visualStyles.some(([key])=>key===style))return seasonalVisuals[prefs.theme]||'ring';
+  if(style==='auto'||!visualStyles.some(([key])=>key===style))return seasonalVisuals[document.body.dataset.theme]||'ring';
   return style;
 }
 function seeded(seed){return()=>{seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
@@ -794,16 +806,16 @@ function drawSeason(timestamp) {
   if (seasonStart === null) seasonStart = timestamp;
   const time = (timestamp - seasonStart) / 1000;
   seasonContext.clearRect(0, 0, seasonWidth, seasonHeight);
-  if (prefs.theme === 'winter') drawSnow(time);
-  if (prefs.theme === 'christmas') drawChristmasLights(time);
-  if (prefs.theme === 'newyear') drawFireworks(time);
+  if (document.body.dataset.theme === 'winter') drawSnow(time);
+  if (document.body.dataset.theme === 'christmas') drawChristmasLights(time);
+  if (document.body.dataset.theme === 'newyear') drawFireworks(time);
   seasonFrame = requestAnimationFrame(drawSeason);
 }
 
 function refreshSeason() {
   cancelAnimationFrame(seasonFrame);
   if (!seasonContext) return;
-  const active = seasonalThemes.has(prefs.theme) && prefs.seasonMotion && !reducedMotion?.matches && !document.hidden;
+  const active = seasonalThemes.has(document.body.dataset.theme) && prefs.seasonMotion && !reducedMotion?.matches && !document.hidden;
   seasonalCanvas.hidden = !active;
   if (!active) return;
 
@@ -821,8 +833,140 @@ function refreshSeason() {
 window.addEventListener("resize", refreshSeason);
 document.addEventListener("visibilitychange", refreshSeason);
 reducedMotion?.addEventListener?.("change", refreshSeason);
-const themes=[['neon','Neonové vlny','#05145f,#e817b8'],['aurora','Polární záře','#063e37,#42df9b'],['sunset','Západ slunce','#3e1230,#ff985b'],['ocean','Oceán','#012747,#40c3ff'],['violet','Fialové světlo','#200849,#d94df7'],['midnight','Noční režim','#080b13,#334354'],["winter","Zima se sněhem"],["christmas","Vánoce"],["newyear","Silvestr"]];function theme(t){prefs.theme=t;document.body.dataset.theme=t;document.querySelectorAll('#themes .theme').forEach(button=>{const selected=button.dataset.theme===t;button.classList.toggle('selected',selected);button.setAttribute('aria-pressed',String(selected));});persist();refreshRing();refreshSeason();if(!$('visualPanel').hidden)renderVisualChoices();}
-for(const [key,name,colors] of themes){const b=document.createElement('button');b.className='theme';b.dataset.theme=key;if(!colors)b.dataset.seasonal='';b.innerHTML=`<span class="swatch" ${colors ? `style="--sample:linear-gradient(135deg,${colors})"` : ""}></span><span>${name}</span>`;b.onclick=()=>theme(key);$('themes').append(b)}theme(prefs.theme);setInterval(()=>{if(prefs.autoTheme)theme(themes[(themes.findIndex(t=>t[0]===prefs.theme)+1)%themes.length][0])},60000);
+const dayWallpapers = {
+  morning: ['Ráno','#252747,#987074,#442740'],
+  day: ['Den','#154263,#3b7582,#12314a'],
+  afternoon: ['Odpoledne','#29304d,#8c5349,#321d37'],
+  evening: ['Večer','#10162f,#37335c,#080b22']
+};
+const themes=[['neon','Neonové vlny','#05145f,#e817b8'],['aurora','Polární záře','#063e37,#42df9b'],['sunset','Západ slunce','#3e1230,#ff985b'],['ocean','Oceán','#012747,#40c3ff'],['violet','Fialové světlo','#200849,#d94df7'],['midnight','Noční režim','#080b13,#334354'],['winter','Zima se sněhem'],['christmas','Vánoce'],['newyear','Silvestr'],...Object.entries(dayWallpapers).map(([key,[name,colors]])=>[key,name,colors])];
+function timedWallpaper(date) {
+  const month = date.getMonth(), day = date.getDate(), hour = date.getHours();
+  if ((month === 11 && day === 31) || (month === 0 && day === 1)) return 'newyear';
+  if (month === 11 && day >= 24 && day <= 26) return 'christmas';
+  if ((month === 11 || month <= 1) && (hour < 6 || hour >= 22)) return 'winter';
+  if (hour < 6 || hour >= 18) return 'evening';
+  if (hour < 10) return 'morning';
+  if (hour < 14) return 'day';
+  return 'afternoon';
+}
+let wallpaperUrl;
+function theme(key) {
+  if (document.body.dataset.theme === key && document.body.style.getPropertyValue('--wallpaper')) return;
+  document.body.dataset.theme = key;
+  const colors = dayWallpapers[key]?.[1];
+  document.body.style.setProperty('--wallpaper', key === 'personal' ? 'url("' + wallpaperUrl + '")' : colors ? 'linear-gradient(155deg,' + colors + ')' : 'none');
+  document.querySelectorAll('#themes .theme').forEach(button => {
+    const selected = button.dataset.theme === key;
+    button.classList.toggle('selected', selected);
+    button.setAttribute('aria-pressed', String(selected));
+  });
+  $('personalWallpaper').setAttribute('aria-pressed', String(key === 'personal'));
+  refreshRing();
+  refreshSeason();
+  if (!$('visualPanel').hidden) renderVisualChoices();
+}
+function updateWallpaper() {
+  const manual = prefs.theme === 'personal' && !wallpaperUrl ? 'neon' : prefs.theme;
+  theme(prefs.autoTheme ? timedWallpaper(new Date()) : manual);
+}
+function selectWallpaper(key) {
+  prefs.theme = key;
+  prefs.autoTheme = false;
+  $('autoTheme').checked = false;
+  persist();
+  updateWallpaper();
+}
+for (const [key,name,colors] of themes) {
+  const button = document.createElement('button');
+  button.className = 'theme';
+  button.dataset.theme = key;
+  if (!colors) button.dataset.seasonal = '';
+  button.innerHTML = '<span class="swatch"' + (colors ? ' style="--sample:linear-gradient(135deg,' + colors + ')"' : '') + '></span><span>' + name + '</span>';
+  button.onclick = () => selectWallpaper(key);
+  $('themes').append(button);
+}
+function wallpaperStorage(action, photo) {
+  return new Promise((resolve,reject) => {
+    const open = indexedDB.open('radio-wallpaper',1);
+    open.onupgradeneeded = () => open.result.createObjectStore('photos');
+    open.onerror = () => reject(open.error);
+    open.onsuccess = () => {
+      const db = open.result;
+      const tx = db.transaction('photos', action === 'get' ? 'readonly' : 'readwrite');
+      const photos = tx.objectStore('photos');
+      const request = action === 'put' ? photos.put(photo,'selected') : photos[action]('selected');
+      tx.oncomplete = () => { db.close(); resolve(request.result); };
+      tx.onabort = () => { db.close(); reject(tx.error); };
+    };
+  });
+}
+function showPersonalWallpaper(photo) {
+  if (wallpaperUrl) URL.revokeObjectURL(wallpaperUrl);
+  wallpaperUrl = photo ? URL.createObjectURL(photo) : undefined;
+  document.body.style.removeProperty('--wallpaper');
+  $('personalWallpaper').hidden = $('removeWallpaper').hidden = !photo;
+  updateWallpaper();
+}
+$('wallpaperFile').onchange = async event => {
+  const input = event.target, file = input.files[0];
+  if (!file) return;
+  input.disabled = true;
+  try {
+    if (file.size > 25 * 1024 * 1024) throw Error('Vyberte fotku do 25 MB.');
+    const url = URL.createObjectURL(file);
+    try {
+      const image = new Image();
+      image.src = url;
+      await image.decode();
+      const ratio = Math.min(1,1920/Math.max(image.width,image.height));
+      const canvas = document.createElement('canvas');
+      canvas.width = Math.max(1,Math.round(image.width*ratio));
+      canvas.height = Math.max(1,Math.round(image.height*ratio));
+      canvas.getContext('2d').drawImage(image,0,0,canvas.width,canvas.height);
+      const photo = await new Promise(resolve => canvas.toBlob(resolve,'image/jpeg',.85));
+      if (!photo) throw Error('Fotku se nepodařilo připravit.');
+      await wallpaperStorage('put',photo);
+      showPersonalWallpaper(photo);
+      selectWallpaper('personal');
+      $('wallpaperStatus').textContent = 'Fotka je uložená v tomto zařízení.';
+    } finally { URL.revokeObjectURL(url); }
+  } catch (error) {
+    $('wallpaperStatus').textContent = error.message || 'Fotku se nepodařilo uložit.';
+  } finally { input.value = ''; input.disabled = false; }
+};
+$('personalWallpaper').onclick = () => selectWallpaper('personal');
+$('removeWallpaper').onclick = async () => {
+  try {
+    await wallpaperStorage('delete');
+    if (prefs.theme === 'personal') { prefs.theme = 'neon'; persist(); }
+    showPersonalWallpaper();
+    $('wallpaperStatus').textContent = 'Vlastní fotka byla odebrána.';
+  } catch { $('wallpaperStatus').textContent = 'Fotku se nepodařilo odebrat.'; }
+};
+updateWallpaper();
+if ('indexedDB' in window) wallpaperStorage('get').then(photo => { if (photo) showPersonalWallpaper(photo); }).catch(() => {});
+setInterval(updateWallpaper,60000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) updateWallpaper(); });
+$('fullScreen').onclick = async () => {
+  try {
+    if (document.fullscreenElement) await document.exitFullscreen();
+    else if (document.documentElement.requestFullscreen) await document.documentElement.requestFullscreen();
+    else $('displayStatus').textContent = 'Tento prohlížeč celou obrazovku nepodporuje.';
+  } catch { $('displayStatus').textContent = 'Celou obrazovku se nepodařilo otevřít.'; }
+};
+$('shareRadio').onclick = async () => {
+  const url = new URL('./',location.href).href;
+  try {
+    if (navigator.share) await navigator.share({title:'Rádio',url});
+    else if (navigator.clipboard) {
+      await navigator.clipboard.writeText(url);
+      $('displayStatus').textContent = 'Odkaz byl zkopírován.';
+    } else $('displayStatus').textContent = url;
+  } catch (error) {
+    if (error.name !== 'AbortError') $('displayStatus').textContent = url;
+  }
+};
 let visualPreviewFrame=0,visualPreviewLast=0;
 function renderVisualChoices(){
   const box=$('visualStyles');
@@ -871,7 +1015,7 @@ $('orderStation').onchange=updateOrderControls;
 $('moveEarlier').onclick=()=>moveFavorite(-1);
 $('moveLater').onclick=()=>moveFavorite(1);
 $('closeDrawer').onclick=closeDrawer;$('search').oninput=()=>{page=0;renderList()};$('catalogOpen').onclick=()=>openDrawer(tab==='catalog'?'all':'catalog');$('pagePrev').onclick=()=>{page--;renderList()};$('pageNext').onclick=()=>{page++;renderList()};window.addEventListener('resize',()=>{if(!$('drawer').hidden)renderList()});$('refresh').onclick=fetchCatalog;$('settingsOpen').onclick=()=>{$('settings').showModal();renderFavoriteOrder();};$('settingsClose').onclick=()=>$('settings').close();document.querySelectorAll('.settings-tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.settings-tabs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelectorAll('.settings-panel').forEach(p=>p.hidden=p.id!==b.dataset.panel);if(b.dataset.panel==='iconPanel')renderIconPreviews();if(b.dataset.panel==='visualPanel'){renderVisualChoices();drawVisualPreviews();}});
-for(const key of ['autoTheme','animate','fallback','wake','seasonMotion']){$(key).checked=prefs[key];$(key).onchange=e=>{prefs[key]=e.target.checked;persist();document.body.classList.toggle('no-animation',!prefs.animate);if(key==='seasonMotion')refreshSeason();if(key==='wake')prefs.wake?requestWake():releaseWake();if(key==='animate'){if(prefs.animate)enableAnalysis();refreshRing();if(!$('visualPanel').hidden)renderVisualChoices();}}}document.body.classList.toggle('no-animation',!prefs.animate);$('quality').value=prefs.quality;$('quality').onchange=e=>{prefs.quality=e.target.value;persist();renderList();if(desired)start()};
+for(const key of ['autoTheme','animate','fallback','wake','seasonMotion']){$(key).checked=prefs[key];$(key).onchange=e=>{prefs[key]=e.target.checked;persist();document.body.classList.toggle('no-animation',!prefs.animate);if(key==='autoTheme')updateWallpaper();if(key==='seasonMotion')refreshSeason();if(key==='wake')prefs.wake?requestWake():releaseWake();if(key==='animate'){if(prefs.animate)enableAnalysis();refreshRing();if(!$('visualPanel').hidden)renderVisualChoices();}}}document.body.classList.toggle('no-animation',!prefs.animate);$('quality').value=prefs.quality;$('quality').onchange=e=>{prefs.quality=e.target.value;persist();renderList();if(desired)start()};
 const standalone=window.matchMedia?.('(display-mode: standalone)');
 function installStatus(){
   const installed=standalone?.matches||navigator.standalone===true;
@@ -905,7 +1049,7 @@ function normalizeRadioBackup(data){
   for(const key of ['seasonMotion','autoTheme','animate','fallback','wake']){
     if(typeof data.prefs[key]==='boolean')cleanPrefs[key]=data.prefs[key];
   }
-  if(themes.some(([key])=>key===data.prefs.theme))cleanPrefs.theme=data.prefs.theme;
+  if(data.prefs.theme==='personal'||themes.some(([key])=>key===data.prefs.theme))cleanPrefs.theme=data.prefs.theme;
   if(Object.hasOwn(iconStyles,data.prefs.iconStyle))cleanPrefs.iconStyle=data.prefs.iconStyle;
   if(visualStyles.some(([key])=>key===data.prefs.visual))cleanPrefs.visual=data.prefs.visual;
   if(['high','auto','save'].includes(data.prefs.quality))cleanPrefs.quality=data.prefs.quality;
