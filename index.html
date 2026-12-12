@@ -82,14 +82,23 @@ body[data-theme=christmas] .backdrop{background-position:center,15% 50%,center}
 #installPanel>*{flex-shrink:0}
 #installPanel>[hidden]{display:none}
 #installPanel .fine{line-height:1.35}
-</style><title>Rádio 1.8.3.2 – Česká rádia</title></head><body data-theme="neon"><div class="backdrop" aria-hidden="true"><div class="glow"></div><svg viewBox="0 0 600 1000" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="wave"><stop stop-color="#00cfff"/><stop offset=".5" stop-color="#755bff"/><stop offset="1" stop-color="#ff19aa"/></linearGradient><filter id="light"><feGaussianBlur stdDeviation="9"/></filter></defs><g fill="none" stroke="url(#wave)"><path d="M-100 270 Q140 0 330 320 T740 200 M-120 690 Q120 780 250 530 T760 430" stroke-width="18" filter="url(#light)"/><path d="M-100 270 Q140 0 330 320 T740 200 M-120 690 Q120 780 250 530 T760 430" stroke-width="2.5"/><g opacity=".28" stroke-width="1"><path d="M-100 305 Q140 35 330 355 T740 235 M-100 315 Q140 45 330 365 T740 245 M-100 325 Q140 55 330 375 T740 255 M-120 715 Q120 805 250 555 T760 455 M-120 725 Q120 815 250 565 T760 465"/></g></g></svg><canvas id="seasonalCanvas" hidden></canvas></div><div class="app"><header><div class="brand"><svg class="brand-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="24" cy="16" r="3" fill="currentColor"/><path d="M18 42l6-20 6 20M20 33h8M13 8a12 12 0 0 0 0 17M35 8a12 12 0 0 1 0 17M6 3a21 21 0 0 0 0 27M42 3a21 21 0 0 1 0 27"/></svg><div><h1>Česká rádia</h1><p>Internetové rádio z celé ČR</p></div></div><div class="headbuttons"><button id="settingsOpen" class="round" aria-label="Nastavení" title="Nastavení"></button></div></header><main><section class="player" aria-label="Přehrávač"><div class="station-stage"><canvas id="visualizer" class="visualizer" aria-hidden="true"></canvas><div class="station-art" id="art"><span class="station-mark">RÁDIO</span></div></div><div class="track"><div class="live" id="state" role="status">Připraveno k poslechu</div><h2 id="song">Vyberte rádio</h2><p id="artist">České internetové stanice</p><p id="stationName"></p><p id="streamInfo" class="fine"></p></div><div class="controls"><button id="favorite" class="round" aria-label="Přidat mezi oblíbené" aria-pressed="false"></button><button id="previous" class="skip" aria-label="Předchozí stanice"></button><button id="play" class="play" aria-label="Přehrát"></button><button id="next" class="skip" aria-label="Další stanice"></button><button id="mute" class="round" aria-label="Ztlumit"></button></div><div class="volume"><span id="smallVolume"></span><input type="range" id="volume" min="0" max="100" value="75" aria-label="Hlasitost"><span id="largeVolume"></span></div><p id="notice" class="notice" role="status"></p></section></main><footer id="favoriteFooter"><div id="favoriteDock" class="favorite-dock" role="group" aria-label="Oblíbené stanice"></div></footer></div><section id="drawer" class="drawer" hidden aria-label="Seznam rádií"><div class="drawer-head"><h2 id="drawerTitle">Všechna rádia</h2><button id="catalogOpen" class="pill" aria-label="Přidat stanice">+ Přidat</button><button id="closeDrawer" class="round" aria-label="Skrýt seznam"></button></div><div class="searchline"><input id="search" type="search" placeholder="Hledat rádio…" aria-label="Hledat rádio"><button id="refresh" class="round" aria-label="Aktualizovat katalog"></button></div><p class="catalog" id="catalogStatus" role="status"></p><div id="stations" class="stations"></div><div class="pagebar"><button id="pagePrev" aria-label="Předchozí stránka">‹ Předchozí</button><span id="pageCount"></span><button id="pageNext" aria-label="Další stránka">Další ›</button></div></section><dialog id="settings"><div class="dialog-head"><h2>Nastavení rádia</h2><button id="settingsClose" class="round" aria-label="Zavřít"></button></div><div class="settings-tabs" aria-label="Nastavení"><button data-panel="appearance" aria-pressed="true">Pozadí</button><button data-panel="iconPanel" aria-pressed="false">Styl ikon</button><button data-panel="radioPanel" aria-pressed="false">Rádia</button><button data-panel="drive" aria-pressed="false">Auto a zvuk</button><button data-panel="installPanel" aria-pressed="false">Instalace</button></div><section id="appearance" class="settings-panel"><div class="themes" id="themes"></div><label class="option"><input type="checkbox" id="autoTheme"> Automaticky střídat pozadí (60 s)</label><label class="option"><input type="checkbox" id="animate"> Hudební animace</label><label class="option"><input type="checkbox" id="seasonMotion"> Animace pozadí</label></section><section id="iconPanel" class="settings-panel" hidden><div id="iconStyles" class="themes icon-styles" role="group" aria-label="Styl ikon"></div><p class="fine" id="iconStatus" role="status"></p></section><section id="radioPanel" class="settings-panel" hidden><div class="radio-actions"><button id="manageStations" class="pill">Moje rádia</button><button id="addStations" class="pill">Přidat rádio</button></div><div id="favoriteOrder" hidden><label for="orderStation">Pořadí oblíbených</label><select id="orderStation"></select><div class="radio-actions"><button id="moveEarlier" class="pill">← Dříve</button><button id="moveLater" class="pill">Později →</button></div><p id="orderStatus" class="fine" role="status"></p></div></section><section id="drive" class="settings-panel" hidden><label class="option">Kvalita <select id="quality"><option value="high">Nejvyšší dostupná</option><option value="auto">Automatická – kvalita / stabilita</option><option value="save">Úsporná</option></select></label><label class="option"><input type="checkbox" id="fallback"> Při výpadcích použít nižší kvalitu</label><label class="option"><input type="checkbox" id="wake"> Nezhasínat displej</label><p class="wake-state" id="wakeStatus">Ověřuji podporu displeje…</p><p class="fine">Po návratu signálu se rádio zkusí znovu připojit. Nastavení a výběr stanic měňte před jízdou.</p></section><section id="installPanel" class="settings-panel" hidden><button id="install" class="pill">Instalovat aplikaci</button><p class="fine" id="installHint"></p>
+.settings-tabs{flex-wrap:wrap}.settings-tabs button{flex:1 1 0}
+@media(max-width:560px){.settings-tabs button{flex-basis:30%}}
+.visual-styles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.visual-style{display:flex;flex-direction:column;align-items:center;text-align:center;padding:4px 2px 6px;gap:2px;min-width:0;background:#00000026}
+.visual-style canvas{display:block;width:min(100%,15dvh,130px);aspect-ratio:1}
+.visual-style[aria-pressed=true]{border-color:var(--cyan);outline:1px solid var(--cyan)}
+.visual-style .icon-style-label{font-size:clamp(10px,2.7vw,14px);line-height:1.15;overflow-wrap:anywhere}
+.visual-style small{display:block;color:var(--muted);font-size:9px;line-height:1.12}
+@media (orientation:landscape){.visual-style canvas{width:min(100%,19dvh,120px)}}
+</style><title>Rádio 1.9.0 – Česká rádia</title></head><body data-theme="neon"><div class="backdrop" aria-hidden="true"><div class="glow"></div><svg viewBox="0 0 600 1000" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="wave"><stop stop-color="#00cfff"/><stop offset=".5" stop-color="#755bff"/><stop offset="1" stop-color="#ff19aa"/></linearGradient><filter id="light"><feGaussianBlur stdDeviation="9"/></filter></defs><g fill="none" stroke="url(#wave)"><path d="M-100 270 Q140 0 330 320 T740 200 M-120 690 Q120 780 250 530 T760 430" stroke-width="18" filter="url(#light)"/><path d="M-100 270 Q140 0 330 320 T740 200 M-120 690 Q120 780 250 530 T760 430" stroke-width="2.5"/><g opacity=".28" stroke-width="1"><path d="M-100 305 Q140 35 330 355 T740 235 M-100 315 Q140 45 330 365 T740 245 M-100 325 Q140 55 330 375 T740 255 M-120 715 Q120 805 250 555 T760 455 M-120 725 Q120 815 250 565 T760 465"/></g></g></svg><canvas id="seasonalCanvas" hidden></canvas></div><div class="app"><header><div class="brand"><svg class="brand-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="24" cy="16" r="3" fill="currentColor"/><path d="M18 42l6-20 6 20M20 33h8M13 8a12 12 0 0 0 0 17M35 8a12 12 0 0 1 0 17M6 3a21 21 0 0 0 0 27M42 3a21 21 0 0 1 0 27"/></svg><div><h1>Česká rádia</h1><p>Internetové rádio z celé ČR</p></div></div><div class="headbuttons"><button id="settingsOpen" class="round" aria-label="Nastavení" title="Nastavení"></button></div></header><main><section class="player" aria-label="Přehrávač"><div class="station-stage"><canvas id="visualizer" class="visualizer" aria-hidden="true"></canvas><div class="station-art" id="art"><span class="station-mark">RÁDIO</span></div></div><div class="track"><div class="live" id="state" role="status">Připraveno k poslechu</div><h2 id="song">Vyberte rádio</h2><p id="artist">České internetové stanice</p><p id="stationName"></p><p id="streamInfo" class="fine"></p></div><div class="controls"><button id="favorite" class="round" aria-label="Přidat mezi oblíbené" aria-pressed="false"></button><button id="previous" class="skip" aria-label="Předchozí stanice"></button><button id="play" class="play" aria-label="Přehrát"></button><button id="next" class="skip" aria-label="Další stanice"></button><button id="mute" class="round" aria-label="Ztlumit"></button></div><div class="volume"><span id="smallVolume"></span><input type="range" id="volume" min="0" max="100" value="75" aria-label="Hlasitost"><span id="largeVolume"></span></div><p id="notice" class="notice" role="status"></p></section></main><footer id="favoriteFooter"><div id="favoriteDock" class="favorite-dock" role="group" aria-label="Oblíbené stanice"></div></footer></div><section id="drawer" class="drawer" hidden aria-label="Seznam rádií"><div class="drawer-head"><h2 id="drawerTitle">Všechna rádia</h2><button id="catalogOpen" class="pill" aria-label="Přidat stanice">+ Přidat</button><button id="closeDrawer" class="round" aria-label="Skrýt seznam"></button></div><div class="searchline"><input id="search" type="search" placeholder="Hledat rádio…" aria-label="Hledat rádio"><button id="refresh" class="round" aria-label="Aktualizovat katalog"></button></div><p class="catalog" id="catalogStatus" role="status"></p><div id="stations" class="stations"></div><div class="pagebar"><button id="pagePrev" aria-label="Předchozí stránka">‹ Předchozí</button><span id="pageCount"></span><button id="pageNext" aria-label="Další stránka">Další ›</button></div></section><dialog id="settings"><div class="dialog-head"><h2>Nastavení rádia</h2><button id="settingsClose" class="round" aria-label="Zavřít"></button></div><div class="settings-tabs" aria-label="Nastavení"><button data-panel="appearance" aria-pressed="true">Pozadí</button><button data-panel="iconPanel" aria-pressed="false">Styl ikon</button><button data-panel="visualPanel" aria-pressed="false">Vizualizace</button><button data-panel="radioPanel" aria-pressed="false">Rádia</button><button data-panel="drive" aria-pressed="false">Auto a zvuk</button><button data-panel="installPanel" aria-pressed="false">Instalace</button></div><section id="appearance" class="settings-panel"><div class="themes" id="themes"></div><label class="option"><input type="checkbox" id="autoTheme"> Automaticky střídat pozadí (60 s)</label><label class="option"><input type="checkbox" id="animate"> Hudební animace</label><label class="option"><input type="checkbox" id="seasonMotion"> Animace pozadí</label></section><section id="iconPanel" class="settings-panel" hidden><div id="iconStyles" class="themes icon-styles" role="group" aria-label="Styl ikon"></div><p class="fine" id="iconStatus" role="status"></p></section><section id="visualPanel" class="settings-panel" hidden><div id="visualStyles" class="visual-styles" role="group" aria-label="Vizualizace kolem ikony"></div><p class="fine" id="visualStatus" role="status"></p></section><section id="radioPanel" class="settings-panel" hidden><div class="radio-actions"><button id="manageStations" class="pill">Moje rádia</button><button id="addStations" class="pill">Přidat rádio</button></div><div id="favoriteOrder" hidden><label for="orderStation">Pořadí oblíbených</label><select id="orderStation"></select><div class="radio-actions"><button id="moveEarlier" class="pill">← Dříve</button><button id="moveLater" class="pill">Později →</button></div><p id="orderStatus" class="fine" role="status"></p></div></section><section id="drive" class="settings-panel" hidden><label class="option">Kvalita <select id="quality"><option value="high">Nejvyšší dostupná</option><option value="auto">Automatická – kvalita / stabilita</option><option value="save">Úsporná</option></select></label><label class="option"><input type="checkbox" id="fallback"> Při výpadcích použít nižší kvalitu</label><label class="option"><input type="checkbox" id="wake"> Nezhasínat displej</label><p class="wake-state" id="wakeStatus">Ověřuji podporu displeje…</p><p class="fine">Po návratu signálu se rádio zkusí znovu připojit. Nastavení a výběr stanic měňte před jízdou.</p></section><section id="installPanel" class="settings-panel" hidden><button id="install" class="pill">Instalovat aplikaci</button><p class="fine" id="installHint"></p>
 <button id="upgradeApp" class="pill" disabled>Zkontrolovat aktualizaci</button>
 <p id="upgradeStatus" class="fine" role="status"></p>
 <button id="exportBackup" class="pill">Stáhnout zálohu</button>
 <button id="importBackup" class="pill">Obnovit ze souboru</button>
 <input id="backupFile" type="file" accept=".json,application/json" hidden>
 <button id="restoreLocalBackup" class="pill" hidden>Obnovit zálohu před aktualizací</button>
-<p id="backupStatus" class="fine" role="status">Záloha ukládá oblíbené, přidané stanice a nastavení.</p><p class="fine">Rádio 1.8.3.2 · Katalog: Radio Browser.</p></section></dialog><audio id="audio" preload="none" playsinline></audio><audio id="analysisAudio" preload="none" crossorigin="anonymous" playsinline></audio><script src="station-icons.js"></script><script>
+<p id="backupStatus" class="fine" role="status">Záloha ukládá oblíbené, přidané stanice a nastavení.</p><p class="fine">Rádio 1.9.0 · Katalog: Radio Browser.</p></section></dialog><audio id="audio" preload="none" playsinline></audio><audio id="analysisAudio" preload="none" crossorigin="anonymous" playsinline></audio><script src="station-icons.js"></script><script>
 'use strict';
 const $=id=>document.getElementById(id);
 const directAudio=$('audio'), analysisAudio=$('analysisAudio');
@@ -130,10 +139,288 @@ function streamFailure(reason){
   }
   recover(reason);
 }
+const TAU=Math.PI*2;
+const visualStyles=[
+  ['auto','Podle pozadí','Sezónní automaticky'],
+  ['ring','Prstenec','Spektrum v kruhu'],
+  ['snowflake','Sněhová vločka','Zima'],
+  ['wreath','Vánoční věnec','Vánoce'],
+  ['fireworks','Ohňostroj','Silvestr'],
+  ['ripples','Vlnky','Pulzující kruhy'],
+  ['wave','Zvuková vlna','Plynulá křivka'],
+  ['stars','Hvězdný vír','Rotující hvězdy'],
+];
+const seasonalVisuals={winter:'snowflake',christmas:'wreath',newyear:'fireworks'};
+function resolvedVisual(style=prefs.visual){
+  if(style==='auto'||!visualStyles.some(([key])=>key===style))return seasonalVisuals[prefs.theme]||'ring';
+  return style;
+}
+function seeded(seed){return()=>{seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+const visualStates=new WeakMap();
+function visualState(canvas){
+  let state=visualStates.get(canvas);
+  if(!state){state={clock:0,lastBurst:-9,nextBurst:0,prevBass:0,sparks:[],ripples:[],count:0,flakes:null,cache:null,cacheKey:''};visualStates.set(canvas,state);}
+  return state;
+}
+function beatTrigger(S,gap,interval){
+  const state=S.state;
+  if(!S.moving||!S.dt)return false;
+  state.clock+=S.dt;
+  const beat=S.analysed&&S.bass>.48&&S.bass-state.prevBass>.035&&state.clock-state.lastBurst>gap;
+  state.prevBass=S.bass;
+  if(beat||state.clock>=state.nextBurst){state.lastBurst=state.clock;state.nextBurst=state.clock+interval*(.75+Math.random()*.5);return true;}
+  return false;
+}
+function cachedLayer(S,key,paint){
+  const state=S.state,full=`${key}|${S.w}|${S.h}|${S.scale}`;
+  if(state.cacheKey!==full){
+    const layer=document.createElement('canvas');
+    layer.width=Math.round(S.w*S.scale);layer.height=Math.round(S.h*S.scale);
+    const g=layer.getContext('2d');g.setTransform(S.scale,0,0,S.scale,0,0);paint(g);
+    state.cache=layer;state.cacheKey=full;
+  }
+  S.ctx.drawImage(state.cache,0,0,S.w,S.h);
+}
+function smoothLoop(ctx,points){
+  const n=points.length;
+  ctx.beginPath();
+  ctx.moveTo((points[n-1][0]+points[0][0])/2,(points[n-1][1]+points[0][1])/2);
+  for(let i=0;i<n;i++){const p=points[i],q=points[(i+1)%n];ctx.quadraticCurveTo(p[0],p[1],(p[0]+q[0])/2,(p[1]+q[1])/2);}
+  ctx.closePath();
+}
+function glowDot(ctx,x,y,radius,color,alpha){
+  const g=ctx.createRadialGradient(x,y,0,x,y,radius);
+  g.addColorStop(0,color);g.addColorStop(1,'transparent');
+  ctx.globalAlpha=alpha;ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,radius,0,TAU);ctx.fill();
+}
 const ringAngles=Array.from({length:72},(_,i)=>{
-  const angle=i*Math.PI/36;
-  return {x:Math.cos(angle),y:Math.sin(angle),bin:1+Math.round(Math.pow(Math.abs(Math.cos(angle)),2)*56)};
+  const angle=i*Math.PI/36,c2=Math.pow(Math.abs(Math.cos(angle)),2);
+  return {x:Math.cos(angle),y:Math.sin(angle),k:Math.pow(c2*56/78,2/3)};
 });
+const visualPainters={
+  ring(S){
+    const {ctx,x,y,size,w,h,playing,moving,t,cyan,pink}=S,r=size*(.345+S.pulse*.034);
+    const light=ctx.createRadialGradient(x,y,size*.15,x,y,size*.46);
+    light.addColorStop(0,'transparent');light.addColorStop(.58,cyan);light.addColorStop(.76,pink);light.addColorStop(1,'transparent');
+    const spectrum=ctx.createLinearGradient(x-size*.5,y-size*.5,x+size*.5,y+size*.5);
+    spectrum.addColorStop(0,cyan);spectrum.addColorStop(.48,'#8975ff');spectrum.addColorStop(.74,pink);spectrum.addColorStop(1,'#ffb05b');
+    ctx.globalAlpha=playing?.36:.12;ctx.fillStyle=light;ctx.fillRect(0,0,w,h);
+    ctx.globalAlpha=playing?.43:.24;ctx.strokeStyle=spectrum;ctx.lineWidth=playing?12:7;
+    ctx.beginPath();ctx.arc(x,y,r,0,TAU);ctx.stroke();
+    ctx.globalAlpha=playing?1:.46;ctx.lineWidth=playing?3.2:1.6;
+    ctx.beginPath();ctx.arc(x,y,r,0,TAU);ctx.stroke();
+    ctx.globalAlpha=playing?.65:.21;ctx.lineWidth=playing?1.8:1;
+    ctx.beginPath();ctx.arc(x,y,r*.92,0,TAU);ctx.stroke();
+    ctx.globalAlpha=playing?.98:.25;ctx.lineWidth=playing?2:1;ctx.beginPath();
+    for(let i=0;i<ringAngles.length;i++){
+      const point=ringAngles[i];
+      const energy=S.analysed?S.energy(point.k):moving?.36+.29*Math.sin(t*2.35+i*.37):.09;
+      const start=r+4,end=Math.min(size*.485,start+size*(.015+energy*.14)*(i%3===0?1:.72));
+      ctx.moveTo(x+point.x*start,y+point.y*start);ctx.lineTo(x+point.x*end,y+point.y*end);
+    }
+    ctx.stroke();
+    for(let i=0;i<20;i++){
+      const angle=i*2.39996+(moving?t*(i%2?.13:-.09):0),dist=r*(.55+(i%7)*.055);
+      ctx.fillStyle=i%3?cyan:pink;ctx.globalAlpha=(playing?.32:.17)+(i%4)*.06;
+      ctx.beginPath();ctx.arc(x+Math.cos(angle)*dist,y+Math.sin(angle)*dist,i%3===0?1.5:.85,0,TAU);ctx.fill();
+    }
+  },
+  snowflake(S){
+    const {ctx,x,y,size,w,h,t,playing,moving,state}=S,A=playing?1:.45,ice='#eefaff';
+    const halo=ctx.createRadialGradient(x,y,size*.2,x,y,size*.5);
+    halo.addColorStop(0,'transparent');halo.addColorStop(.62,S.cyan);halo.addColorStop(1,'transparent');
+    ctx.globalAlpha=.2*A;ctx.fillStyle=halo;ctx.fillRect(0,0,w,h);
+    const rot=moving?t*.07:0,r0=size*(.3+S.pulse*.025);
+    ctx.lineCap='round';ctx.lineJoin='round';
+    const energyOf=k=>S.analysed?S.energy(k):moving?.42+.3*Math.sin(t*1.9+k*31):.2;
+    for(let pass=0;pass<2;pass++){
+      ctx.strokeStyle=pass?ice:S.cyan;ctx.globalAlpha=(pass?.95:.32)*A;ctx.lineWidth=pass?Math.max(1.4,size*.0065):Math.max(5,size*.024);
+      ctx.beginPath();
+      for(let i=0;i<=6;i++){const a=rot+i*Math.PI/3+Math.PI/6,px=x+Math.cos(a)*r0*.93,py=y+Math.sin(a)*r0*.93;i?ctx.lineTo(px,py):ctx.moveTo(px,py);}
+      for(let i=0;i<6;i++){
+        const a=rot+i*Math.PI/3,ca=Math.cos(a),sa=Math.sin(a),k=(i%3)/3+.03;
+        const len=size*(.055+energyOf(k)*.13);
+        ctx.moveTo(x+ca*r0*.93,y+sa*r0*.93);ctx.lineTo(x+ca*(r0+len),y+sa*(r0+len));
+        for(let j=1;j<=3;j++){
+          const d=r0+len*j/4,bl=len*(.46-j*.1)*(.55+energyOf(k+j*.07)*.8);
+          for(const side of [-1,1]){const b=a+side*Math.PI/3;ctx.moveTo(x+ca*d,y+sa*d);ctx.lineTo(x+ca*d+Math.cos(b)*bl,y+sa*d+Math.sin(b)*bl);}
+        }
+        const m=a+Math.PI/6,ml=size*(.018+energyOf(k+.5)*.055),mc=Math.cos(m),ms=Math.sin(m);
+        ctx.moveTo(x+mc*r0*.93,y+ms*r0*.93);ctx.lineTo(x+mc*(r0+ml),y+ms*(r0+ml));
+      }
+      ctx.stroke();
+    }
+    if(!state.flakes){const rnd=seeded(7);state.flakes=Array.from({length:46},()=>({x:rnd(),y:rnd(),s:.4+rnd()*1.3,v:.035+rnd()*.06,p:rnd()*TAU}));}
+    ctx.fillStyle=ice;
+    for(const f of state.flakes){
+      if(moving&&S.dt){f.y+=S.dt*f.v*(1+S.pulse*2.5);if(f.y>1.04){f.y=-.04;f.x=Math.random();}}
+      ctx.globalAlpha=(.3+f.s*.32)*A;ctx.beginPath();
+      ctx.arc((f.x+.02*Math.sin(t*.8+f.p))*w,f.y*h,f.s*size/210,0,TAU);ctx.fill();
+    }
+  },
+  wreath(S){
+    const {ctx,x,y,size,t,playing,moving}=S,A=playing?1:.55,r=size*.36;
+    const pulseScale=1+S.pulse*.025;
+    ctx.save();ctx.translate(x,y);ctx.scale(pulseScale,pulseScale);ctx.translate(-x,-y);
+    ctx.globalAlpha=A;
+    cachedLayer(S,'wreath',g=>{
+      const rnd=seeded(11);g.lineCap='round';
+      g.strokeStyle='#0f3a22';g.lineWidth=size*.075;g.beginPath();g.arc(x,y,r,0,TAU);g.stroke();
+      const greens=['#1d5c35','#2b7a46','#3c9457','#17482b','#4aa564'];
+      for(let i=0;i<300;i++){
+        const a=rnd()*TAU,d=r+(rnd()-.5)*size*.075,len=size*(.022+rnd()*.03),dir=a+Math.PI/2*(rnd()<.5?1:-1)+(rnd()-.5)*.9;
+        const sx=x+Math.cos(a)*d,sy=y+Math.sin(a)*d;
+        g.strokeStyle=greens[i%5];g.lineWidth=size*(.005+rnd()*.004);
+        g.beginPath();g.moveTo(sx,sy);g.lineTo(sx+Math.cos(dir)*len,sy+Math.sin(dir)*len);g.stroke();
+      }
+      for(let i=0;i<9;i++){
+        const a=-Math.PI/2+(i+.5)*TAU/9+.2,bx=x+Math.cos(a)*(r+size*.02),by=y+Math.sin(a)*(r+size*.02);
+        for(let j=0;j<3;j++){g.fillStyle=j===1?'#b5102c':'#e0233f';g.beginPath();g.arc(bx+Math.cos(j*2.1)*size*.011,by+Math.sin(j*2.1)*size*.011,size*.009,0,TAU);g.fill();}
+      }
+      const bx=x,by=y+r;g.fillStyle='#d4213d';g.strokeStyle='#8e0d24';g.lineWidth=size*.004;
+      for(const side of [-1,1]){
+        g.beginPath();g.ellipse(bx+side*size*.045,by-size*.006,size*.048,size*.026,side*-.35,0,TAU);g.fill();g.stroke();
+        g.beginPath();g.moveTo(bx,by);g.lineTo(bx+side*size*.06,by+size*.085);g.lineTo(bx+side*size*.035,by+size*.078);g.lineTo(bx+side*size*.008,by+size*.012);g.closePath();g.fill();g.stroke();
+      }
+      g.fillStyle='#f04a63';g.beginPath();g.arc(bx,by,size*.016,0,TAU);g.fill();g.stroke();
+    });
+    ctx.restore();
+    const colors=['#ff4b4b','#ffd25a','#4fb6ff','#7dff8a','#ff7be5'];
+    ctx.globalCompositeOperation='lighter';
+    let n=0;
+    for(let i=0;i<20;i++){
+      const a=-Math.PI/2+i*TAU/20;
+      if(Math.abs(Math.atan2(Math.sin(a-Math.PI/2),Math.cos(a-Math.PI/2)))<.42||i===0)continue;
+      const d=(r+(n%2?size*.022:-size*.018))*pulseScale,bx=x+Math.cos(a)*d,by=y+Math.sin(a)*d,c=colors[n%5];
+      const b=!playing?.28:S.analysed?Math.min(1,.15+S.energy((n%7)/7+.02)*1.05):moving?.5+.5*Math.sin(t*3.1+n*1.7):.6;
+      glowDot(ctx,bx,by,size*(.025+.05*b),c,.85*b*A);
+      ctx.globalAlpha=(.55+.45*b)*A;ctx.fillStyle=c;ctx.beginPath();ctx.arc(bx,by,size*.011,0,TAU);ctx.fill();
+      ctx.globalAlpha=.7*b*A;ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(bx-size*.003,by-size*.003,size*.004,0,TAU);ctx.fill();
+      n++;
+    }
+    const sx=x,sy=y-r*pulseScale,sr=size*(.04+S.pulse*.012),spin=moving?Math.sin(t*.9)*.15:0;
+    glowDot(ctx,sx,sy,sr*2.6,'#ffd76a',(playing?.55+S.pulse*.4:.25));
+    ctx.globalCompositeOperation='source-over';
+    ctx.globalAlpha=A;ctx.fillStyle='#ffd34d';ctx.strokeStyle='#fff3b0';ctx.lineWidth=size*.004;ctx.beginPath();
+    for(let i=0;i<10;i++){const a=-Math.PI/2+spin+i*Math.PI/5,rr=i%2?sr*.45:sr;ctx.lineTo(sx+Math.cos(a)*rr,sy+Math.sin(a)*rr);}
+    ctx.closePath();ctx.fill();ctx.stroke();
+  },
+  fireworks(S){
+    const {ctx,x,y,size,t,dt,playing,moving,state}=S,A=playing?1:.45;
+    const colors=['#ffd36b','#ff6b9a','#7fe3ff','#c7a2ff','#9dffb0',S.pink,S.cyan];
+    ctx.globalCompositeOperation='lighter';
+    const r=size*(.34+S.pulse*.03);
+    for(let i=0;i<54;i++){
+      const a=i*TAU/54+(moving?t*.05:0),k=1-Math.abs(i/27-1);
+      const e=S.analysed?S.energy(k*.9+.02):moving?.35+.3*Math.sin(t*2.6+i*.9):.15;
+      const d=r+e*size*.045;
+      ctx.globalAlpha=(.2+e*.65)*A;ctx.fillStyle=colors[i%5];
+      ctx.beginPath();ctx.arc(x+Math.cos(a)*d,y+Math.sin(a)*d,size*(.003+e*.006),0,TAU);ctx.fill();
+    }
+    if(!moving){
+      state.sparks.length=0;
+      const rnd=seeded(5);
+      for(let b=0;b<3;b++){
+        const a=-2.2+b*1.5,cx=x+Math.cos(a)*size*.38,cy=y+Math.sin(a)*size*.36,c=colors[b*2%7];
+        ctx.strokeStyle=c;ctx.lineWidth=size*.005;ctx.globalAlpha=.4*A;ctx.beginPath();
+        for(let i=0;i<14;i++){const ra=i*TAU/14+rnd()*.2,l1=size*.025,l2=size*(.06+rnd()*.03);ctx.moveTo(cx+Math.cos(ra)*l1,cy+Math.sin(ra)*l1);ctx.lineTo(cx+Math.cos(ra)*l2,cy+Math.sin(ra)*l2);}
+        ctx.stroke();
+      }
+      ctx.globalCompositeOperation='source-over';
+      return;
+    }
+    if(beatTrigger(S,.26,S.analysed?1.3:.6)){
+      const a=Math.random()*TAU,d=size*(.37+Math.random()*.09),cx=x+Math.cos(a)*d,cy=y+Math.sin(a)*d*.9;
+      const c1=colors[Math.floor(Math.random()*colors.length)],c2=colors[Math.floor(Math.random()*colors.length)];
+      const count=26+Math.floor(Math.random()*16),power=size*(.36+Math.random()*.22)*(1+S.bass*.5);
+      for(let i=0;i<count;i++){
+        const ang=i/count*TAU+Math.random()*.2,sp=power*(.55+Math.random()*.45);
+        state.sparks.push({x:cx,y:cy,vx:Math.cos(ang)*sp,vy:Math.sin(ang)*sp,life:0,max:1.1+Math.random()*.6,c:i%3?c1:c2});
+      }
+      glowDot(ctx,cx,cy,size*.09,'#fff6d8',.7*A);
+      if(state.sparks.length>520)state.sparks.splice(0,state.sparks.length-520);
+    }
+    const drag=Math.pow(.25,dt),gravity=size*.2*dt;
+    ctx.lineCap='round';ctx.lineWidth=Math.max(1.4,size*.009);
+    state.sparks=state.sparks.filter(p=>{
+      p.vx*=drag;p.vy=p.vy*drag+gravity;p.x+=p.vx*dt;p.y+=p.vy*dt;p.life+=dt;
+      if(p.life>=p.max)return false;
+      const fade=Math.pow(1-p.life/p.max,.8),flicker=p.life/p.max>.6?.6+.4*Math.sin(p.life*60+p.x):1;
+      ctx.globalAlpha=fade*flicker*A;ctx.strokeStyle=p.c;
+      ctx.beginPath();ctx.moveTo(p.x-p.vx*.1,p.y-p.vy*.1);ctx.lineTo(p.x,p.y);ctx.stroke();
+      return true;
+    });
+    ctx.globalCompositeOperation='source-over';
+  },
+  ripples(S){
+    const {ctx,x,y,size,playing,moving,state,t}=S,A=playing?1:.45,r0=size*(.3+S.pulse*.025);
+    if(beatTrigger(S,.22,S.analysed?.95:.6))state.ripples.push({age:0,strength:S.analysed?.45+S.bass*.8:.75,color:state.count++%2});
+    let list=state.ripples;
+    if(moving){
+      for(const ripple of list)ripple.age+=S.dt*(.5+S.pulse*.55);
+      list=state.ripples=list.filter(ripple=>ripple.age<1);
+    }else list=[{age:.22,strength:.6,color:0},{age:.52,strength:.55,color:1},{age:.82,strength:.5,color:0}];
+    for(const ripple of list){
+      const rr=r0+ripple.age*size*.19,fade=Math.pow(1-ripple.age,1.4)*ripple.strength;
+      ctx.strokeStyle=ripple.color?S.pink:S.cyan;
+      ctx.globalAlpha=fade*.35*A;ctx.lineWidth=size*.02*(1-ripple.age*.6);ctx.beginPath();ctx.arc(x,y,rr,0,TAU);ctx.stroke();
+      ctx.globalAlpha=Math.min(1,fade*1.2)*A;ctx.lineWidth=Math.max(1,size*.006);ctx.beginPath();ctx.arc(x,y,rr,0,TAU);ctx.stroke();
+    }
+    ctx.strokeStyle=S.cyan;ctx.globalAlpha=.3*A;ctx.lineWidth=size*.03;ctx.beginPath();ctx.arc(x,y,r0,0,TAU);ctx.stroke();
+    ctx.globalAlpha=.95*A;ctx.lineWidth=Math.max(1.5,size*.008);ctx.beginPath();ctx.arc(x,y,r0,0,TAU);ctx.stroke();
+    ctx.fillStyle='#fff';
+    for(let i=0;i<60;i++){
+      const a=i*TAU/60,k=1-Math.abs(i/30-1),e=S.analysed?S.energy(k*.9+.02):moving?.35+.3*Math.sin(t*2.2+i*.6):.12,d=r0+size*(.016+e*.035);
+      ctx.globalAlpha=(.25+e*.7)*A;ctx.beginPath();ctx.arc(x+Math.cos(a)*d,y+Math.sin(a)*d,size*(.0025+e*.004),0,TAU);ctx.fill();
+    }
+  },
+  wave(S){
+    const {ctx,x,y,size,t,playing,moving}=S,A=playing?1:.45,N=96,r=size*(.32+S.pulse*.02);
+    const layers=[{amp:.15,phase:0,color:S.cyan,shift:0},{amp:.1,phase:1.7,color:S.pink,shift:.18}];
+    for(const layer of layers){
+      const points=[];
+      for(let i=0;i<N;i++){
+        const a=i/N*TAU-Math.PI/2,k=1-Math.abs(i/N*2-1);
+        const e=S.analysed?S.energy(Math.min(1,k*.8+.02+layer.shift)):moving?.38+.28*Math.sin(t*1.8+i*.27+layer.phase)*Math.sin(t*.7+i*.09+layer.phase):.12;
+        const rad=r+size*.01+e*size*layer.amp*(playing?1:.5);
+        points.push([x+Math.cos(a)*rad,y+Math.sin(a)*rad]);
+      }
+      smoothLoop(ctx,points);
+      if(!layer.shift){
+        const fill=ctx.createRadialGradient(x,y,r*.8,x,y,r+size*.17);
+        fill.addColorStop(0,'transparent');fill.addColorStop(.4,layer.color);fill.addColorStop(1,'transparent');
+        ctx.globalAlpha=.28*A;ctx.fillStyle=fill;ctx.fill();
+      }
+      ctx.strokeStyle=layer.color;ctx.lineJoin='round';
+      ctx.globalAlpha=.3*A;ctx.lineWidth=size*.022;ctx.stroke();
+      ctx.globalAlpha=.95*A;ctx.lineWidth=Math.max(1.4,size*.007);ctx.stroke();
+    }
+  },
+  stars(S){
+    const {ctx,x,y,size,t,playing,moving,state}=S,A=playing?1:.45;
+    if(!state.starfield){const rnd=seeded(23);state.starfield=Array.from({length:120},(_,i)=>({a:rnd()*TAU,d:.29+Math.pow(rnd(),.8)*.2,s:.5+rnd()*1.5,v:(.15+rnd()*.35)*(i%5?1:-1),k:rnd(),tw:rnd()*TAU}));}
+    const spin=moving?(state.spin=(state.spin||0)+S.dt*(.25+S.pulse*1.4)):(state.spin||0);
+    ctx.globalCompositeOperation='lighter';
+    const halo=ctx.createRadialGradient(x,y,size*.22,x,y,size*.5);
+    halo.addColorStop(0,'transparent');halo.addColorStop(.45,S.pink);halo.addColorStop(.7,S.cyan);halo.addColorStop(1,'transparent');
+    ctx.globalAlpha=.3*A;ctx.fillStyle=halo;ctx.fillRect(0,0,S.w,S.h);
+    for(let i=0;i<state.starfield.length;i++){
+      const s=state.starfield[i],e=S.analysed?S.energy(s.k*.85+.02):moving?.4+.35*Math.sin(t*2.4+s.tw):.2;
+      const a=s.a+spin*s.v,d=size*(s.d+e*.025),px=x+Math.cos(a)*d,py=y+Math.sin(a)*d;
+      const rad=size*.0045*s.s*(1+e*1.2),c=i%3?'#ffffff':i%2?S.cyan:S.pink;
+      ctx.globalAlpha=Math.min(1,.4+e*.7)*A;ctx.fillStyle=c;ctx.beginPath();ctx.arc(px,py,rad,0,TAU);ctx.fill();
+      if(s.s>1.4&&e>.35){
+        ctx.strokeStyle=c;ctx.lineWidth=Math.max(.6,size*.002);ctx.beginPath();
+        ctx.moveTo(px-rad*4,py);ctx.lineTo(px+rad*4,py);ctx.moveTo(px,py-rad*4);ctx.lineTo(px,py+rad*4);ctx.stroke();
+      }
+    }
+    ctx.globalCompositeOperation='source-over';
+  },
+};
+function paintVisual(style,S){
+  const painter=visualPainters[style]||visualPainters.ring;
+  S.ctx.save();painter(S);S.ctx.restore();S.ctx.globalAlpha=1;
+}
 let lastRingPaint=0,ringPalette;
 function drawRing(time=0){
   frameId=0;
@@ -145,52 +432,27 @@ function drawRing(time=0){
   const moving=playing&&prefs.animate&&!reducedMotion?.matches&&!document.hidden;
   if(moving)frameId=requestAnimationFrame(drawRing);
   if(time&&time-lastRingPaint<31)return;
+  const dt=moving&&time&&lastRingPaint?Math.min(.1,(time-lastRingPaint)/1000):moving?.033:0;
   lastRingPaint=time;
   const analysed=moving&&audio===analysisAudio&&!audio.paused&&analyser;
   if(analysed)analyser.getByteFrequencyData(frequencyData);
   const bass=analysed?(frequencyData[1]+frequencyData[2]+frequencyData[3])/765:0;
   pulse=analysed?Math.max(bass,pulse*.83):0;
   const width=Math.round(w*scale),height=Math.round(h*scale);
-  if(canvas.width!==width||canvas.height!==height){canvas.width=width;canvas.height=height;ringPalette=null;}
+  if(canvas.width!==width||canvas.height!==height){canvas.width=width;canvas.height=height;}
   ctx.setTransform(scale,0,0,scale,0,0);ctx.clearRect(0,0,w,h);
-  const x=w/2,y=h/2,size=Math.min(w,h),r=size*(.345+pulse*.034);
   if(!ringPalette){
     const theme=getComputedStyle(document.body);
-    const cyan=theme.getPropertyValue('--cyan').trim(),pink=theme.getPropertyValue('--pink').trim();
-    const light=ctx.createRadialGradient(x,y,size*.15,x,y,size*.46);
-    light.addColorStop(0,'transparent');light.addColorStop(.58,cyan);light.addColorStop(.76,pink);light.addColorStop(1,'transparent');
-    const spectrum=ctx.createLinearGradient(x-size*.5,y-size*.5,x+size*.5,y+size*.5);
-    spectrum.addColorStop(0,cyan);spectrum.addColorStop(.48,'#8975ff');spectrum.addColorStop(.74,pink);spectrum.addColorStop(1,'#ffb05b');
-    ringPalette={light,spectrum,cyan,pink};
+    ringPalette={cyan:theme.getPropertyValue('--cyan').trim()||'#00cfff',pink:theme.getPropertyValue('--pink').trim()||'#ff167b'};
   }
-  const {light,spectrum,cyan,pink}=ringPalette,t=time/1000;
-  ctx.globalAlpha=playing ? .36 : .12;ctx.fillStyle=light;ctx.fillRect(0,0,w,h);
-  ctx.globalAlpha=playing ? .43 : .24;ctx.strokeStyle=spectrum;ctx.lineWidth=playing ? 12 : 7;
-  ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.stroke();
-  ctx.globalAlpha=playing ? 1 : .46;ctx.lineWidth=playing ? 3.2 : 1.6;
-  ctx.beginPath();ctx.arc(x,y,r,0,Math.PI*2);ctx.stroke();
-  ctx.globalAlpha=playing ? .65 : .21;ctx.lineWidth=playing ? 1.8 : 1;
-  ctx.beginPath();ctx.arc(x,y,r*.92,0,Math.PI*2);ctx.stroke();
-  ctx.globalAlpha=playing ? .98 : .25;ctx.lineWidth=playing ? 2 : 1;ctx.beginPath();
-  for(let i=0;i<ringAngles.length;i++){
-    const point=ringAngles[i];
-    const energy=analysed ? Math.sqrt(frequencyData[point.bin]/255) : moving ? .36+.29*Math.sin(t*2.35+i*.37) : .09;
-    const start=r+4,end=Math.min(size*.485,start+size*(.015+energy*.14)*(i%3===0?1:.72));
-    ctx.moveTo(x+point.x*start,y+point.y*start);ctx.lineTo(x+point.x*end,y+point.y*end);
-  }
-  ctx.stroke();
-  for(let i=0;i<20;i++){
-    const angle=i*2.39996+(moving?t*(i%2?.13:-.09):0),dist=r*(.55+(i%7)*.055);
-    ctx.fillStyle=i%3?cyan:pink;ctx.globalAlpha=(playing?.32:.17)+(i%4)*.06;
-    ctx.beginPath();ctx.arc(x+Math.cos(angle)*dist,y+Math.sin(angle)*dist,i%3===0?1.5:.85,0,Math.PI*2);ctx.fill();
-  }
-  ctx.globalAlpha=1;
+  const energy=k=>{const bin=1+Math.round(Math.pow(Math.min(1,Math.max(0,k)),1.5)*78);return Math.sqrt((frequencyData[bin]+frequencyData[bin+1])/510);};
+  paintVisual(resolvedVisual(),{ctx,w,h,x:w/2,y:h/2,size:Math.min(w,h),scale,t:time/1000,dt,playing,moving,analysed:!!analysed,bass,pulse,energy,cyan:ringPalette.cyan,pink:ringPalette.pink,state:visualState(canvas)});
 }
 function refreshRing(){if(frameId)cancelAnimationFrame(frameId);ringPalette=null;drawRing();}
 const paths={search:'<circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/>',settings:'<circle cx="12" cy="12" r="3"/><path d="m9 2 6 0 1 4 4 1 2 5-3 3v4l-5 3-3-3-4 1-4-4 1-4-2-3 3-5 4 1Z"/>',down:'<path d="m6 9 6 6 6-6"/>',up:'<path d="m6 15 6-6 6 6"/>',heart:'<path d="M20.8 8.6c0 4.3-8.8 9.5-8.8 9.5S3.2 12.9 3.2 8.6a4.7 4.7 0 0 1 8.8-2.3 4.7 4.7 0 0 1 8.8 2.3Z"/>',heartfill:'<path fill="currentColor" d="M20.8 8.6c0 4.3-8.8 9.5-8.8 9.5S3.2 12.9 3.2 8.6a4.7 4.7 0 0 1 8.8-2.3 4.7 4.7 0 0 1 8.8 2.3Z"/>',play:'<path fill="currentColor" d="m8 4 13 8L8 20Z"/>',pause:'<path stroke-width="4" d="M9 5v14m6-14v14"/>',previous:'<path fill="currentColor" d="m18 5-11 7 11 7Z"/><path stroke-width="3" d="M5 5v14"/>',next:'<path fill="currentColor" d="m6 5 11 7-11 7Z"/><path stroke-width="3" d="M19 5v14"/>',volume:'<path d="M3 9h4l5-4v14l-5-4H3Z M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/>',mute:'<path d="M3 9h4l5-4v14l-5-4H3Z M16 9l5 6m0-6-5 6"/>',radio:'<rect x="3" y="7" width="18" height="14" rx="3"/><path d="m5 7 13-5M7 11h10"/><circle cx="15" cy="16" r="2"/>',close:'<path d="m6 6 12 12M18 6 6 18"/>',refresh:'<path d="M20 7a9 9 0 1 0 1 8M20 2v6h-6"/>',palette:'<circle cx="12" cy="12" r="9"/><path d="M9 7h.01M15 7h.01M6 12h.01M17 13h.01M11 17h.01" stroke-width="3"/>'};
 function icon(n){return `<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${paths[n]||''}</svg>`}
 const load=(key,def)=>{try{return JSON.parse(localStorage.getItem('radio.'+key))??def}catch{return def}};const save=(key,v)=>{try{localStorage.setItem('radio.'+key,JSON.stringify(v))}catch{}};
-let prefs={theme:'neon',seasonMotion:true,iconStyle:'chrom',autoTheme:false,animate:true,quality:'high',fallback:true,wake:true,volume:75,...load('prefs',{})};if(!load('wake13Initialized',false)){prefs.wake=true;save('prefs',prefs);save('wake13Initialized',true)}; const persist=()=>save('prefs',prefs);
+let prefs={theme:'neon',seasonMotion:true,iconStyle:'chrom',visual:'auto',autoTheme:false,animate:true,quality:'high',fallback:true,wake:true,volume:75,...load('prefs',{})};if(!load('wake13Initialized',false)){prefs.wake=true;save('prefs',prefs);save('wake13Initialized',true)}; const persist=()=>save('prefs',prefs);
 const seeds=[{"name":"Český rozhlas Radiožurnál","url_resolved":"https://rozhlas.stream/radiozurnal_mp3_128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:0"},{"name":"Český rozhlas Radiožurnál","url_resolved":"https://rozhlas.stream/radiozurnal.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:1"},{"name":"Český rozhlas Radiožurnál","url_resolved":"https://rozhlas.stream/radiozurnal_aac_128.aac","bitrate":128,"codec":"AAC","countrycode":"CZ","stationuuid":"seed:2"},{"name":"Český rozhlas Dvojka","url_resolved":"https://rozhlas.stream/dvojka_mp3_128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:3"},{"name":"Český rozhlas Dvojka","url_resolved":"https://rozhlas.stream/dvojka.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:4"},{"name":"Český rozhlas Plus","url_resolved":"https://rozhlas.stream/plus_mp3_128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:5"},{"name":"Český rozhlas Ostrava","url_resolved":"https://rozhlas.stream/ostrava_high.aac","bitrate":192,"codec":"AAC","countrycode":"CZ","stationuuid":"seed:6"},{"name":"Český rozhlas Brno","url_resolved":"https://rozhlas.stream/brno.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:7"},{"name":"Český rozhlas Jazz","url_resolved":"https://rozhlas.stream/jazz_high.aac","bitrate":192,"codec":"AAC","countrycode":"CZ","stationuuid":"seed:8"},{"name":"Český rozhlas Sever","url_resolved":"https://rozhlas.stream/sever_high.aac","bitrate":192,"codec":"AAC","countrycode":"CZ","stationuuid":"seed:9"},{"name":"Český rozhlas Radiožurnál Sport","url_resolved":"https://rozhlas.stream/radiozurnal_sport_high.aac","bitrate":192,"codec":"AAC","countrycode":"CZ","stationuuid":"seed:10"},{"name":"Evropa 2","url_resolved":"https://ice.actve.net/fm-evropa2-128","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:11"},{"name":"Frekvence 1","url_resolved":"https://ice.actve.net/fm-frekvence1-128","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:12"},{"name":"Radio Kiss","url_resolved":"https://icecast1.play.cz/kissdelta128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:13"},{"name":"Radio Kiss","url_resolved":"https://icecast1.play.cz/kiss128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:14"},{"name":"Rádio Impuls","url_resolved":"https://stream.sepia.sk:8000/impuls128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:15"},{"name":"Rádio Blaník","url_resolved":"https://ice.abradio.cz/blanikfm128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:17"},{"name":"Rádio Blaník CZ","url_resolved":"https://ice.radia.cz/blanikcz128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:18"},{"name":"Hitrádio Orion","url_resolved":"https://ice.radia.cz/orion128.aac","bitrate":128,"codec":"AAC","countrycode":"CZ","stationuuid":"seed:19"},{"name":"Fajn Rádio","url_resolved":"https://ice.radia.cz/fajn128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:20"},{"name":"Hitrádio Faktor","url_resolved":"https://ice.abradio.cz/faktor128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:21"},{"name":"Radio Beat","url_resolved":"https://icecast2.play.cz/beat128aac","bitrate":128,"codec":"AAC","countrycode":"CZ","stationuuid":"seed:22"},{"name":"Country Radio","url_resolved":"https://icecast4.play.cz/country128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:23"},{"name":"Rádio Čas Rock","url_resolved":"https://stream.sepia.sk:8000/casrock128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:24"},{"name":"Rádio Čas","url_resolved":"https://icecast7.play.cz/casradio128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:radio-cas"},{"name":"Rádio Spin","url_resolved":"https://icecast4.play.cz/spin128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:spin"},{"name":"Hitrádio Zlín","url_resolved":"https://ice.radia.cz/radiozlin128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:zlin"},{"name":"Hitrádio Vysočina","url_resolved":"https://ice.abradio.cz/hitvysocina128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:vysocina"},{"name":"Rádio Jih","url_resolved":"https://stream.radiojih.cz/listen/radiojih/max.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:jih"},{"name":"Rock Radio","url_resolved":"https://ice.radia.cz/rockradio128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:rockradio"},{"name":"Český rozhlas Vltava","url_resolved":"https://rozhlas.stream/vltava_mp3_128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:vltava"},{"name":"Český rozhlas D-Dur","url_resolved":"https://rozhlas.stream/ddur_high.aac","bitrate":0,"codec":"AAC","countrycode":"CZ","stationuuid":"seed:ddur"},{"name":"Český rozhlas D-Dur","url_resolved":"https://rozhlas.stream/ddur.mp3","bitrate":0,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:ddur-mp3"}];
 const apis=['https://de1.api.radio-browser.info','https://nl1.api.radio-browser.info','https://at1.api.radio-browser.info'];
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
@@ -556,16 +818,57 @@ function refreshSeason() {
 window.addEventListener("resize", refreshSeason);
 document.addEventListener("visibilitychange", refreshSeason);
 reducedMotion?.addEventListener?.("change", refreshSeason);
-const themes=[['neon','Neonové vlny','#05145f,#e817b8'],['aurora','Polární záře','#063e37,#42df9b'],['sunset','Západ slunce','#3e1230,#ff985b'],['ocean','Oceán','#012747,#40c3ff'],['violet','Fialové světlo','#200849,#d94df7'],['midnight','Noční režim','#080b13,#334354'],["winter","Zima se sněhem"],["christmas","Vánoce"],["newyear","Silvestr"]];function theme(t){prefs.theme=t;document.body.dataset.theme=t;document.querySelectorAll('#themes .theme').forEach(button=>{const selected=button.dataset.theme===t;button.classList.toggle('selected',selected);button.setAttribute('aria-pressed',String(selected));});persist();refreshRing();refreshSeason();}
+const themes=[['neon','Neonové vlny','#05145f,#e817b8'],['aurora','Polární záře','#063e37,#42df9b'],['sunset','Západ slunce','#3e1230,#ff985b'],['ocean','Oceán','#012747,#40c3ff'],['violet','Fialové světlo','#200849,#d94df7'],['midnight','Noční režim','#080b13,#334354'],["winter","Zima se sněhem"],["christmas","Vánoce"],["newyear","Silvestr"]];function theme(t){prefs.theme=t;document.body.dataset.theme=t;document.querySelectorAll('#themes .theme').forEach(button=>{const selected=button.dataset.theme===t;button.classList.toggle('selected',selected);button.setAttribute('aria-pressed',String(selected));});persist();refreshRing();refreshSeason();if(!$('visualPanel').hidden)renderVisualChoices();}
 for(const [key,name,colors] of themes){const b=document.createElement('button');b.className='theme';b.dataset.theme=key;if(!colors)b.dataset.seasonal='';b.innerHTML=`<span class="swatch" ${colors ? `style="--sample:linear-gradient(135deg,${colors})"` : ""}></span><span>${name}</span>`;b.onclick=()=>theme(key);$('themes').append(b)}theme(prefs.theme);setInterval(()=>{if(prefs.autoTheme)theme(themes[(themes.findIndex(t=>t[0]===prefs.theme)+1)%themes.length][0])},60000);
+let visualPreviewFrame=0,visualPreviewLast=0;
+function renderVisualChoices(){
+  const box=$('visualStyles');
+  if(!box.childElementCount){
+    for(const [key,name,note] of visualStyles){
+      const b=document.createElement('button');
+      b.className='theme visual-style';b.dataset.visual=key;
+      b.innerHTML=`<canvas aria-hidden="true"></canvas><span class="icon-style-label">${name}</span><small>${note}</small>`;
+      b.onclick=()=>setVisual(key);box.append(b);
+    }
+  }
+  const current=visualStyles.some(([key])=>key===prefs.visual)?prefs.visual:'auto';
+  box.querySelectorAll('.visual-style').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.visual===current)));
+  const active=visualStyles.find(([key])=>key===resolvedVisual())?.[1]||'Prstenec';
+  $('visualStatus').textContent=(current==='auto'?`Teď se zobrazuje: ${active}. Zima, Vánoce a Silvestr mají vlastní efekt, ostatní pozadí prstenec.`:`Zvoleno: ${active}.`)+(prefs.animate?'':' Hudební animace je vypnutá, efekt zůstane v klidu.');
+}
+function setVisual(key){prefs.visual=key;persist();renderVisualChoices();refreshRing();drawVisualPreviews();}
+function drawVisualPreviews(time=0){
+  visualPreviewFrame=0;
+  const panel=$('visualPanel');
+  if(panel.hidden||!$('settings').open)return;
+  const moving=!reducedMotion?.matches;
+  if(moving)visualPreviewFrame=requestAnimationFrame(drawVisualPreviews);
+  if(time&&time-visualPreviewLast<40)return;
+  const dt=time&&visualPreviewLast?Math.min(.1,(time-visualPreviewLast)/1000):.04;
+  visualPreviewLast=time;
+  const t=time/1000,theme=getComputedStyle(document.body);
+  const cyan=theme.getPropertyValue('--cyan').trim()||'#00cfff',pink=theme.getPropertyValue('--pink').trim()||'#ff167b';
+  const bass=moving?Math.max(0,Math.sin(t*3.4))**6*.9:0,energy=k=>Math.max(0,Math.min(1,.38+.3*Math.sin(t*2.6+k*19)*Math.cos(t*.9+k*7)+bass*.25*(1-k)));
+  const scale=Math.min(window.devicePixelRatio||1,2);
+  for(const canvas of panel.querySelectorAll('.visual-style canvas')){
+    const w=canvas.clientWidth,h=canvas.clientHeight;
+    if(w<1||h<1)continue;
+    if(canvas.width!==Math.round(w*scale)){canvas.width=Math.round(w*scale);canvas.height=Math.round(h*scale);}
+    const ctx=canvas.getContext('2d');ctx.setTransform(scale,0,0,scale,0,0);ctx.clearRect(0,0,w,h);
+    const style=resolvedVisual(canvas.parentElement.dataset.visual),size=Math.min(w,h);
+    paintVisual(style,{ctx,w,h,x:w/2,y:h/2,size,scale,t,dt:moving?dt:0,playing:true,moving,analysed:moving,bass,pulse:bass,energy,cyan,pink,state:visualState(canvas)});
+    ctx.globalAlpha=.9;ctx.fillStyle='#ffffff1f';ctx.strokeStyle='#ffffff55';ctx.lineWidth=1;
+    ctx.beginPath();ctx.roundRect?.(w/2-size*.22,h/2-size*.22,size*.44,size*.44,size*.07);ctx.fill();ctx.stroke();ctx.globalAlpha=1;
+  }
+}
 for(const [id,n] of Object.entries({settingsOpen:'settings',previous:'previous',next:'next',smallVolume:'volume',largeVolume:'volume',closeDrawer:'close',refresh:'refresh',settingsClose:'close'}))$(id).innerHTML=icon(n);
 $('play').onclick=()=>desired?pause():start();$('favorite').onclick=()=>setFavorite(selected);$('previous').onclick=()=>step(-1);$('next').onclick=()=>step(1);$('mute').onclick=()=>{audio.muted=!audio.muted;refreshControls()};$('volume').value=prefs.volume;audio.volume=prefs.volume/100;$('volume').oninput=e=>{prefs.volume=+e.target.value;audio.volume=prefs.volume/100;audio.muted=false;persist();refreshControls()};$('manageStations').onclick=()=>{$('settings').close();openDrawer('all');};
 $('addStations').onclick=()=>{$('settings').close();openDrawer('catalog',true);};
 $('orderStation').onchange=updateOrderControls;
 $('moveEarlier').onclick=()=>moveFavorite(-1);
 $('moveLater').onclick=()=>moveFavorite(1);
-$('closeDrawer').onclick=closeDrawer;$('search').oninput=()=>{page=0;renderList()};$('catalogOpen').onclick=()=>openDrawer(tab==='catalog'?'all':'catalog');$('pagePrev').onclick=()=>{page--;renderList()};$('pageNext').onclick=()=>{page++;renderList()};window.addEventListener('resize',()=>{if(!$('drawer').hidden)renderList()});$('refresh').onclick=fetchCatalog;$('settingsOpen').onclick=()=>{$('settings').showModal();renderFavoriteOrder();};$('settingsClose').onclick=()=>$('settings').close();document.querySelectorAll('.settings-tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.settings-tabs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelectorAll('.settings-panel').forEach(p=>p.hidden=p.id!==b.dataset.panel);if(b.dataset.panel==='iconPanel')renderIconPreviews();});
-for(const key of ['autoTheme','animate','fallback','wake','seasonMotion']){$(key).checked=prefs[key];$(key).onchange=e=>{prefs[key]=e.target.checked;persist();document.body.classList.toggle('no-animation',!prefs.animate);if(key==='seasonMotion')refreshSeason();if(key==='wake')prefs.wake?requestWake():releaseWake();if(key==='animate'){if(prefs.animate)enableAnalysis();refreshRing();}}}document.body.classList.toggle('no-animation',!prefs.animate);$('quality').value=prefs.quality;$('quality').onchange=e=>{prefs.quality=e.target.value;persist();renderList();if(desired)start()};
+$('closeDrawer').onclick=closeDrawer;$('search').oninput=()=>{page=0;renderList()};$('catalogOpen').onclick=()=>openDrawer(tab==='catalog'?'all':'catalog');$('pagePrev').onclick=()=>{page--;renderList()};$('pageNext').onclick=()=>{page++;renderList()};window.addEventListener('resize',()=>{if(!$('drawer').hidden)renderList()});$('refresh').onclick=fetchCatalog;$('settingsOpen').onclick=()=>{$('settings').showModal();renderFavoriteOrder();};$('settingsClose').onclick=()=>$('settings').close();document.querySelectorAll('.settings-tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.settings-tabs button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelectorAll('.settings-panel').forEach(p=>p.hidden=p.id!==b.dataset.panel);if(b.dataset.panel==='iconPanel')renderIconPreviews();if(b.dataset.panel==='visualPanel'){renderVisualChoices();drawVisualPreviews();}});
+for(const key of ['autoTheme','animate','fallback','wake','seasonMotion']){$(key).checked=prefs[key];$(key).onchange=e=>{prefs[key]=e.target.checked;persist();document.body.classList.toggle('no-animation',!prefs.animate);if(key==='seasonMotion')refreshSeason();if(key==='wake')prefs.wake?requestWake():releaseWake();if(key==='animate'){if(prefs.animate)enableAnalysis();refreshRing();if(!$('visualPanel').hidden)renderVisualChoices();}}}document.body.classList.toggle('no-animation',!prefs.animate);$('quality').value=prefs.quality;$('quality').onchange=e=>{prefs.quality=e.target.value;persist();renderList();if(desired)start()};
 const standalone=window.matchMedia?.('(display-mode: standalone)');
 function installStatus(){
   const installed=standalone?.matches||navigator.standalone===true;
@@ -580,7 +883,7 @@ installStatus();
 
 
 const upgradeBackupKey='radio.backup.beforeUpgrade';
-const backupPreferenceKeys=['theme','seasonMotion','iconStyle','autoTheme','animate','quality','fallback','wake','volume'];
+const backupPreferenceKeys=['theme','seasonMotion','iconStyle','visual','autoTheme','animate','quality','fallback','wake','volume'];
 function backupText(value,max=256){
   return typeof value==='string' && value.length<=max ? value : '';
 }
@@ -601,6 +904,7 @@ function normalizeRadioBackup(data){
   }
   if(themes.some(([key])=>key===data.prefs.theme))cleanPrefs.theme=data.prefs.theme;
   if(Object.hasOwn(iconStyles,data.prefs.iconStyle))cleanPrefs.iconStyle=data.prefs.iconStyle;
+  if(visualStyles.some(([key])=>key===data.prefs.visual))cleanPrefs.visual=data.prefs.visual;
   if(['high','auto','save'].includes(data.prefs.quality))cleanPrefs.quality=data.prefs.quality;
   if(Number.isFinite(data.prefs.volume))cleanPrefs.volume=Math.min(100,Math.max(0,data.prefs.volume));
   const stations=[];

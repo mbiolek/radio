@@ -91,3 +91,10 @@ V místním prohlížeči byl ověřen přechod z Chromu na Neonový styl během
 
 - Zimní pozadí doplnil padající sníh, vánoční motiv blikající světýlka a silvestrovskou oblohu animovaný ohňostroj.
 - Animace lze vypnout v nabídce **Nastavení → Pozadí → Animace pozadí**. Pozastaví se také na skryté kartě a při systémovém omezení pohybu.
+
+## Změny ve verzi 1.9.0
+
+- V nastavení přibyla záložka **Vizualizace** se živými náhledy. Na výběr je Prstenec, Sněhová vločka, Vánoční věnec, Ohňostroj, Vlnky, Zvuková vlna a Hvězdný vír.
+- Volba **Podle pozadí** (výchozí) přepíná efekt podle zvoleného pozadí: Zima → sněhová vločka, Vánoce → věnec se světýlky a hvězdou, Silvestr → ohňostroj. Ostatní pozadí používají prstenec.
+- Všechny efekty reagují na frekvence zvuku u podporovaných streamů, jinak běží klidný dekorativní pohyb. Ohňostroj a vlnky odpalují na basové údery. Vypnutá hudební animace, skrytá karta a systémové omezení pohybu animaci zastaví.
+- Volba vizualizace se ukládá v prohlížeči a je součástí zálohy nastavení.
