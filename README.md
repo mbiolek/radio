@@ -110,3 +110,10 @@ V místním prohlížeči byl ověřen přechod z Chromu na Neonový styl během
 
 - Přidáno Studiové spektrum, Světelné pásy, Oběžné dráhy a Stupnice tuneru. Původní Prstenec zůstává na výběr. Staré uložené volby se převedou i při obnově zálohy.
 - Kontrola syntaxe a simulace vykreslení všech efektů s analyzovaným zvukem, bez analýzy a při zastavení prošly.
+
+## Verze 1.9.3
+
+- Vánoční prstenec se světelným řetězem a silvestrovský prstenec s ohňostrojem jsou dostupné ručně i automaticky podle pozadí.
+- Sezónní tapety mění nasvícení podle času zařízení. Ráno od 6:00, den od 10:00, stmívání od 17:00 a noc od 21:00.
+- Oblíbené stanice se zalamují. Při větším počtu se posouvají jen uvnitř spodní lišty.
+- Časové hranice a vykreslování obou prstenců ověřila simulace.
