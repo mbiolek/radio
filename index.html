@@ -67,10 +67,10 @@ body.playing .station-stage .station-art{outline:none}
 body[data-theme=winter],.theme[data-theme=winter]{--scene:url(season-winter.jpg);--base:#071625;--cyan:#86dcff;--pink:#bdcaff;--panel:#0b2031f5}
 body[data-theme=christmas],.theme[data-theme=christmas]{--scene:url(season-christmas.jpg);--base:#111a14;--cyan:#9de3ac;--pink:#ffa661;--panel:#14251cf5}
 body[data-theme=newyear],.theme[data-theme=newyear]{--scene:url(season-newyear.jpg);--base:#160e26;--cyan:#dec3ff;--pink:#ffc973;--panel:#221731f5}
-body:is([data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .backdrop{
+body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .backdrop{
   background:linear-gradient(180deg,#04091680,#04091660 28%,#040916a6 62%,#040916d9),var(--scene) center/cover no-repeat,var(--base);
 }
-body:is([data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .backdrop>:not(#seasonalCanvas){display:none}
+body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .backdrop>:not(#seasonalCanvas){display:none}
 #appearance{justify-content:safe center;overflow-y:auto}
 #appearance .themes,#appearance .option{flex-shrink:0}
 #themes .theme[data-seasonal] .swatch{background:var(--scene) center 45%/cover no-repeat var(--base)}
@@ -104,7 +104,7 @@ body[data-day-phase="morning"] { --season-light:linear-gradient(180deg,#ffc18418
 body[data-day-phase="day"] { --season-light:linear-gradient(180deg,#bce6ff12,transparent 45%,#0b142395); }
 body[data-day-phase="dusk"] { --season-light:linear-gradient(180deg,#37284366,#f888543b 45%,#100e20c0); }
 body[data-day-phase="night"] { --season-light:linear-gradient(180deg,#080e2a99,#14225565 42%,#05081ae5); }
-body:is([data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .backdrop { background-image:var(--season-light),var(--scene); }
+body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .backdrop { background-image:var(--season-light),var(--scene); }
 #favoriteDock {
   --dock-size:clamp(44px,7dvh,66px);
   max-height:calc(var(--dock-size) * 2 + 20px);
@@ -117,7 +117,60 @@ body:is([data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .backdr
 @media (orientation:landscape) and (max-height:450px) {
   #favoriteDock { max-height:calc(var(--dock-size) + 14px); }
 }
-</style><title>Rádio 1.9.3 – Česká rádia</title></head><body data-theme="neon"><div class="backdrop" aria-hidden="true"><div class="glow"></div><svg viewBox="0 0 600 1000" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="wave"><stop stop-color="#00cfff"/><stop offset=".5" stop-color="#755bff"/><stop offset="1" stop-color="#ff19aa"/></linearGradient><filter id="light"><feGaussianBlur stdDeviation="9"/></filter></defs><g fill="none" stroke="url(#wave)"><path d="M-100 270 Q140 0 330 320 T740 200 M-120 690 Q120 780 250 530 T760 430" stroke-width="18" filter="url(#light)"/><path d="M-100 270 Q140 0 330 320 T740 200 M-120 690 Q120 780 250 530 T760 430" stroke-width="2.5"/><g opacity=".28" stroke-width="1"><path d="M-100 305 Q140 35 330 355 T740 235 M-100 315 Q140 45 330 365 T740 245 M-100 325 Q140 55 330 375 T740 255 M-120 715 Q120 805 250 555 T760 455 M-120 725 Q120 815 250 565 T760 465"/></g></g></svg><canvas id="seasonalCanvas" hidden></canvas></div><div class="app"><header><div class="brand"><svg class="brand-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="24" cy="16" r="3" fill="currentColor"/><path d="M18 42l6-20 6 20M20 33h8M13 8a12 12 0 0 0 0 17M35 8a12 12 0 0 1 0 17M6 3a21 21 0 0 0 0 27M42 3a21 21 0 0 1 0 27"/></svg><div><h1>Česká rádia</h1><p>Internetové rádio z celé ČR</p></div></div><div class="headbuttons"><button id="settingsOpen" class="round" aria-label="Nastavení" title="Nastavení"></button></div></header><main><section class="player" aria-label="Přehrávač"><div class="station-stage"><canvas id="visualizer" class="visualizer" aria-hidden="true"></canvas><div class="station-art" id="art"><span class="station-mark">RÁDIO</span></div></div><div class="track"><div class="live" id="state" role="status">Připraveno k poslechu</div><h2 id="song">Vyberte rádio</h2><p id="artist">České internetové stanice</p><p id="stationName"></p><p id="streamInfo" class="fine"></p></div><div class="controls"><button id="favorite" class="round" aria-label="Přidat mezi oblíbené" aria-pressed="false"></button><button id="previous" class="skip" aria-label="Předchozí stanice"></button><button id="play" class="play" aria-label="Přehrát"></button><button id="next" class="skip" aria-label="Další stanice"></button><button id="mute" class="round" aria-label="Ztlumit"></button></div><div class="volume"><span id="smallVolume"></span><input type="range" id="volume" min="0" max="100" value="75" aria-label="Hlasitost"><span id="largeVolume"></span></div><p id="notice" class="notice" role="status"></p></section></main><footer id="favoriteFooter"><div id="favoriteDock" class="favorite-dock" role="group" aria-label="Oblíbené stanice"></div></footer></div><section id="drawer" class="drawer" hidden aria-label="Seznam rádií"><div class="drawer-head"><h2 id="drawerTitle">Všechna rádia</h2><button id="catalogOpen" class="pill" aria-label="Přidat stanice">+ Přidat</button><button id="closeDrawer" class="round" aria-label="Skrýt seznam"></button></div><div class="searchline"><input id="search" type="search" placeholder="Hledat rádio…" aria-label="Hledat rádio"><button id="refresh" class="round" aria-label="Aktualizovat katalog"></button></div><p class="catalog" id="catalogStatus" role="status"></p><div id="stations" class="stations"></div><div class="pagebar"><button id="pagePrev" aria-label="Předchozí stránka">‹ Předchozí</button><span id="pageCount"></span><button id="pageNext" aria-label="Další stránka">Další ›</button></div></section><dialog id="settings"><div class="dialog-head"><h2>Nastavení rádia</h2><button id="settingsClose" class="round" aria-label="Zavřít"></button></div><div class="settings-tabs" aria-label="Nastavení"><button data-panel="appearance" aria-pressed="true">Pozadí</button><button data-panel="iconPanel" aria-pressed="false">Styl ikon</button><button data-panel="visualPanel" aria-pressed="false">Vizualizace</button><button data-panel="radioPanel" aria-pressed="false">Rádia</button><button data-panel="drive" aria-pressed="false">Auto a zvuk</button><button data-panel="installPanel" aria-pressed="false">Instalace</button></div><section id="appearance" class="settings-panel"><div class="themes" id="themes"></div><label class="option"><input type="checkbox" id="autoTheme"> Přizpůsobit pozadí času a období</label>
+
+/* 1.9.4 candidate — preserve portrait geometry, fully use landscape viewport. */
+body[data-theme=spring],.theme[data-theme=spring]{--scene:url(season-spring.jpg);--base:#132a20;--cyan:#a3f4bb;--pink:#ffb7d4;--panel:#172c24f5}
+body[data-theme=summer],.theme[data-theme=summer]{--scene:url(season-summer.jpg);--base:#09283b;--cyan:#85e6ff;--pink:#ffc879;--panel:#142c3cf5}
+body[data-theme=autumn],.theme[data-theme=autumn]{--scene:url(season-autumn.jpg);--base:#2b1c16;--cyan:#ffd080;--pink:#ff8f6b;--panel:#33221af5}
+/* The photo is on its own compositing layer. Color grading never changes the controls or icons. */
+body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .backdrop{background:var(--base);isolation:isolate}
+body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .backdrop::before{content:"";position:absolute;inset:0;z-index:-2;background:var(--scene) center/cover no-repeat;filter:brightness(var(--scene-brightness,.8)) saturate(var(--scene-saturation,1)) sepia(var(--scene-sepia,0));transition:filter 2s ease}
+body[data-theme=christmas] .backdrop::before{background-position:15% 50%}
+body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .backdrop::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--season-light);pointer-events:none}
+body[data-day-phase=morning]{--scene-brightness:.89;--scene-saturation:1.04;--scene-sepia:.18;--season-light:radial-gradient(ellipse at 82% 17%,#ffe4ba4d,transparent 52%),linear-gradient(180deg,#b38cb52b,#fa9c6633 40%,#091424a8)}
+body[data-day-phase=day]{--scene-brightness:1;--scene-saturation:1.06;--scene-sepia:0;--season-light:linear-gradient(180deg,#9bd9ff16,#07172c17 44%,#041022b5)}
+body[data-day-phase=dusk]{--scene-brightness:.75;--scene-saturation:1.16;--scene-sepia:.24;--season-light:radial-gradient(ellipse at 83% 22%,#ffb05b55,transparent 52%),linear-gradient(180deg,#7a3a794d,#fa83534d 40%,#0a1429bd)}
+body[data-day-phase=night]{--scene-brightness:.40;--scene-saturation:.69;--scene-sepia:0;--season-light:radial-gradient(ellipse at 68% 12%,#6b9bda25,transparent 40%),linear-gradient(180deg,#06153855,#0a1c4355 48%,#030817bc)}
+/* Original festive photographs were painted at twilight; keep tree and fireworks visible at night. */
+body:is([data-theme=christmas],[data-theme=newyear])[data-day-phase=night]{--scene-brightness:.85;--scene-saturation:1}
+body[data-theme=winter][data-day-phase=night]{--scene-brightness:.76;--scene-saturation:.95}
+body:is([data-theme=winter],[data-theme=christmas],[data-theme=newyear])[data-day-phase=day]{--scene-brightness:1.26;--scene-saturation:.84}
+body[data-theme=winter] .backdrop::after{box-shadow:inset 0 0 38px #c7e9ff3a,inset 0 12px 24px #dceeff38}
+#dayPhaseMode{margin-left:auto;max-width:62%;min-height:40px}
+#phaseStatus{color:var(--muted);font-size:11px}
+#landscapeFullscreen{display:none}
+/* Full usable window (browser system bars require an explicit fullscreen action). */
+@media (orientation:landscape){
+ .app{max-width:none;width:100%;height:100dvh;margin:0;padding-inline:max(12px,env(safe-area-inset-left)) max(12px,env(safe-area-inset-right));gap:clamp(4px,1.1dvh,12px)}
+ .player{width:100%;grid-template-columns:minmax(0,44fr) minmax(0,56fr);grid-template-rows:minmax(0,1fr) auto auto auto;gap:clamp(3px,1.1dvh,14px) clamp(10px,3vw,64px);padding:0;justify-items:center;align-items:center;}
+ .station-stage{width:100%;max-width:none;min-width:0;min-height:0;grid-column:1;grid-row:1/5;}
+ .station-stage .station-art{width:min(49cqw,49cqh,420px);height:auto;max-height:none;}
+ .track{grid-column:2;grid-row:1;align-self:center;max-width:100%;min-width:0;text-shadow:0 2px 6px #000b}
+ .track h2{font-size:clamp(18px,4.2dvh,44px)}
+ .track #artist{font-size:clamp(12px,2.7dvh,26px)}
+ .controls{grid-column:2;grid-row:2;width:min(100%,630px);align-self:center;gap:clamp(4px,1.6vw,16px)}
+ .controls .round,.controls .skip{width:clamp(44px,7vw,80px);height:clamp(44px,10dvh,80px)}
+ .controls .play{width:clamp(54px,14dvh,102px);height:clamp(54px,14dvh,102px)}
+ .volume{grid-column:2;grid-row:3;width:min(100%,620px);height:clamp(24px,5dvh,40px)}
+ .notice{grid-column:2;grid-row:4}
+ #favoriteFooter{width:100%}
+ #favoriteDock{--dock-size:clamp(44px,10dvh,76px);width:100%;max-width:none;max-height:calc(var(--dock-size) * 2 + 20px);padding-inline:6px;gap:clamp(5px,1vw,12px);}
+ #landscapeFullscreen:not([hidden]){display:grid;place-items:center}
+ @media(max-height:450px){#favoriteDock{max-height:calc(var(--dock-size) + 14px)}.track h2{font-size:clamp(17px,4.5dvh,27px)}.track #artist{font-size:clamp(12px,3dvh,18px)}.controls{gap:4px}.controls .round,.controls .skip{height:44px;width:clamp(44px,7vw,64px)}.controls .play{width:54px;height:54px}}
+ @media(max-height:310px){header{padding-bottom:2px}.headbuttons .round{height:36px;width:36px}.track #artist{margin:0}.track #stationName,#streamInfo{display:none}.live{font-size:10px;margin-bottom:1px}.volume{height:22px}.controls .round,.controls .skip{height:40px;width:44px}.controls .play{height:48px;width:48px}#favoriteDock{--dock-size:42px;padding-block:2px;max-height:48px}.app{gap:2px}}
+ @media(min-height:600px){.brand p{display:block}.brand-icon{width:39px;height:39px}h1{font-size:clamp(22px,2.1vw,32px)}.controls .play svg{width:38px;height:38px}}
+}
+@media(prefers-reduced-motion:reduce){.backdrop::before{transition:none}}
+
+
+/* Contrast layer stays independent of the photographic scene and musical effects. */
+body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .backdrop::after{background:linear-gradient(180deg,#07132495 0%,#0713242b 18%,#07132418 45%,#0713249c 100%),var(--season-light)}
+body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) header{text-shadow:0 2px 6px #000c}
+body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .track{text-shadow:0 2px 6px #000d}
+body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .controls :is(.round,.skip),body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .headbuttons .round{background:#07152680;border-color:#ffffff6b}
+
+</style><title>Rádio 1.9.4 – Česká rádia</title></head><body data-theme="neon"><div class="backdrop" aria-hidden="true"><div class="glow"></div><svg viewBox="0 0 600 1000" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="wave"><stop stop-color="#00cfff"/><stop offset=".5" stop-color="#755bff"/><stop offset="1" stop-color="#ff19aa"/></linearGradient><filter id="light"><feGaussianBlur stdDeviation="9"/></filter></defs><g fill="none" stroke="url(#wave)"><path d="M-100 270 Q140 0 330 320 T740 200 M-120 690 Q120 780 250 530 T760 430" stroke-width="18" filter="url(#light)"/><path d="M-100 270 Q140 0 330 320 T740 200 M-120 690 Q120 780 250 530 T760 430" stroke-width="2.5"/><g opacity=".28" stroke-width="1"><path d="M-100 305 Q140 35 330 355 T740 235 M-100 315 Q140 45 330 365 T740 245 M-100 325 Q140 55 330 375 T740 255 M-120 715 Q120 805 250 555 T760 455 M-120 725 Q120 815 250 565 T760 465"/></g></g></svg><canvas id="seasonalCanvas" hidden></canvas></div><div class="app"><header><div class="brand"><svg class="brand-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="24" cy="16" r="3" fill="currentColor"/><path d="M18 42l6-20 6 20M20 33h8M13 8a12 12 0 0 0 0 17M35 8a12 12 0 0 1 0 17M6 3a21 21 0 0 0 0 27M42 3a21 21 0 0 1 0 27"/></svg><div><h1>Česká rádia</h1><p>Internetové rádio z celé ČR</p></div></div><div class="headbuttons"><button id="landscapeFullscreen" class="round" aria-label="Celá obrazovka" title="Celá obrazovka" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"/></svg></button><button id="settingsOpen" class="round" aria-label="Nastavení" title="Nastavení"></button></div></header><main><section class="player" aria-label="Přehrávač"><div class="station-stage"><canvas id="visualizer" class="visualizer" aria-hidden="true"></canvas><div class="station-art" id="art"><span class="station-mark">RÁDIO</span></div></div><div class="track"><div class="live" id="state" role="status">Připraveno k poslechu</div><h2 id="song">Vyberte rádio</h2><p id="artist">České internetové stanice</p><p id="stationName"></p><p id="streamInfo" class="fine"></p></div><div class="controls"><button id="favorite" class="round" aria-label="Přidat mezi oblíbené" aria-pressed="false"></button><button id="previous" class="skip" aria-label="Předchozí stanice"></button><button id="play" class="play" aria-label="Přehrát"></button><button id="next" class="skip" aria-label="Další stanice"></button><button id="mute" class="round" aria-label="Ztlumit"></button></div><div class="volume"><span id="smallVolume"></span><input type="range" id="volume" min="0" max="100" value="75" aria-label="Hlasitost"><span id="largeVolume"></span></div><p id="notice" class="notice" role="status"></p></section></main><footer id="favoriteFooter"><div id="favoriteDock" class="favorite-dock" role="group" aria-label="Oblíbené stanice"></div></footer></div><section id="drawer" class="drawer" hidden aria-label="Seznam rádií"><div class="drawer-head"><h2 id="drawerTitle">Všechna rádia</h2><button id="catalogOpen" class="pill" aria-label="Přidat stanice">+ Přidat</button><button id="closeDrawer" class="round" aria-label="Skrýt seznam"></button></div><div class="searchline"><input id="search" type="search" placeholder="Hledat rádio…" aria-label="Hledat rádio"><button id="refresh" class="round" aria-label="Aktualizovat katalog"></button></div><p class="catalog" id="catalogStatus" role="status"></p><div id="stations" class="stations"></div><div class="pagebar"><button id="pagePrev" aria-label="Předchozí stránka">‹ Předchozí</button><span id="pageCount"></span><button id="pageNext" aria-label="Další stránka">Další ›</button></div></section><dialog id="settings"><div class="dialog-head"><h2>Nastavení rádia</h2><button id="settingsClose" class="round" aria-label="Zavřít"></button></div><div class="settings-tabs" aria-label="Nastavení"><button data-panel="appearance" aria-pressed="true">Pozadí</button><button data-panel="iconPanel" aria-pressed="false">Styl ikon</button><button data-panel="visualPanel" aria-pressed="false">Vizualizace</button><button data-panel="radioPanel" aria-pressed="false">Rádia</button><button data-panel="drive" aria-pressed="false">Auto a zvuk</button><button data-panel="installPanel" aria-pressed="false">Instalace</button></div><section id="appearance" class="settings-panel"><div class="themes" id="themes"></div><label class="option"><input type="checkbox" id="autoTheme"> Automaticky vybrat roční období</label>
+<label class="option">Denní atmosféra <select id="dayPhaseMode" aria-label="Denní atmosféra"><option value="auto">Automaticky podle času</option><option value="morning">Úsvit</option><option value="day">Den</option><option value="dusk">Stmívání</option><option value="night">Noc</option></select></label><p id="phaseStatus" class="fine" role="status"></p>
 <label class="option">Fotka z galerie <input id="wallpaperFile" type="file" accept="image/*"></label>
 <button id="personalWallpaper" class="pill" hidden>Použít vlastní fotku</button>
 <button id="removeWallpaper" class="pill" hidden>Odebrat vlastní fotku</button>
@@ -131,7 +184,7 @@ body:is([data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .backdr
 <button id="importBackup" class="pill">Obnovit ze souboru</button>
 <input id="backupFile" type="file" accept=".json,application/json" hidden>
 <button id="restoreLocalBackup" class="pill" hidden>Obnovit zálohu před aktualizací</button>
-<p id="backupStatus" class="fine" role="status">Záloha ukládá oblíbené, přidané stanice a nastavení.</p><p class="fine">Rádio 1.9.3 · Katalog: Radio Browser.</p></section></dialog><audio id="audio" preload="none" playsinline></audio><audio id="analysisAudio" preload="none" crossorigin="anonymous" playsinline></audio><script src="station-icons.js"></script><script>
+<p id="backupStatus" class="fine" role="status">Záloha ukládá oblíbené, přidané stanice a nastavení.</p><p class="fine">Rádio 1.9.4 · Katalog: Radio Browser.</p></section></dialog><audio id="audio" preload="none" playsinline></audio><audio id="analysisAudio" preload="none" crossorigin="anonymous" playsinline></audio><script src="station-icons.js"></script><script>
 'use strict';
 const $=id=>document.getElementById(id);
 const directAudio=$('audio'), analysisAudio=$('analysisAudio');
@@ -176,6 +229,10 @@ const TAU=Math.PI*2;
 const visualStyles=[
   ['auto','Podle pozadí','Automatická volba'],
   ['ring','Prstenec','Kruhové spektrum'],
+  ['ringPlus','Prstenec Plus','Vrstvený světelný prstenec a spektrum'],
+  ['segments','Pulzující segmenty','Barevné bloky v kruhu'],
+  ['spectrum3d','3D spektrum','Dynamické sloupce se světelnou stopou'],
+  ['particles','Světelné částice','Oblak jemných jisker'],
   ['christmasRing','Vánoční prstenec','Drobné žárovky na světelném řetězu'],
   ['newYearRing','Silvestrovský prstenec','Ohňostroj kolem ikony'],
   ['studio','Studiové spektrum','Dva sloupce zvukových pásem'],
@@ -183,7 +240,7 @@ const visualStyles=[
   ['orbit','Oběžné dráhy','Nakloněné světelné oblouky'],
   ['tuner','Stupnice tuneru','Mosazné stupnice ve stylu Hi-Fi'],
 ];
-const seasonalVisuals={winter:'ring',christmas:'christmasRing',newyear:'newYearRing'};
+const seasonalVisuals={spring:'orbit',summer:'silk',autumn:'segments',winter:'ringPlus',christmas:'christmasRing',newyear:'newYearRing'};
 const previousVisuals={snowflake:'silk',wreath:'christmasRing',fireworks:'newYearRing',ripples:'orbit',wave:'silk',stars:'orbit'};
 function normalizeVisual(key) {
   return visualStyles.some(([id])=>id===key) ? key :
@@ -363,6 +420,61 @@ visualPainters.newYearRing = S => {
     ctx.stroke();
   }
 };
+
+const spectrumColor=i=>`hsl(${(190+i*2.7)%360},94%,65%)`;
+visualPainters.ringPlus=S=>{
+ const {ctx,x,y,size,playing,moving,t,pulse}=S;
+ const r=size*(.325+pulse*.014), glow=playing?.88:.38;
+ const grad=ctx.createRadialGradient(x,y,size*.22,x,y,size*.49);
+ grad.addColorStop(0,'#07102499');grad.addColorStop(.5,'#07102466');grad.addColorStop(.7,'#1c226755');grad.addColorStop(1,'#00000000');
+ ctx.fillStyle=grad;ctx.globalAlpha=glow;ctx.fillRect(0,0,S.w,S.h);
+ ctx.lineCap='round';
+ for(let k=0;k<3;k++){
+  const radius=r+size*(k-1)*.025;
+  ctx.strokeStyle=k===0?S.cyan:k===1?'#e7ebff':S.pink;
+  ctx.globalAlpha=glow*(k===1?.7:.32);ctx.lineWidth=Math.max(.6,size*(k===1?.005:.003));ctx.beginPath();ctx.arc(x,y,radius,0,TAU);ctx.stroke();
+ }
+ for(let i=0;i<80;i++){
+  const a=i*TAU/80, k=(i<40?i:79-i)/39, v=band(S,k), from=r+size*.033, to=Math.min(size*.48,from+size*(.018+v*.108));
+  ctx.strokeStyle=spectrumColor(i);ctx.globalAlpha=playing?.32+v*.68:.25;ctx.lineWidth=Math.max(1,size*.009);ctx.beginPath();ctx.moveTo(x+Math.cos(a)*from,y+Math.sin(a)*from);ctx.lineTo(x+Math.cos(a)*to,y+Math.sin(a)*to);ctx.stroke();
+ }
+ for(let j=0;j<3;j++){
+  const a=j*TAU/3+(moving?t*.55:0);ctx.strokeStyle=[S.cyan,S.pink,'#ffd899'][j];ctx.globalAlpha=glow;ctx.lineWidth=Math.max(1.2,size*.009);ctx.shadowColor=ctx.strokeStyle;ctx.shadowBlur=Math.min(13,size*.045);ctx.beginPath();ctx.arc(x,y,r,a,a+.55+band(S,j/3)*.65);ctx.stroke();ctx.shadowBlur=0;
+ }
+ for(let i=0;i<24;i++){
+  const a=i*2.39996+(moving?t*(i%2?.1:-.09):0),d=size*(.26+(i%5)*.011);ctx.fillStyle=i%2?S.cyan:S.pink;ctx.globalAlpha=glow*(.17+.28*band(S,i/24));ctx.beginPath();ctx.arc(x+Math.cos(a)*d,y+Math.sin(a)*d,Math.max(.7,size*.0035),0,TAU);ctx.fill();
+ }
+};
+visualPainters.segments=S=>{
+ const {ctx,x,y,size,playing}=S, r=size*.35;
+ ctx.lineCap='round';for(let i=0;i<32;i++){
+  const a=i*TAU/32,v=band(S,Math.abs(16-i)/16);
+  ctx.strokeStyle=spectrumColor(i*2.5);ctx.globalAlpha=playing?.27+.66*v:.28;
+  ctx.lineWidth=Math.max(1.5,size*(.015+.028*v));ctx.beginPath();ctx.arc(x,y,r+size*.02*v,a+.038,a+TAU/32-.038);ctx.stroke();
+  ctx.globalAlpha=playing?.28:.12;ctx.lineWidth=Math.max(.6,size*.003);ctx.beginPath();ctx.arc(x,y,r*.84,a+.028,a+TAU/32-.028);ctx.stroke();
+ }
+};
+visualPainters.spectrum3d=S=>{
+ const {ctx,x,y,size,playing}=S;
+ const n=28;
+ // Split the bars above and below the artwork so it remains fully readable.
+ for(let i=0;i<n;i++){
+  const k=i/(n-1),value=band(S,k),px=x+size*(k-.5)*.94,hh=size*(.028+value*.13),bw=Math.max(1,size*.024);
+  const yBase=y-size*.27, color=spectrumColor(i*2.7);
+  ctx.fillStyle=color;ctx.globalAlpha=playing?.38+.59*value:.29;ctx.fillRect(px-bw/2,yBase-hh,bw,hh);
+  ctx.fillStyle='#eef7ff';ctx.globalAlpha=playing?.55:.18;ctx.fillRect(px-bw/2,yBase-hh,bw,Math.max(1,size*.006));
+  ctx.fillStyle=color;ctx.globalAlpha=playing?.13+.28*value:.12;ctx.fillRect(px-bw/2,y+size*.27,bw,hh*.78);
+ }
+};
+visualPainters.particles=S=>{
+ const {ctx,x,y,size,t,moving,playing}=S;
+ for(let i=0;i<96;i++){
+  const a=i*2.39996+(moving?t*.12:0),v=band(S,i/96),r=size*(.285+(i%9)*.015+v*.045);
+  ctx.fillStyle=spectrumColor(i);ctx.globalAlpha=(playing?.20+.60*v:.21)*(i%3===0?1:.64);
+  ctx.beginPath();ctx.arc(x+Math.cos(a)*r,y+Math.sin(a)*r,Math.max(.6,size*(.0025+(i%4)*.0016)),0,TAU);ctx.fill();
+ }
+};
+
 function paintVisual(style,S){
   const painter=visualPainters[style]||visualPainters.ring;
   S.ctx.save();painter(S);S.ctx.restore();S.ctx.globalAlpha=1;
@@ -398,7 +510,7 @@ function refreshRing(){if(frameId)cancelAnimationFrame(frameId);ringPalette=null
 const paths={search:'<circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/>',settings:'<circle cx="12" cy="12" r="3"/><path d="m9 2 6 0 1 4 4 1 2 5-3 3v4l-5 3-3-3-4 1-4-4 1-4-2-3 3-5 4 1Z"/>',down:'<path d="m6 9 6 6 6-6"/>',up:'<path d="m6 15 6-6 6 6"/>',heart:'<path d="M20.8 8.6c0 4.3-8.8 9.5-8.8 9.5S3.2 12.9 3.2 8.6a4.7 4.7 0 0 1 8.8-2.3 4.7 4.7 0 0 1 8.8 2.3Z"/>',heartfill:'<path fill="currentColor" d="M20.8 8.6c0 4.3-8.8 9.5-8.8 9.5S3.2 12.9 3.2 8.6a4.7 4.7 0 0 1 8.8-2.3 4.7 4.7 0 0 1 8.8 2.3Z"/>',play:'<path fill="currentColor" d="m8 4 13 8L8 20Z"/>',pause:'<path stroke-width="4" d="M9 5v14m6-14v14"/>',previous:'<path fill="currentColor" d="m18 5-11 7 11 7Z"/><path stroke-width="3" d="M5 5v14"/>',next:'<path fill="currentColor" d="m6 5 11 7-11 7Z"/><path stroke-width="3" d="M19 5v14"/>',volume:'<path d="M3 9h4l5-4v14l-5-4H3Z M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/>',mute:'<path d="M3 9h4l5-4v14l-5-4H3Z M16 9l5 6m0-6-5 6"/>',radio:'<rect x="3" y="7" width="18" height="14" rx="3"/><path d="m5 7 13-5M7 11h10"/><circle cx="15" cy="16" r="2"/>',close:'<path d="m6 6 12 12M18 6 6 18"/>',refresh:'<path d="M20 7a9 9 0 1 0 1 8M20 2v6h-6"/>',palette:'<circle cx="12" cy="12" r="9"/><path d="M9 7h.01M15 7h.01M6 12h.01M17 13h.01M11 17h.01" stroke-width="3"/>'};
 function icon(n){return `<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${paths[n]||''}</svg>`}
 const load=(key,def)=>{try{return JSON.parse(localStorage.getItem('radio.'+key))??def}catch{return def}};const save=(key,v)=>{try{localStorage.setItem('radio.'+key,JSON.stringify(v))}catch{}};
-let prefs={theme:'neon',seasonMotion:true,iconStyle:'chrom',visual:'auto',autoTheme:false,animate:true,quality:'high',fallback:true,wake:true,volume:75,...load('prefs',{})};if(!load('wake13Initialized',false)){prefs.wake=true;save('prefs',prefs);save('wake13Initialized',true)}; const persist=()=>save('prefs',prefs);
+let prefs={theme:'neon',seasonMotion:true,dayPhaseMode:'auto',iconStyle:'chrom',visual:'auto',autoTheme:false,animate:true,quality:'high',fallback:true,wake:true,volume:75,...load('prefs',{})};if(!load('wake13Initialized',false)){prefs.wake=true;save('prefs',prefs);save('wake13Initialized',true)}; const persist=()=>save('prefs',prefs);
 const seeds=[{"name":"Český rozhlas Radiožurnál","url_resolved":"https://rozhlas.stream/radiozurnal_mp3_128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:0"},{"name":"Český rozhlas Radiožurnál","url_resolved":"https://rozhlas.stream/radiozurnal.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:1"},{"name":"Český rozhlas Radiožurnál","url_resolved":"https://rozhlas.stream/radiozurnal_aac_128.aac","bitrate":128,"codec":"AAC","countrycode":"CZ","stationuuid":"seed:2"},{"name":"Český rozhlas Dvojka","url_resolved":"https://rozhlas.stream/dvojka_mp3_128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:3"},{"name":"Český rozhlas Dvojka","url_resolved":"https://rozhlas.stream/dvojka.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:4"},{"name":"Český rozhlas Plus","url_resolved":"https://rozhlas.stream/plus_mp3_128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:5"},{"name":"Český rozhlas Ostrava","url_resolved":"https://rozhlas.stream/ostrava_high.aac","bitrate":192,"codec":"AAC","countrycode":"CZ","stationuuid":"seed:6"},{"name":"Český rozhlas Brno","url_resolved":"https://rozhlas.stream/brno.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:7"},{"name":"Český rozhlas Jazz","url_resolved":"https://rozhlas.stream/jazz_high.aac","bitrate":192,"codec":"AAC","countrycode":"CZ","stationuuid":"seed:8"},{"name":"Český rozhlas Sever","url_resolved":"https://rozhlas.stream/sever_high.aac","bitrate":192,"codec":"AAC","countrycode":"CZ","stationuuid":"seed:9"},{"name":"Český rozhlas Radiožurnál Sport","url_resolved":"https://rozhlas.stream/radiozurnal_sport_high.aac","bitrate":192,"codec":"AAC","countrycode":"CZ","stationuuid":"seed:10"},{"name":"Evropa 2","url_resolved":"https://ice.actve.net/fm-evropa2-128","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:11"},{"name":"Frekvence 1","url_resolved":"https://ice.actve.net/fm-frekvence1-128","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:12"},{"name":"Radio Kiss","url_resolved":"https://icecast1.play.cz/kissdelta128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:13"},{"name":"Radio Kiss","url_resolved":"https://icecast1.play.cz/kiss128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:14"},{"name":"Rádio Impuls","url_resolved":"https://stream.sepia.sk:8000/impuls128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:15"},{"name":"Rádio Blaník","url_resolved":"https://ice.abradio.cz/blanikfm128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:17"},{"name":"Rádio Blaník CZ","url_resolved":"https://ice.radia.cz/blanikcz128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:18"},{"name":"Hitrádio Orion","url_resolved":"https://ice.radia.cz/orion128.aac","bitrate":128,"codec":"AAC","countrycode":"CZ","stationuuid":"seed:19"},{"name":"Fajn Rádio","url_resolved":"https://ice.radia.cz/fajn128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:20"},{"name":"Hitrádio Faktor","url_resolved":"https://ice.abradio.cz/faktor128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:21"},{"name":"Radio Beat","url_resolved":"https://icecast2.play.cz/beat128aac","bitrate":128,"codec":"AAC","countrycode":"CZ","stationuuid":"seed:22"},{"name":"Country Radio","url_resolved":"https://icecast4.play.cz/country128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:23"},{"name":"Rádio Čas Rock","url_resolved":"https://stream.sepia.sk:8000/casrock128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:24"},{"name":"Rádio Čas","url_resolved":"https://icecast7.play.cz/casradio128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:radio-cas"},{"name":"Rádio Spin","url_resolved":"https://icecast4.play.cz/spin128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:spin"},{"name":"Hitrádio Zlín","url_resolved":"https://ice.radia.cz/radiozlin128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:zlin"},{"name":"Hitrádio Vysočina","url_resolved":"https://ice.abradio.cz/hitvysocina128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:vysocina"},{"name":"Rádio Jih","url_resolved":"https://stream.radiojih.cz/listen/radiojih/max.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:jih"},{"name":"Rock Radio","url_resolved":"https://ice.radia.cz/rockradio128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:rockradio"},{"name":"Český rozhlas Vltava","url_resolved":"https://rozhlas.stream/vltava_mp3_128.mp3","bitrate":128,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:vltava"},{"name":"Český rozhlas D-Dur","url_resolved":"https://rozhlas.stream/ddur_high.aac","bitrate":0,"codec":"AAC","countrycode":"CZ","stationuuid":"seed:ddur"},{"name":"Český rozhlas D-Dur","url_resolved":"https://rozhlas.stream/ddur.mp3","bitrate":0,"codec":"MP3","countrycode":"CZ","stationuuid":"seed:ddur-mp3"}];
 const apis=['https://de1.api.radio-browser.info','https://nl1.api.radio-browser.info','https://at1.api.radio-browser.info'];
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
@@ -638,7 +750,7 @@ if('mediaSession'in navigator){for(const [action,handler] of Object.entries({pla
 let wakePending=false;function wakeMessage(t){$('wakeStatus').textContent=t}async function requestWake(){if(!prefs.wake){wakeMessage('Automatické udržení displeje je vypnuté.');return}if(!window.isSecureContext||!navigator.wakeLock){wakeMessage('Vyžaduje HTTPS a podporovaný prohlížeč.');return}if(document.visibilityState!=='visible'||lock||wakePending)return;wakePending=true;try{const acquired=await navigator.wakeLock.request('screen');if(!prefs.wake){await acquired.release();return}lock=acquired;wakeMessage('Displej je udržován rozsvícený.');acquired.addEventListener('release',()=>{if(lock===acquired){lock=null;wakeMessage('Systém uvolnil zámek displeje.')}})}catch{wakeMessage('Telefon nepovolil zámek displeje.')}finally{wakePending=false}}function releaseWake(){const old=lock;lock=null;if(old)old.release().catch(()=>{});wakeMessage('Automatické udržení displeje je vypnuté.')}document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')requestWake()});document.addEventListener('pointerdown',()=>requestWake(),{passive:true});setInterval(()=>{if(prefs.wake&&document.visibilityState==='visible'&&!lock)requestWake()},15000);
 const seasonalCanvas = document.getElementById('seasonalCanvas');
 const seasonContext = seasonalCanvas.getContext('2d');
-const seasonalThemes = new Set(['winter', 'christmas', 'newyear']);
+const seasonalThemes = new Set(['spring','summer','autumn','winter','christmas','newyear']);
 const christmasLights = [
   [242,72], [249,152], [219,171], [185,192], [269,200], [294,234],
   [203,260], [269,264], [317,291], [192,329], [329,343], [157,386],
@@ -660,6 +772,7 @@ const fireworks = [
 
 let seasonFrame = 0;
 let seasonStart = null;
+let lastSeasonPaint = null;
 let seasonWidth = 0;
 let seasonHeight = 0;
 
@@ -732,15 +845,44 @@ function drawFireworks(time) {
   }
 }
 
+
+function drawWarmSeason(time,key){
+ const ctx=seasonContext, w=seasonWidth,h=seasonHeight;
+ const dark=document.body.dataset.dayPhase==='night'||document.body.dataset.dayPhase==='dusk';
+ const count=key==='autumn'?38:key==='spring'?30:24;
+ ctx.save();
+ for(let i=0;i<count;i++){
+  const p=snowflakes[i], wave=Math.sin(time*.8+p.phase), drift=key==='autumn'?24:10;
+  const x=((p.x*w+time*drift*(.4+p.depth)+wave*24+40)% (w+80))-40;
+  const y=key==='summer' ? p.y*h+Math.sin(time*.6+p.phase)*22 : ((p.y*h+time*(key==='autumn'?24:13)*(p.depth+.4))%(h+36))-18;
+  ctx.save();ctx.translate(x,y);ctx.rotate(p.phase+time*(.35+p.depth*.3));
+  const size=2+p.depth*(key==='autumn'?7:4);
+  if(key==='summer'){
+   const glow=dark?(.3+.7*Math.pow(Math.sin(time*1.6+p.phase),2)):.3;
+   ctx.fillStyle=dark?'#f7f2a0':'#fff4d8';ctx.globalAlpha=glow*.7;
+   if(dark){ctx.shadowColor='#d7ff82';ctx.shadowBlur=10;}
+   ctx.beginPath();ctx.arc(0,0,dark?1.2+p.depth*1.4:1.1,0,TAU);ctx.fill();
+  }else if(key==='spring'){
+   ctx.globalAlpha=.38+p.depth*.38;ctx.fillStyle=i%3?'#ffc9df':'#fff2dc';ctx.beginPath();ctx.ellipse(0,0,size*.7,size*.37,0,0,TAU);ctx.fill();
+  }else{
+   const colors=['#ffc254','#e58438','#d65731','#e5b34f'];ctx.globalAlpha=.36+p.depth*.42;ctx.fillStyle=colors[i%4];ctx.beginPath();ctx.moveTo(-size,0);ctx.quadraticCurveTo(0,-size,size,0);ctx.quadraticCurveTo(0,size*.8,-size,0);ctx.fill();ctx.strokeStyle='#5e382b99';ctx.lineWidth=.65;ctx.beginPath();ctx.moveTo(-size,0);ctx.lineTo(size*.7,0);ctx.stroke();
+  }
+  ctx.restore();
+ }
+ ctx.restore();
+}
+
 function drawSeason(timestamp) {
-  seasonFrame = 0;
+  seasonFrame = requestAnimationFrame(drawSeason);
+  if(lastSeasonPaint!==null&&timestamp-lastSeasonPaint<32)return;
+  lastSeasonPaint=timestamp;
   if (seasonStart === null) seasonStart = timestamp;
   const time = (timestamp - seasonStart) / 1000;
   seasonContext.clearRect(0, 0, seasonWidth, seasonHeight);
+  if (['spring','summer','autumn'].includes(document.body.dataset.theme)) drawWarmSeason(time,document.body.dataset.theme);
   if (document.body.dataset.theme === 'winter') drawSnow(time);
   if (document.body.dataset.theme === 'christmas') drawChristmasLights(time);
   if (document.body.dataset.theme === 'newyear') drawFireworks(time);
-  seasonFrame = requestAnimationFrame(drawSeason);
 }
 
 function refreshSeason() {
@@ -757,7 +899,7 @@ function refreshSeason() {
   seasonalCanvas.width = Math.round(seasonWidth * scale);
   seasonalCanvas.height = Math.round(seasonHeight * scale);
   seasonContext.setTransform(scale, 0, 0, scale, 0, 0);
-  seasonStart = null;
+  seasonStart = null;lastSeasonPaint=null;
   seasonFrame = requestAnimationFrame(drawSeason);
 }
 
@@ -770,19 +912,33 @@ const dayWallpapers = {
   afternoon: ['Odpoledne','#29304d,#8c5349,#321d37'],
   evening: ['Večer','#10162f,#37335c,#080b22']
 };
-const themes=[['neon','Neonové vlny','#05145f,#e817b8'],['aurora','Polární záře','#063e37,#42df9b'],['sunset','Západ slunce','#3e1230,#ff985b'],['ocean','Oceán','#012747,#40c3ff'],['violet','Fialové světlo','#200849,#d94df7'],['midnight','Noční režim','#080b13,#334354'],['winter','Zima se sněhem'],['christmas','Vánoce'],['newyear','Silvestr'],...Object.entries(dayWallpapers).map(([key,[name,colors]])=>[key,name,colors])];
-function wallpaperPhase(hour) {
-  if(hour<6 || hour>=21)return 'night';
-  if(hour<10)return 'morning';
-  if(hour<17)return 'day';
-  return 'dusk';
+const themes=[['neon','Neonové vlny','#05145f,#e817b8'],['aurora','Polární záře','#063e37,#42df9b'],['sunset','Západ slunce','#3e1230,#ff985b'],['ocean','Oceán','#012747,#40c3ff'],['violet','Fialové světlo','#200849,#d94df7'],['midnight','Noční režim','#080b13,#334354'],['spring','Jaro'],['summer','Léto'],['autumn','Podzim'],['winter','Zima se sněhem'],['christmas','Vánoce'],['newyear','Silvestr'],...Object.entries(dayWallpapers).map(([key,[name,colors]])=>[key,name,colors])];
+// Approximate solar times for central Czechia; no location or weather service is needed.
+function solarTimes(date){
+  const day=(Date.UTC(date.getFullYear(),date.getMonth(),date.getDate())-Date.UTC(date.getFullYear(),0,1))/86400000+1;
+  const g=TAU*(day-1)/365, lat=49.8*Math.PI/180;
+  const decl=.006918-.399912*Math.cos(g)+.070257*Math.sin(g)-.006758*Math.cos(2*g)+.000907*Math.sin(2*g)-.002697*Math.cos(3*g)+.00148*Math.sin(3*g);
+  const eq=229.18*(.000075+.001868*Math.cos(g)-.032077*Math.sin(g)-.014615*Math.cos(2*g)-.040849*Math.sin(2*g));
+  const cosH=Math.cos(90.833*Math.PI/180)/(Math.cos(lat)*Math.cos(decl))-Math.tan(lat)*Math.tan(decl);
+  const minutes=4*Math.acos(Math.max(-1,Math.min(1,cosH)))*180/Math.PI;
+  const noon=720-4*15.5-eq-date.getTimezoneOffset();
+  return {rise:noon-minutes,set:noon+minutes};
+}
+function wallpaperPhase(date) {
+  const minutes=date.getHours()*60+date.getMinutes(), {rise,set}=solarTimes(date);
+  if(minutes>=rise-45&&minutes<rise+45)return 'morning';
+  if(minutes>=set-45&&minutes<set+45)return 'dusk';
+  if(minutes>=rise+45&&minutes<set-45)return 'day';
+  return 'night';
 }
 function timedWallpaper(date) {
   const month=date.getMonth(), day=date.getDate();
   if ((month===11 && day===31) || (month===0 && day===1)) return 'newyear';
   if (month===11 && day>=24 && day<=26) return 'christmas';
   if (month===11 || month<=1) return 'winter';
-  return {night:'evening',morning:'morning',day:'day',dusk:'afternoon'}[wallpaperPhase(date.getHours())];
+  if (month<=4) return 'spring';
+  if (month<=7) return 'summer';
+  return 'autumn';
 }
 let wallpaperUrl;
 function theme(key) {
@@ -803,7 +959,9 @@ function theme(key) {
 function updateWallpaper() {
   const manual = prefs.theme === 'personal' && !wallpaperUrl ? 'neon' : prefs.theme;
   const now=new Date();
-  document.body.dataset.dayPhase=wallpaperPhase(now.getHours());
+  const selectedPhase=['morning','day','dusk','night'].includes(prefs.dayPhaseMode)?prefs.dayPhaseMode:wallpaperPhase(now);
+  document.body.dataset.dayPhase=selectedPhase;
+  $('phaseStatus').textContent='Aktuálně: '+({morning:'Úsvit',day:'Den',dusk:'Stmívání',night:'Noc'}[selectedPhase])+' · světelná atmosféra, ne aktuální počasí.';
   theme(prefs.autoTheme ? timedWallpaper(now) : manual);
 }
 function selectWallpaper(key) {
@@ -880,17 +1038,24 @@ $('removeWallpaper').onclick = async () => {
     $('wallpaperStatus').textContent = 'Vlastní fotka byla odebrána.';
   } catch { $('wallpaperStatus').textContent = 'Fotku se nepodařilo odebrat.'; }
 };
+if(!['auto','morning','day','dusk','night'].includes(prefs.dayPhaseMode))prefs.dayPhaseMode='auto';
+$('dayPhaseMode').value=prefs.dayPhaseMode;
+$('dayPhaseMode').onchange=event=>{prefs.dayPhaseMode=event.target.value;persist();updateWallpaper();};
 updateWallpaper();
 if ('indexedDB' in window) wallpaperStorage('get').then(photo => { if (photo) showPersonalWallpaper(photo); }).catch(() => {});
 setInterval(updateWallpaper,60000);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) updateWallpaper(); });
-$('fullScreen').onclick = async () => {
+async function toggleFullScreen() {
   try {
     if (document.fullscreenElement) await document.exitFullscreen();
     else if (document.documentElement.requestFullscreen) await document.documentElement.requestFullscreen();
     else $('displayStatus').textContent = 'Tento prohlížeč celou obrazovku nepodporuje.';
   } catch { $('displayStatus').textContent = 'Celou obrazovku se nepodařilo otevřít.'; }
-};
+}
+$('fullScreen').onclick=toggleFullScreen;
+$('landscapeFullscreen').onclick=toggleFullScreen;
+$('landscapeFullscreen').hidden=!document.fullscreenEnabled;
+document.addEventListener('fullscreenchange',()=>{$('landscapeFullscreen').setAttribute('aria-label',document.fullscreenElement?'Ukončit celou obrazovku':'Celá obrazovka');});
 $('shareRadio').onclick = async () => {
   const url = new URL('./',location.href).href;
   try {
@@ -917,7 +1082,7 @@ function renderVisualChoices(){
   const current=normalizeVisual(prefs.visual);
   box.querySelectorAll('.visual-style').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.visual===current)));
   const active=visualStyles.find(([key])=>key===resolvedVisual())?.[1]||'Prstenec';
-  $('visualStatus').textContent=(current==='auto'?`Teď se zobrazuje: ${active}. Zima, Vánoce a Silvestr mají vlastní efekt, ostatní pozadí studiové spektrum.`:`Zvoleno: ${active}.`)+(prefs.animate?'':' Hudební animace je vypnutá, efekt zůstane v klidu.');
+  $('visualStatus').textContent=(current==='auto'?`Teď se zobrazuje: ${active}. Každé sezónní prostředí má vlastní efekt, ostatní pozadí studiové spektrum.`:`Zvoleno: ${active}.`)+(prefs.animate?'':' Hudební animace je vypnutá, efekt zůstane v klidu.');
 }
 function setVisual(key){prefs.visual=key;persist();renderVisualChoices();refreshRing();drawVisualPreviews();}
 function drawVisualPreviews(time=0){
@@ -966,7 +1131,7 @@ installStatus();
 
 
 const upgradeBackupKey='radio.backup.beforeUpgrade';
-const backupPreferenceKeys=['theme','seasonMotion','iconStyle','visual','autoTheme','animate','quality','fallback','wake','volume'];
+const backupPreferenceKeys=['theme','seasonMotion','dayPhaseMode','iconStyle','visual','autoTheme','animate','quality','fallback','wake','volume'];
 function backupText(value,max=256){
   return typeof value==='string' && value.length<=max ? value : '';
 }
@@ -986,6 +1151,7 @@ function normalizeRadioBackup(data){
     if(typeof data.prefs[key]==='boolean')cleanPrefs[key]=data.prefs[key];
   }
   if(data.prefs.theme==='personal'||themes.some(([key])=>key===data.prefs.theme))cleanPrefs.theme=data.prefs.theme;
+  if(['auto','morning','day','dusk','night'].includes(data.prefs.dayPhaseMode))cleanPrefs.dayPhaseMode=data.prefs.dayPhaseMode;
   if(Object.hasOwn(iconStyles,data.prefs.iconStyle))cleanPrefs.iconStyle=data.prefs.iconStyle;
   if(typeof data.prefs.visual==='string')cleanPrefs.visual=normalizeVisual(data.prefs.visual);
   if(['high','auto','save'].includes(data.prefs.quality))cleanPrefs.quality=data.prefs.quality;

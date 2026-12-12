@@ -117,3 +117,13 @@ V místním prohlížeči byl ověřen přechod z Chromu na Neonový styl během
 - Sezónní tapety mění nasvícení podle času zařízení. Ráno od 6:00, den od 10:00, stmívání od 17:00 a noc od 21:00.
 - Oblíbené stanice se zalamují. Při větším počtu se posouvají jen uvnitř spodní lišty.
 - Časové hranice a vykreslování obou prstenců ověřila simulace.
+
+## Verze 1.9.4 – pracovní návrh
+
+- V režimu na šířku využívá přehrávač celou dostupnou plochu, bez předchozího limitu 1200 px/90 %. Nastavení obsahuje stávající volbu celé obrazovky; podporované prohlížeče ji mají také v záhlaví při otočení na šířku.
+- Jaro, Léto a Podzim: nové panoramatické podklady, doplněné animacemi okvětních lístků, světlušek a listů. Původní tři zimní a sváteční obrázky zůstávají.
+- Denní atmosféra je samostatná volba (automaticky / úsvit / den / stmívání / noc), funguje se všemi šesti sezónními tapetami. Jde o simulované nasvícení fotografie, nikoli meteorologická data ani šest nových sad fotek. Automatická denní atmosféra počítá orientační východ a západ slunce pro střed ČR podle kalendářního data a časové zóny zařízení (bez polohy a bez meteorologické služby). Úsvit a stmívání trvají přibližně 90 minut.
+- Automatický výběr sezóny podle data je volitelný. Předchozí nastavení, záloha a grafické styly ikon zůstávají kompatibilní.
+- Nové efekty: Prstenec Plus, Pulzující segmenty, 3D spektrum a Světelné částice. Zachována analýza dostupných streamů a dekorativní režim tam, kde ji server nepovolí.
+- Chybějících 34 speciálních ikon není součástí tohoto kandidáta; zachováno dosavadní mapování 54 ikon a náhrady téže stanice.
+- Nové tři panoramatické tapety jsou pracovní grafické podklady vyříznuté z vygenerovaného triptychu; doporučena výměna za plnohodnotné samostatné fotografie po vizuálním schválení.
