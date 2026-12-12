@@ -105,3 +105,8 @@ V místním prohlížeči byl ověřen přechod z Chromu na Neonový styl během
 - Pozadí z galerie zůstává v úložišti prohlížeče v daném zařízení. Samotná fotografie není součástí exportu nastavení.
 - V záložce Instalace je celá obrazovka a sdílení odkazu. Pro zrcadlení na TV použijte funkci telefonu nebo prohlížeče. Přístup k neveřejné aplikaci se ověřuje i na novém zařízení.
 - Ověřena syntaxe přehrávače a service workeru a výběr pozadí na hranicích denních a svátečních režimů.
+
+## Verze 1.9.2
+
+- Přidáno Studiové spektrum, Světelné pásy, Oběžné dráhy a Stupnice tuneru. Původní Prstenec zůstává na výběr. Staré uložené volby se převedou i při obnově zálohy.
+- Kontrola syntaxe a simulace vykreslení všech efektů s analyzovaným zvukem, bez analýzy a při zastavení prošly.
