@@ -125,7 +125,7 @@ body[data-theme=autumn],.theme[data-theme=autumn]{--scene:url(season-autumn.jpg)
 /* The photo is on its own compositing layer. Color grading never changes the controls or icons. */
 body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .backdrop{background:var(--base);isolation:isolate}
 body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .backdrop::before{content:"";position:absolute;inset:0;z-index:-2;background:var(--scene) center/cover no-repeat;filter:brightness(var(--scene-brightness,.8)) saturate(var(--scene-saturation,1)) sepia(var(--scene-sepia,0));transition:filter 2s ease}
-body[data-theme=christmas] .backdrop::before{background-position:15% 50%}
+body[data-theme=christmas] .backdrop::before{background-position:50% 77%}
 body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .backdrop::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--season-light);pointer-events:none}
 body[data-day-phase=morning]{--scene-brightness:.89;--scene-saturation:1.04;--scene-sepia:.18;--season-light:radial-gradient(ellipse at 82% 17%,#ffe4ba4d,transparent 52%),linear-gradient(180deg,#b38cb52b,#fa9c6633 40%,#091424a8)}
 body[data-day-phase=day]{--scene-brightness:1;--scene-saturation:1.06;--scene-sepia:0;--season-light:linear-gradient(180deg,#9bd9ff16,#07172c17 44%,#041022b5)}
@@ -181,6 +181,30 @@ body[data-theme=summer][data-day-phase=day]{--scene:url(assets/season-phases/sum
 body[data-theme=summer][data-day-phase=dusk]{--scene:url(assets/season-phases/summer-dusk.webp);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
 body[data-theme=summer][data-day-phase=night]{--scene:url(assets/season-phases/summer-night.webp);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
 .theme[data-theme=summer]{--scene:url(assets/season-phases/summer-day.webp)}
+body[data-theme=winter][data-day-phase=morning]{--scene:url(assets/season-phases/winter-morning.jpg);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
+body[data-theme=winter][data-day-phase=day]{--scene:url(assets/season-phases/winter-day.jpg);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
+body[data-theme=winter][data-day-phase=dusk]{--scene:url(assets/season-phases/winter-dusk.jpg);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
+body[data-theme=winter][data-day-phase=night]{--scene:url(assets/season-phases/winter-night.jpg);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
+.theme[data-theme=winter]{--scene:url(assets/season-phases/winter-day.jpg)}
+body[data-theme=autumn][data-day-phase=morning]{--scene:url(assets/season-phases/autumn-morning.jpg);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
+body[data-theme=autumn][data-day-phase=day]{--scene:url(assets/season-phases/autumn-day.jpg);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
+body[data-theme=autumn][data-day-phase=dusk]{--scene:url(assets/season-phases/autumn-dusk.jpg);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
+body[data-theme=autumn][data-day-phase=night]{--scene:url(assets/season-phases/autumn-night.jpg);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
+.theme[data-theme=autumn]{--scene:url(assets/season-phases/autumn-day.jpg)}
+body[data-theme=christmas][data-day-phase=morning]{--scene:url(assets/season-phases/christmas-morning.jpg);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
+body[data-theme=christmas][data-day-phase=day]{--scene:url(assets/season-phases/christmas-day.jpg);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
+body[data-theme=christmas][data-day-phase=dusk]{--scene:url(assets/season-phases/christmas-dusk.jpg);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
+body[data-theme=christmas][data-day-phase=night]{--scene:url(assets/season-phases/christmas-night.jpg);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
+.theme[data-theme=christmas]{--scene:url(assets/season-phases/christmas-day.jpg)}
+body[data-theme=newyear][data-day-phase=morning]{--scene:url(assets/season-phases/newyear-morning.jpg);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
+body[data-theme=newyear][data-day-phase=day]{--scene:url(assets/season-phases/newyear-day.jpg);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
+body[data-theme=newyear][data-day-phase=dusk]{--scene:url(assets/season-phases/newyear-dusk.jpg);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
+body[data-theme=newyear][data-day-phase=night]{--scene:url(assets/season-phases/newyear-night.jpg);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
+.theme[data-theme=newyear]{--scene:url(assets/season-phases/newyear-day.jpg)}
+body[data-theme=winter] .backdrop::before{background-position:50% 35%}
+body[data-theme=autumn] .backdrop::before{background-position:55% 57%}
+body[data-theme=newyear] .backdrop::before{background-position:47% 60%}
+body[data-theme=newyear][data-day-phase=night] .backdrop::before{background-position:47% 42%}
 
 .season-decor{position:absolute;inset:0;pointer-events:none;z-index:0;background-size:100% 100%;background-repeat:no-repeat;display:none}
 body[data-theme=winter] .backdrop>.season-decor{display:block;background-image:url(assets/season-phases/frost.svg);opacity:.83}

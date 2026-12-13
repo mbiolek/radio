@@ -131,7 +131,7 @@ V místním prohlížeči byl ověřen přechod z Chromu na Neonový styl během
 
 ## 1.9.5 – kandidát aktualizace
 - Přidáno 34 samostatných stylizovaných ikon WebP, všech 22 stanic má nyní čtyři varianty. Původních 54 ikon je beze změny. Nová grafika není kopií oficiálních log a vyžaduje vizuální schválení.
-- Jaro a léto mají samostatné obrazové podklady pro úsvit, den, stmívání a noc. Podzim, zima, Vánoce a Silvestr zatím používají původní snímky s nasvícením.
+- Všech šest sezón má samostatná pozadí pro úsvit, den, stmívání a noc. Zima, podzim, Vánoce a Silvestr používají 16 generovaných fotorealistických snímků JPEG 619 × 619 px. Aplikace přizpůsobí výřez orientaci displeje a uloží snímky pro offline použití.
 - Zimní námraza a rampouchy, vánoční větvičky a ozdoby na krajích displeje; Vánoce také sněžení.
 - Na nízkém displeji na šířku se oblíbené stanice posouvají vodorovně, změna stylu ikon aktualizuje i oblíbené.
 - Lokální testy Chromium bez živého streamu; před nasazením ověřit aktualizaci PWA a živý zvuk.
