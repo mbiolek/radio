@@ -160,3 +160,8 @@ V Nastavení → Vizualizace přibyla skupina Světelné vizualizace. Skleněná
 ## Rádio 1.9.10
 
 Světelná koule 3D je samostatná volba v Nastavení → Vizualizace. Na fotografických tapetách počítá lom obrazu podle povrchu koule. Výřez se ukládá jen do paměti po dobu zobrazení efektu. Na barevném pozadí zůstává sklo průhledné bez lomu. Původní Skleněná koule i uložené volby zůstávají dostupné.
+
+
+## Rádio 1.9.11
+
+V Nastavení → Vizualizace jsou čtyři další možnosti. Křišťálová koule obrací fotografickou tapetu uvnitř skla a ponechává logo vzpřímené. Na jednobarevných a gradientních pozadích zůstává průsvitná. Nekonečno, Gramofon a Fraktální sféra využívají stejný zdroj spektra jako dosavadní efekty. Při nedostupné analýze zvuku animují samostatně.
