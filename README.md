@@ -175,3 +175,8 @@ Na výšku má Křišťálová koule o 12 % menší průměr. Velikost loga stan
 ## Rádio 1.9.13
 
 Křišťálová koule je v obou orientacích o 12 % menší v klidu. Při přehrávání reaguje na nástup basů, zatímco logo zůstává stejné. Pokud stanice neumožňuje analýzu zvuku, používá se samostatné plynulé pulzování. Při pauze nebo vypnutých animacích je koule v klidu.
+
+
+## Rádio 1.9.14
+
+Nová vizualizace „Mlhovinová koule“ přidává světelnou, pomalu se vířící kouli s hvězdným pozadím a jemným odrazem. Její velikost pulzuje při přehrávání do rytmu hudby; dosavadní vizualizace i uložená nastavení zůstávají zachované.
