@@ -135,3 +135,8 @@ V místním prohlížeči byl ověřen přechod z Chromu na Neonový styl během
 - Zimní námraza a rampouchy, vánoční větvičky a ozdoby na krajích displeje; Vánoce také sněžení.
 - Na nízkém displeji na šířku se oblíbené stanice posouvají vodorovně, změna stylu ikon aktualizuje i oblíbené.
 - Lokální testy Chromium bez živého streamu; před nasazením ověřit aktualizaci PWA a živý zvuk.
+
+## Další motivy a vizualizace 1.9.5
+
+- Zima – hory a Vánoce u jezera se vybírají ručně. Denní atmosféra u obou respektuje nastavení Podle slunce. Osm obrázků WebP má rozměr 828 × 462 px.
+- Neonové vizualizace zahrnují Prstenec Plus, 3D spektrum, Vlny, Částice, Oběžné dráhy, Tunel, Studio a Tuner. Stupnice FM je dekorativní. Pokud není dostupná analýza zvuku, běží ilustrační pohyb.

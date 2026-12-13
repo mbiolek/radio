@@ -67,10 +67,10 @@ body.playing .station-stage .station-art{outline:none}
 body[data-theme=winter],.theme[data-theme=winter]{--scene:url(season-winter.jpg);--base:#071625;--cyan:#86dcff;--pink:#bdcaff;--panel:#0b2031f5}
 body[data-theme=christmas],.theme[data-theme=christmas]{--scene:url(season-christmas.jpg);--base:#111a14;--cyan:#9de3ac;--pink:#ffa661;--panel:#14251cf5}
 body[data-theme=newyear],.theme[data-theme=newyear]{--scene:url(season-newyear.jpg);--base:#160e26;--cyan:#dec3ff;--pink:#ffc973;--panel:#221731f5}
-body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .backdrop{
+body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear],[data-theme=alpine],[data-theme=festive]) .backdrop{
   background:linear-gradient(180deg,#04091680,#04091660 28%,#040916a6 62%,#040916d9),var(--scene) center/cover no-repeat,var(--base);
 }
-body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .backdrop>:not(#seasonalCanvas):not(.season-decor){display:none}
+body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear],[data-theme=alpine],[data-theme=festive]) .backdrop>:not(#seasonalCanvas):not(.season-decor){display:none}
 #appearance{justify-content:safe center;overflow-y:auto}
 #appearance .themes,#appearance .option{flex-shrink:0}
 #themes .theme[data-seasonal] .swatch{background:var(--scene) center 45%/cover no-repeat var(--base)}
@@ -104,7 +104,7 @@ body[data-day-phase="morning"] { --season-light:linear-gradient(180deg,#ffc18418
 body[data-day-phase="day"] { --season-light:linear-gradient(180deg,#bce6ff12,transparent 45%,#0b142395); }
 body[data-day-phase="dusk"] { --season-light:linear-gradient(180deg,#37284366,#f888543b 45%,#100e20c0); }
 body[data-day-phase="night"] { --season-light:linear-gradient(180deg,#080e2a99,#14225565 42%,#05081ae5); }
-body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .backdrop { background-image:var(--season-light),var(--scene); }
+body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear],[data-theme=alpine],[data-theme=festive]) .backdrop { background-image:var(--season-light),var(--scene); }
 #favoriteDock {
   --dock-size:clamp(44px,7dvh,66px);
   max-height:calc(var(--dock-size) * 2 + 20px);
@@ -123,18 +123,18 @@ body[data-theme=spring],.theme[data-theme=spring]{--scene:url(season-spring.jpg)
 body[data-theme=summer],.theme[data-theme=summer]{--scene:url(season-summer.jpg);--base:#09283b;--cyan:#85e6ff;--pink:#ffc879;--panel:#142c3cf5}
 body[data-theme=autumn],.theme[data-theme=autumn]{--scene:url(season-autumn.jpg);--base:#2b1c16;--cyan:#ffd080;--pink:#ff8f6b;--panel:#33221af5}
 /* The photo is on its own compositing layer. Color grading never changes the controls or icons. */
-body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .backdrop{background:var(--base);isolation:isolate}
-body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .backdrop::before{content:"";position:absolute;inset:0;z-index:-2;background:var(--scene) center/cover no-repeat;filter:brightness(var(--scene-brightness,.8)) saturate(var(--scene-saturation,1)) sepia(var(--scene-sepia,0));transition:filter 2s ease}
+body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear],[data-theme=alpine],[data-theme=festive]) .backdrop{background:var(--base);isolation:isolate}
+body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear],[data-theme=alpine],[data-theme=festive]) .backdrop::before{content:"";position:absolute;inset:0;z-index:-2;background:var(--scene) center/cover no-repeat;filter:brightness(var(--scene-brightness,.8)) saturate(var(--scene-saturation,1)) sepia(var(--scene-sepia,0));transition:filter 2s ease}
 body[data-theme=christmas] .backdrop::before{background-position:50% 77%}
-body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .backdrop::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--season-light);pointer-events:none}
+body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear],[data-theme=alpine],[data-theme=festive]) .backdrop::after{content:"";position:absolute;inset:0;z-index:-1;background:var(--season-light);pointer-events:none}
 body[data-day-phase=morning]{--scene-brightness:.89;--scene-saturation:1.04;--scene-sepia:.18;--season-light:radial-gradient(ellipse at 82% 17%,#ffe4ba4d,transparent 52%),linear-gradient(180deg,#b38cb52b,#fa9c6633 40%,#091424a8)}
 body[data-day-phase=day]{--scene-brightness:1;--scene-saturation:1.06;--scene-sepia:0;--season-light:linear-gradient(180deg,#9bd9ff16,#07172c17 44%,#041022b5)}
 body[data-day-phase=dusk]{--scene-brightness:.75;--scene-saturation:1.16;--scene-sepia:.24;--season-light:radial-gradient(ellipse at 83% 22%,#ffb05b55,transparent 52%),linear-gradient(180deg,#7a3a794d,#fa83534d 40%,#0a1429bd)}
 body[data-day-phase=night]{--scene-brightness:.40;--scene-saturation:.69;--scene-sepia:0;--season-light:radial-gradient(ellipse at 68% 12%,#6b9bda25,transparent 40%),linear-gradient(180deg,#06153855,#0a1c4355 48%,#030817bc)}
 /* Original festive photographs were painted at twilight; keep tree and fireworks visible at night. */
-body:is([data-theme=christmas],[data-theme=newyear])[data-day-phase=night]{--scene-brightness:.85;--scene-saturation:1}
+body:is([data-theme=christmas],[data-theme=newyear],[data-theme=alpine],[data-theme=festive])[data-day-phase=night]{--scene-brightness:.85;--scene-saturation:1}
 body[data-theme=winter][data-day-phase=night]{--scene-brightness:.76;--scene-saturation:.95}
-body:is([data-theme=winter],[data-theme=christmas],[data-theme=newyear])[data-day-phase=day]{--scene-brightness:1.26;--scene-saturation:.84}
+body:is([data-theme=winter],[data-theme=christmas],[data-theme=newyear],[data-theme=alpine],[data-theme=festive])[data-day-phase=day]{--scene-brightness:1.26;--scene-saturation:.84}
 body[data-theme=winter] .backdrop::after{box-shadow:inset 0 0 38px #c7e9ff3a,inset 0 12px 24px #dceeff38}
 #dayPhaseMode{margin-left:auto;max-width:62%;min-height:40px}
 #phaseStatus{color:var(--muted);font-size:11px}
@@ -164,10 +164,10 @@ body[data-theme=winter] .backdrop::after{box-shadow:inset 0 0 38px #c7e9ff3a,ins
 
 
 /* Contrast layer stays independent of the photographic scene and musical effects. */
-body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .backdrop::after{background:linear-gradient(180deg,#07132495 0%,#0713242b 18%,#07132418 45%,#0713249c 100%),var(--season-light)}
-body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) header{text-shadow:0 2px 6px #000c}
-body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .track{text-shadow:0 2px 6px #000d}
-body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .controls :is(.round,.skip),body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .headbuttons .round{background:#07152680;border-color:#ffffff6b}
+body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear],[data-theme=alpine],[data-theme=festive]) .backdrop::after{background:linear-gradient(180deg,#07132495 0%,#0713242b 18%,#07132418 45%,#0713249c 100%),var(--season-light)}
+body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear],[data-theme=alpine],[data-theme=festive]) header{text-shadow:0 2px 6px #000c}
+body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear],[data-theme=alpine],[data-theme=festive]) .track{text-shadow:0 2px 6px #000d}
+body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear],[data-theme=alpine],[data-theme=festive]) .controls :is(.round,.skip),body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear],[data-theme=alpine],[data-theme=festive]) .headbuttons .round{background:#07152680;border-color:#ffffff6b}
 
 
 /* 1.9.5 — phase-specific landscape artwork and optional static seasonal ornaments. */
@@ -210,9 +210,25 @@ body[data-theme=newyear][data-day-phase=night] .backdrop::before{background-posi
 body[data-theme=winter] .backdrop>.season-decor{display:block;background-image:url(assets/season-phases/frost.svg);opacity:.83}
 body[data-theme=christmas] .backdrop>.season-decor{display:block;background-image:url(assets/season-phases/christmas.svg);opacity:.95}
 body[data-theme=winter] .backdrop::after{box-shadow:inset 0 0 32px #bde8ff55,inset 0 11px 18px #e8faff42}
-body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear]) .track{border-radius:20px;background:radial-gradient(ellipse at center,#06102180,transparent 77%)}
+body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=winter],[data-theme=christmas],[data-theme=newyear],[data-theme=alpine],[data-theme=festive]) .track{border-radius:20px;background:radial-gradient(ellipse at center,#06102180,transparent 77%)}
 @media (orientation:landscape) and (max-height:450px){#favoriteDock{flex-wrap:nowrap;justify-content:safe center;overflow-x:auto;overflow-y:hidden;touch-action:pan-x;max-height:calc(var(--dock-size) + 14px);scrollbar-width:none}}
 @media (orientation:landscape) and (min-height:451px){#favoriteDock{justify-content:center}}
+
+body[data-theme=alpine],.theme[data-theme=alpine]{--scene:url(assets/season-phases/alpine-day.webp);--base:#031733;--cyan:#2de8ff;--pink:#ff198d;--panel:#071537f5}
+body[data-theme=alpine] .backdrop::before,#themes .theme[data-theme=alpine] .swatch{background-position:0% 50%}
+body[data-theme=alpine][data-day-phase=morning]{--scene:url(assets/season-phases/alpine-morning.webp);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
+body[data-theme=alpine][data-day-phase=day]{--scene:url(assets/season-phases/alpine-day.webp);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
+body[data-theme=alpine][data-day-phase=dusk]{--scene:url(assets/season-phases/alpine-dusk.webp);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
+body[data-theme=alpine][data-day-phase=night]{--scene:url(assets/season-phases/alpine-night.webp);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
+body[data-theme=festive],.theme[data-theme=festive]{--scene:url(assets/season-phases/festive-day.webp);--base:#031733;--cyan:#2de8ff;--pink:#ff198d;--panel:#071537f5}
+body[data-theme=festive] .backdrop::before,#themes .theme[data-theme=festive] .swatch{background-position:100% 50%}
+body[data-theme=festive][data-day-phase=morning]{--scene:url(assets/season-phases/festive-morning.webp);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
+body[data-theme=festive][data-day-phase=day]{--scene:url(assets/season-phases/festive-day.webp);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
+body[data-theme=festive][data-day-phase=dusk]{--scene:url(assets/season-phases/festive-dusk.webp);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
+body[data-theme=festive][data-day-phase=night]{--scene:url(assets/season-phases/festive-night.webp);--scene-brightness:1;--scene-saturation:1;--scene-sepia:0;--season-light:linear-gradient(180deg,#07132444,transparent 35%,#07132438 75%,#07132470)}
+.visual-style[data-visual^="neon"]{background:linear-gradient(#060617,#091331);border:1px solid #a9ccff88;border-radius:14px;color:#fff}
+.visual-style[data-visual^="neon"][aria-pressed=true]{border-color:#00efff;box-shadow:inset 0 0 14px #00cfff55}
+.visual-group{grid-column:1/-1;font-size:14px;margin:6px 0;text-align:left;color:#e3efff}
 
 </style><title>Rádio 1.9.5 – Česká rádia</title></head><body data-theme="neon"><div class="backdrop" aria-hidden="true"><div class="glow"></div><svg viewBox="0 0 600 1000" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="wave"><stop stop-color="#00cfff"/><stop offset=".5" stop-color="#755bff"/><stop offset="1" stop-color="#ff19aa"/></linearGradient><filter id="light"><feGaussianBlur stdDeviation="9"/></filter></defs><g fill="none" stroke="url(#wave)"><path d="M-100 270 Q140 0 330 320 T740 200 M-120 690 Q120 780 250 530 T760 430" stroke-width="18" filter="url(#light)"/><path d="M-100 270 Q140 0 330 320 T740 200 M-120 690 Q120 780 250 530 T760 430" stroke-width="2.5"/><g opacity=".28" stroke-width="1"><path d="M-100 305 Q140 35 330 355 T740 235 M-100 315 Q140 45 330 365 T740 245 M-100 325 Q140 55 330 375 T740 255 M-120 715 Q120 805 250 555 T760 455 M-120 725 Q120 815 250 565 T760 465"/></g></g></svg><canvas id="seasonalCanvas" hidden></canvas><div class="season-decor"></div></div><div class="app"><header><div class="brand"><svg class="brand-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="24" cy="16" r="3" fill="currentColor"/><path d="M18 42l6-20 6 20M20 33h8M13 8a12 12 0 0 0 0 17M35 8a12 12 0 0 1 0 17M6 3a21 21 0 0 0 0 27M42 3a21 21 0 0 1 0 27"/></svg><div><h1>Česká rádia</h1><p>Internetové rádio z celé ČR</p></div></div><div class="headbuttons"><button id="landscapeFullscreen" class="round" aria-label="Celá obrazovka" title="Celá obrazovka" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"/></svg></button><button id="settingsOpen" class="round" aria-label="Nastavení" title="Nastavení"></button></div></header><main><section class="player" aria-label="Přehrávač"><div class="station-stage"><canvas id="visualizer" class="visualizer" aria-hidden="true"></canvas><div class="station-art" id="art"><span class="station-mark">RÁDIO</span></div></div><div class="track"><div class="live" id="state" role="status">Připraveno k poslechu</div><h2 id="song">Vyberte rádio</h2><p id="artist">České internetové stanice</p><p id="stationName"></p><p id="streamInfo" class="fine"></p></div><div class="controls"><button id="favorite" class="round" aria-label="Přidat mezi oblíbené" aria-pressed="false"></button><button id="previous" class="skip" aria-label="Předchozí stanice"></button><button id="play" class="play" aria-label="Přehrát"></button><button id="next" class="skip" aria-label="Další stanice"></button><button id="mute" class="round" aria-label="Ztlumit"></button></div><div class="volume"><span id="smallVolume"></span><input type="range" id="volume" min="0" max="100" value="75" aria-label="Hlasitost"><span id="largeVolume"></span></div><p id="notice" class="notice" role="status"></p></section></main><footer id="favoriteFooter"><div id="favoriteDock" class="favorite-dock" role="group" aria-label="Oblíbené stanice"></div></footer></div><section id="drawer" class="drawer" hidden aria-label="Seznam rádií"><div class="drawer-head"><h2 id="drawerTitle">Všechna rádia</h2><button id="catalogOpen" class="pill" aria-label="Přidat stanice">+ Přidat</button><button id="closeDrawer" class="round" aria-label="Skrýt seznam"></button></div><div class="searchline"><input id="search" type="search" placeholder="Hledat rádio…" aria-label="Hledat rádio"><button id="refresh" class="round" aria-label="Aktualizovat katalog"></button></div><p class="catalog" id="catalogStatus" role="status"></p><div id="stations" class="stations"></div><div class="pagebar"><button id="pagePrev" aria-label="Předchozí stránka">‹ Předchozí</button><span id="pageCount"></span><button id="pageNext" aria-label="Další stránka">Další ›</button></div></section><dialog id="settings"><div class="dialog-head"><h2>Nastavení rádia</h2><button id="settingsClose" class="round" aria-label="Zavřít"></button></div><div class="settings-tabs" aria-label="Nastavení"><button data-panel="appearance" aria-pressed="true">Pozadí</button><button data-panel="iconPanel" aria-pressed="false">Styl ikon</button><button data-panel="visualPanel" aria-pressed="false">Vizualizace</button><button data-panel="radioPanel" aria-pressed="false">Rádia</button><button data-panel="drive" aria-pressed="false">Auto a zvuk</button><button data-panel="installPanel" aria-pressed="false">Instalace</button></div><section id="appearance" class="settings-panel"><div class="themes" id="themes"></div><label class="option"><input type="checkbox" id="autoTheme"> Automaticky vybrat roční období</label>
 <label class="option">Denní atmosféra <select id="dayPhaseMode" aria-label="Denní atmosféra"><option value="auto">Podle slunce</option><option value="morning">Úsvit</option><option value="day">Den</option><option value="dusk">Stmívání</option><option value="night">Noc</option></select></label><p id="phaseStatus" class="fine" role="status"></p>
@@ -277,8 +293,19 @@ function streamFailure(reason){
   recover(reason);
 }
 const TAU=Math.PI*2;
+const neonSet=[
+ ['neonPlus','Prstenec Plus','Neon a hvězdné odlesky'],
+ ['neonBars','3D spektrum','Světelné sloupce s odrazem'],
+ ['neonWave','Vlny','Propletené modré a růžové vlny'],
+ ['neonDust','Částice','Zlatá a azurová koule'],
+ ['neonOrbit','Oběžné dráhy','Spirála světla'],
+ ['neonTunnel','Tunel','Let do hloubky'],
+ ['neonStudio','Studio','Pásmový ekvalizér'],
+ ['neonDial','Tuner','Světelná stupnice FM']
+];
 const visualStyles=[
   ['auto','Podle pozadí','Automatická volba'],
+  ...neonSet,
   ['ring','Prstenec','Kruhové spektrum'],
   ['ringPlus','Prstenec Plus','Vrstvený světelný prstenec a spektrum'],
   ['segments','Pulzující segmenty','Barevné bloky v kruhu'],
@@ -291,7 +318,7 @@ const visualStyles=[
   ['orbit','Oběžné dráhy','Nakloněné světelné oblouky'],
   ['tuner','Stupnice tuneru','Mosazné stupnice ve stylu Hi-Fi'],
 ];
-const seasonalVisuals={spring:'orbit',summer:'silk',autumn:'segments',winter:'ringPlus',christmas:'christmasRing',newyear:'newYearRing'};
+const seasonalVisuals={alpine:'neonPlus',festive:'neonPlus',spring:'orbit',summer:'silk',autumn:'segments',winter:'ringPlus',christmas:'christmasRing',newyear:'newYearRing'};
 const previousVisuals={snowflake:'silk',wreath:'christmasRing',fireworks:'newYearRing',ripples:'orbit',wave:'silk',stars:'orbit'};
 function normalizeVisual(key) {
   return visualStyles.some(([id])=>id===key) ? key :
@@ -526,6 +553,116 @@ visualPainters.particles=S=>{
  }
 };
 
+// Coordinates use a 100-unit square. Leave space for the station badge in playback.
+function paintNeon(key,S){
+ const {ctx:c,size,x,y,preview}=S, t=S.moving?S.t:0;
+ const val=k=>band(S,Math.max(0,Math.min(1,k)));
+ const level=S.playing?1:.65, cyan='#00eaff', pink='#ff21bc';
+ c.translate(x,y);c.scale(size/100,size/100);
+ c.lineCap='round';
+ const ink=(color,a=1)=>{c.globalAlpha=a*level;c.fillStyle=c.strokeStyle=color};
+ function line(x1,y1,x2,y2,width){c.lineWidth=width;c.beginPath();c.moveTo(x1,y1);c.lineTo(x2,y2);c.stroke()}
+ function dot(u,v,r){c.beginPath();c.arc(u,v,r,0,TAU);c.fill()}
+ const g=c.createLinearGradient(-46,-32,41,38);
+ ['#ffb93d','#ff2188','#ce36ff','#3263ff',cyan].forEach((col,i)=>g.addColorStop(i/4,col));
+ const glow=(col,p)=>{c.shadowColor=col;c.shadowBlur=Math.min(14,p*size/100)};
+ if(key==='neonPlus'){
+  for(let i=0;i<120;i++){
+   const a=TAU*i/120,v=val((1-Math.cos(a))*.5),d=36+12*v;
+   ink(g,.68+.32*v);line(34*Math.cos(a),34*Math.sin(a),d*Math.cos(a),d*Math.sin(a),.97);
+  }
+  for(let i=0;i<3;i++){
+   glow(i===1?pink:cyan,3);ink(i===1?'#fff':g,i===1?.93:.85);
+   c.lineWidth=i===1?.62:1.15;c.beginPath();c.arc(0,0,30+i*1.6,0,TAU);c.stroke();
+  }
+  for(let i=0;i<12;i++){
+   const a=t*.46+i*2.4,r=29+i%4*3,u=r*Math.cos(a),v=r*Math.sin(a);
+   ink('#fff',.55+.45*Math.cos(3*t+i));dot(u,v,.85);line(u-2,v,u+2,v,.3);line(u,v-2,u,v+2,.3)
+  }
+ }else if(key==='neonBars'||key==='neonStudio'){
+  const studio=key==='neonStudio',n=studio?19:11,step=94/n,base=preview?25:38;
+  const grad=c.createLinearGradient(0,base,0,base-(preview?65:29));
+  ['#fb12c9','#8147ff','#008fff',cyan].forEach((v,i)=>grad.addColorStop(i/3,v));
+  for(let i=0;i<n;i++){
+   const k=i/(n-1),u=-47+i*step,v=val(k),height=6+(preview?59:26)*v;
+   const color=studio?'hsl('+(185+140*Math.abs(k*2-1))+' 100% 61%)':grad;
+   const rows=Math.floor(height/2.5);
+   if(!studio){
+    const top=base-rows*2.5,right=u+step*.82;
+    ink('#1361b3',.9);c.beginPath();c.moveTo(right,top);c.lineTo(right+1.3,top-1.6);c.lineTo(right+1.3,base);c.lineTo(right,base+2);c.fill();
+    ink('#75efff',.9);c.beginPath();c.moveTo(u,top);c.lineTo(u+1.3,top-1.6);c.lineTo(right+1.3,top-1.6);c.lineTo(right,top);c.fill();
+   }
+   for(let j=0;j<rows;j++){
+    ink(color,.98-j*.005);c.fillRect(u,base-j*2.5,step*.82,studio?2.3:1.96);
+    if(j<8){ink(color,.32*(1-j/8));c.fillRect(u,base+3+j*1.55,step*.82,1.1)}
+   }
+   ink('#eaffff');c.fillRect(u,base-rows*2.5,step*.82,.65);
+   if(!preview){ink(color,.7);c.fillRect(u,-31,step*.82,-3-v*13)}
+  }
+  ink(cyan,.68);line(-47,base+2,47,base+2,.33);
+ }else if(key==='neonWave'){
+  for(let i=0;i<16;i++){
+   const color='hsl('+(187+i*8)+' 100% 62%)';ink(color,.7);
+   if(i%5===0)glow(color,3);else c.shadowBlur=0;
+   c.beginPath();c.lineWidth=i%5===0?1:.45;
+   for(let j=0;j<=64;j++){
+    const u=j/64,v=(preview?0:i<8?-34:34)+(preview?13:5)*(1+val(u))*Math.sin(7*u+t*1.6+i*.13)+3*Math.sin(u*11-t);
+    c.lineTo(u*96-48,v)
+   }c.stroke()
+  }
+ }else if(key==='neonDust'){
+  const n=preview?490:680;
+  for(let i=0;i<n;i++){
+   const z=1-2*(i+.5)/n,a=i*2.39996+t*.4,r=(36+10*val(i/n))*Math.sqrt(1-z*z);
+   const u=r*Math.cos(a),v=z*40+3*Math.sin(t+i),depth=(1+Math.sin(a))/2;
+   ink(i%9===0?'#fff':u<0?(i%2?'#ff8b12':'#ffd350'):(i%2?cyan:'#369aff'),.25+.75*depth);
+   dot(u,v,.28+depth*(.6+.7*val(i/n)))
+  }
+ }else if(key==='neonOrbit'){
+  glow('#9925ff',3);
+  for(let i=0;i<8;i++){
+   const a=t*.56+i*.69,r=(preview?10:26)+i*(preview?4.3:2.1);
+   ink(g,.62+i*.05);c.lineWidth=.85+val(i/8);
+   c.beginPath();c.ellipse(4*Math.sin(a),4*Math.cos(a),r,r*.87,a,0,TAU);c.stroke();
+   ink('#fff');dot(4*Math.sin(a)+r*Math.cos(a),4*Math.cos(a)+r*Math.sin(a),.8)
+  }
+ }else if(key==='neonTunnel'){
+  const phase=t*1.65;
+  const horizon=preview?6:0;
+  for(let i=0;i<48;i++){
+   const k=(i%12)/6-1,side=Math.floor(i/12),dx=[k,1,-k,-1][side],dy=[-1,k,1,-k][side],v=val(i/48);
+   const col=['#653cff','#ff9941','#ff1fa9','#566fff'][side];
+   ink(col,.21);line(0,horizon,dx*48,horizon+dy*43,.32);
+   for(let j=0;j<13;j++){
+    const p=((j+phase)%13)/13,d=1+46*p*p*p;
+    ink(col,(.23+.75*p)*(.5+.5*v));
+    const u=dx*d,b=horizon+dy*d*.9;
+    line(u,b,u+dx*3*p,b+dy*2.7*p,.3+1.65*p)
+   }
+  }
+  c.translate(0,horizon);
+  const flare=c.createRadialGradient(0,0,0,0,0,29);flare.addColorStop(0,'#fff6bb');flare.addColorStop(.18,'#ff2899ab');flare.addColorStop(1,'#812aff00');ink(flare);c.fillRect(-29,-29,58,58);
+  glow(pink,5);ink('#fff2ff');line(-19,0,19,0,.7);dot(0,0,2.4)
+ }else if(key==='neonDial'){
+  if(!preview){
+   ink('#ffcf66');c.font='bold 5px sans-serif';c.textAlign='center';c.fillText('88   93   98   103   108',0,-28);
+   c.translate(0,32);c.scale(1,.4)
+  }
+  const base=34,r=50;
+  glow('#009aff',3);ink(cyan);c.lineWidth=1.1;c.beginPath();c.arc(0,base+23,82,-2.02,-1.12);c.stroke();
+  c.shadowBlur=0;
+  for(let i=0;i<=40;i++){
+   const a=(i/40-.5)*1.68,l=i%10===0?6:i%2?1.8:3;
+   ink(i>32?'#ff6149':'#ffce59');line(r*Math.sin(a),base-r*Math.cos(a),(r+l)*Math.sin(a),base-(r+l)*Math.cos(a),.7);
+   if(preview&&i%10===0){ink('#fff');c.font='bold 5px sans-serif';c.textAlign='center';c.fillText(String(88+i/2),(r+11)*Math.sin(a),base-(r+11)*Math.cos(a))}
+  }
+  const a=(val(.18)*.65+val(.54)*.35-.5)*1.5;
+  glow('#ff3144',3);ink('#ff413a');line(0,base,(r+6)*Math.sin(a),base-(r+6)*Math.cos(a),1.4);dot(0,base,2.2);
+  if(!preview){c.scale(1,2.5);c.translate(0,-32)}
+  ink('#fff');c.font='bold 6px sans-serif';c.textAlign='center';c.fillText('FM',0,preview?-33:-36)
+ }
+}
+for(const [key] of neonSet)visualPainters[key]=S=>paintNeon(key,S);
 function paintVisual(style,S){
   const painter=visualPainters[style]||visualPainters.ring;
   S.ctx.save();painter(S);S.ctx.restore();S.ctx.globalAlpha=1;
@@ -801,7 +938,7 @@ if('mediaSession'in navigator){for(const [action,handler] of Object.entries({pla
 let wakePending=false;function wakeMessage(t){$('wakeStatus').textContent=t}async function requestWake(){if(!prefs.wake){wakeMessage('Automatické udržení displeje je vypnuté.');return}if(!window.isSecureContext||!navigator.wakeLock){wakeMessage('Vyžaduje HTTPS a podporovaný prohlížeč.');return}if(document.visibilityState!=='visible'||lock||wakePending)return;wakePending=true;try{const acquired=await navigator.wakeLock.request('screen');if(!prefs.wake){await acquired.release();return}lock=acquired;wakeMessage('Displej je udržován rozsvícený.');acquired.addEventListener('release',()=>{if(lock===acquired){lock=null;wakeMessage('Systém uvolnil zámek displeje.')}})}catch{wakeMessage('Telefon nepovolil zámek displeje.')}finally{wakePending=false}}function releaseWake(){const old=lock;lock=null;if(old)old.release().catch(()=>{});wakeMessage('Automatické udržení displeje je vypnuté.')}document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')requestWake()});document.addEventListener('pointerdown',()=>requestWake(),{passive:true});setInterval(()=>{if(prefs.wake&&document.visibilityState==='visible'&&!lock)requestWake()},15000);
 const seasonalCanvas = document.getElementById('seasonalCanvas');
 const seasonContext = seasonalCanvas.getContext('2d');
-const seasonalThemes = new Set(['spring','summer','autumn','winter','christmas','newyear']);
+const seasonalThemes = new Set(['spring','summer','autumn','winter','christmas','newyear','alpine','festive']);
 // Bulbs and star in the square Christmas photos, in source pixels.
 const christmasLights = [
   [248,359],[240,386],[253,388],[244,397],[259,402],[234,410],
@@ -841,13 +978,14 @@ function drawSnow(time) {
   }
 }
 
+const lakesideLights=[[772,82],[768,114],[777,120],[762,140],[787,144],[759,164],[770,170],[746,181],[797,185],[740,211],[787,225],[729,225],[747,238],[722,270],[741,277],[760,278],[776,298]];
 function drawChristmasLights(time) {
-  // Match background-size: cover and background-position: 50% 77%.
-  const side = Math.max(seasonWidth, seasonHeight);
-  const scale = side / 619;
-  const left = (seasonWidth - side) * .5;
-  const top = (seasonHeight - side) * .77;
-  christmasLights.forEach(([px, py], index) => {
+  const lake=document.body.dataset.theme==='festive';
+  const w=lake?828:619,h=lake?462:619;
+  const scale=Math.max(seasonWidth/w,seasonHeight/h);
+  const left=(seasonWidth-w*scale)*(lake?1:.5);
+  const top=(seasonHeight-h*scale)*(lake?.5:.77);
+  (lake?lakesideLights:christmasLights).forEach(([px, py], index) => {
     const x = left + px * scale;
     const y = top + py * scale;
     const wave = .5 + .5 * Math.cos(time * (1.32 + index % 4 * .25) + index * 2.4);
@@ -944,8 +1082,8 @@ function drawSeason(timestamp) {
   const time = (timestamp - seasonStart) / 1000;
   seasonContext.clearRect(0, 0, seasonWidth, seasonHeight);
   if (['spring','summer','autumn'].includes(document.body.dataset.theme)) drawWarmSeason(time,document.body.dataset.theme);
-  if (document.body.dataset.theme === 'winter') drawSnow(time);
-  if (document.body.dataset.theme === 'christmas') {drawSnow(time);drawChristmasLights(time);}
+  if (['winter','alpine'].includes(document.body.dataset.theme)) drawSnow(time);
+  if (['christmas','festive'].includes(document.body.dataset.theme)) {drawSnow(time);drawChristmasLights(time);}
   if (document.body.dataset.theme === 'newyear') {if(document.body.dataset.dayPhase==='day'){seasonContext.save();seasonContext.globalAlpha=.78;drawFireworks(time);seasonContext.restore();}else drawFireworks(time);}
 }
 
@@ -976,7 +1114,7 @@ const dayWallpapers = {
   afternoon: ['Odpoledne','#29304d,#8c5349,#321d37'],
   evening: ['Večer','#10162f,#37335c,#080b22']
 };
-const themes=[['neon','Neonové vlny','#05145f,#e817b8'],['aurora','Polární záře','#063e37,#42df9b'],['sunset','Západ slunce','#3e1230,#ff985b'],['ocean','Oceán','#012747,#40c3ff'],['violet','Fialové světlo','#200849,#d94df7'],['midnight','Noční režim','#080b13,#334354'],['spring','Jaro'],['summer','Léto'],['autumn','Podzim'],['winter','Zima se sněhem'],['christmas','Vánoce'],['newyear','Silvestr'],...Object.entries(dayWallpapers).map(([key,[name,colors]])=>[key,name,colors])];
+const themes=[['neon','Neonové vlny','#05145f,#e817b8'],['aurora','Polární záře','#063e37,#42df9b'],['sunset','Západ slunce','#3e1230,#ff985b'],['ocean','Oceán','#012747,#40c3ff'],['violet','Fialové světlo','#200849,#d94df7'],['midnight','Noční režim','#080b13,#334354'],['spring','Jaro'],['summer','Léto'],['autumn','Podzim'],['winter','Zima se sněhem'],['christmas','Vánoce'],['newyear','Silvestr'],['alpine','Zima – hory'],['festive','Vánoce u jezera'],...Object.entries(dayWallpapers).map(([key,[name,colors]])=>[key,name,colors])];
 // Coordinates are device-local and deliberately excluded from exported preferences.
 const solarDefault = {lat:49.8, lon:15.5};
 let solarSite = load('solarSite',null);
@@ -1192,6 +1330,12 @@ function renderVisualChoices(){
   if(!box.childElementCount){
     for(const [key,name,note] of visualStyles){
       const b=document.createElement('button');
+      if(key==='neonPlus'||key==='ring'){
+        const heading=document.createElement('h3');
+        heading.className='visual-group';
+        heading.textContent=key==='neonPlus'?'Neonové vizualizace':'Původní vizualizace';
+        box.append(heading);
+      }
       b.className='theme visual-style';b.dataset.visual=key;
       b.innerHTML=`<canvas aria-hidden="true"></canvas><span class="icon-style-label">${name}</span><small>${note}</small>`;
       b.onclick=()=>setVisual(key);box.append(b);
@@ -1222,7 +1366,7 @@ function drawVisualPreviews(time=0){
     if(canvas.width!==Math.round(w*scale)){canvas.width=Math.round(w*scale);canvas.height=Math.round(h*scale);}
     const ctx=canvas.getContext('2d');ctx.setTransform(scale,0,0,scale,0,0);ctx.clearRect(0,0,w,h);
     const style=resolvedVisual(canvas.parentElement.dataset.visual),size=Math.min(w,h);
-    paintVisual(style,{ctx,w,h,x:w/2,y:h/2,size,scale,t,dt:moving?dt:0,playing:true,moving,analysed:moving,bass,pulse:bass,energy,cyan,pink});
+    paintVisual(style,{preview:true,ctx,w,h,x:w/2,y:h/2,size,scale,t,dt:moving?dt:0,playing:true,moving,analysed:moving,bass,pulse:bass,energy,cyan,pink});
     ctx.globalAlpha=.9;ctx.fillStyle='#ffffff1f';ctx.strokeStyle='#ffffff55';ctx.lineWidth=1;
     ctx.beginPath();ctx.roundRect?.(w/2-size*.22,h/2-size*.22,size*.44,size*.44,size*.07);ctx.fill();ctx.stroke();ctx.globalAlpha=1;
   }
