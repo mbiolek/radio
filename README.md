@@ -144,3 +144,9 @@ V místním prohlížeči byl ověřen přechod z Chromu na Neonový styl během
 ## 1.9.7
 
 Osm krajin má samostatné svislé i vodorovné záběry pro čtyři denní doby. Pro jednotlivé tapety a orientace lze uložit velikost a doostření. Volba Celá fotka může ponechat okraje. Velikost ikon oblíbených se řídí dostupným prostorem. Další stránky se ovládají šipkami nebo přejetím prstem.
+
+## 1.9.8
+
+Oblíbené stanice jsou v jedné vodorovné řadě. Na telefonu přejeď prstem do stran, na počítači můžeš použít i šipky. Klepnutí na ikonu vybere stanici.
+
+Tlačítko Systém u posuvníku zapíná režim bez dalšího zeslabení přehrávače. Před zapnutím zkontroluj hlasitost médií. Hlasitost pak měň na zařízení. Webová aplikace nemění systémové nastavení. Volba Posuvník vrátí původní úroveň rádia. Ztlumení v přehrávači funguje v obou režimech.
