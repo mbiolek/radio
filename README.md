@@ -170,3 +170,8 @@ V Nastavení → Vizualizace jsou čtyři další možnosti. Křišťálová kou
 ## Rádio 1.9.12
 
 Na výšku má Křišťálová koule o 12 % menší průměr. Velikost loga stanice i zobrazení na šířku zůstávají stejné.
+
+
+## Rádio 1.9.13
+
+Křišťálová koule je v obou orientacích o 12 % menší v klidu. Při přehrávání reaguje na nástup basů, zatímco logo zůstává stejné. Pokud stanice neumožňuje analýzu zvuku, používá se samostatné plynulé pulzování. Při pauze nebo vypnutých animacích je koule v klidu.
