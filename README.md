@@ -165,3 +165,8 @@ Světelná koule 3D je samostatná volba v Nastavení → Vizualizace. Na fotogr
 ## Rádio 1.9.11
 
 V Nastavení → Vizualizace jsou čtyři další možnosti. Křišťálová koule obrací fotografickou tapetu uvnitř skla a ponechává logo vzpřímené. Na jednobarevných a gradientních pozadích zůstává průsvitná. Nekonečno, Gramofon a Fraktální sféra využívají stejný zdroj spektra jako dosavadní efekty. Při nedostupné analýze zvuku animují samostatně.
+
+
+## Rádio 1.9.12
+
+Na výšku má Křišťálová koule o 12 % menší průměr. Velikost loga stanice i zobrazení na šířku zůstávají stejné.
