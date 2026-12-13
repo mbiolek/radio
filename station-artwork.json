@@ -56,7 +56,8 @@
       "icons": {
         "chrom": "assets/station-icons/chrom-orion.webp",
         "neon": "assets/station-icons/neon-orion.webp",
-        "spatial3d": "assets/station-icons/spatial3d-orion.webp"
+        "spatial3d": "assets/station-icons/spatial3d-orion.webp",
+        "classic3d": "assets/station-icons/classic3d-orion.webp"
       }
     },
     "fajn radio": {
@@ -64,7 +65,8 @@
       "icons": {
         "chrom": "assets/station-icons/chrom-fajn.webp",
         "neon": "assets/station-icons/neon-fajn.webp",
-        "spatial3d": "assets/station-icons/spatial3d-fajn.webp"
+        "spatial3d": "assets/station-icons/spatial3d-fajn.webp",
+        "classic3d": "assets/station-icons/classic3d-fajn.webp"
       }
     },
     "radio cas rock": {
@@ -72,7 +74,8 @@
       "icons": {
         "chrom": "assets/station-icons/chrom-casrock.webp",
         "neon": "assets/station-icons/neon-casrock.webp",
-        "spatial3d": "assets/station-icons/spatial3d-casrock.webp"
+        "spatial3d": "assets/station-icons/spatial3d-casrock.webp",
+        "classic3d": "assets/station-icons/classic3d-casrock.webp"
       }
     },
     "radio beat": {
@@ -80,7 +83,8 @@
       "icons": {
         "chrom": "assets/station-icons/chrom-beat.webp",
         "neon": "assets/station-icons/neon-beat.webp",
-        "spatial3d": "assets/station-icons/spatial3d-beat.webp"
+        "spatial3d": "assets/station-icons/spatial3d-beat.webp",
+        "classic3d": "assets/station-icons/classic3d-beat.webp"
       }
     },
     "country radio": {
@@ -97,21 +101,26 @@
       "icons": {
         "chrom": "assets/station-icons/chrom-radiozurnal.webp",
         "classic3d": "assets/station-icons/classic3d-radiozurnal.webp",
-        "spatial3d": "assets/station-icons/spatial3d-radiozurnal.webp"
+        "spatial3d": "assets/station-icons/spatial3d-radiozurnal.webp",
+        "neon": "assets/station-icons/neon-radiozurnal.webp"
       }
     },
     "cro dvojka": {
       "name": "ČRo Dvojka",
       "icons": {
         "chrom": "assets/station-icons/chrom-dvojka.webp",
-        "spatial3d": "assets/station-icons/spatial3d-dvojka.webp"
+        "spatial3d": "assets/station-icons/spatial3d-dvojka.webp",
+        "neon": "assets/station-icons/neon-dvojka.webp",
+        "classic3d": "assets/station-icons/classic3d-dvojka.webp"
       }
     },
     "cro ostrava": {
       "name": "ČRo Ostrava",
       "icons": {
         "chrom": "assets/station-icons/chrom-ostrava.webp",
-        "spatial3d": "assets/station-icons/spatial3d-ostrava.webp"
+        "spatial3d": "assets/station-icons/spatial3d-ostrava.webp",
+        "neon": "assets/station-icons/neon-ostrava.webp",
+        "classic3d": "assets/station-icons/classic3d-ostrava.webp"
       }
     },
     "radio cas": {
@@ -119,55 +128,80 @@
       "icons": {
         "chrom": "assets/station-icons/chrom-cas.webp",
         "neon": "assets/station-icons/neon-cas.webp",
-        "spatial3d": "assets/station-icons/spatial3d-cas.webp"
+        "spatial3d": "assets/station-icons/spatial3d-cas.webp",
+        "classic3d": "assets/station-icons/classic3d-cas.webp"
       }
     },
     "radio spin": {
       "name": "Rádio Spin",
       "icons": {
-        "spatial3d": "assets/station-icons/spatial3d-spin.webp"
+        "spatial3d": "assets/station-icons/spatial3d-spin.webp",
+        "chrom": "assets/station-icons/chrom-spin.webp",
+        "neon": "assets/station-icons/neon-spin.webp",
+        "classic3d": "assets/station-icons/classic3d-spin.webp"
       }
     },
     "hitradio zlin": {
       "name": "Rádio Zlín",
       "icons": {
-        "spatial3d": "assets/station-icons/spatial3d-zlin.webp"
+        "spatial3d": "assets/station-icons/spatial3d-zlin.webp",
+        "chrom": "assets/station-icons/chrom-zlin.webp",
+        "neon": "assets/station-icons/neon-zlin.webp",
+        "classic3d": "assets/station-icons/classic3d-zlin.webp"
       }
     },
     "hitradio vysocina": {
       "name": "Rádio Vysočina",
       "icons": {
-        "spatial3d": "assets/station-icons/spatial3d-vysocina.webp"
+        "spatial3d": "assets/station-icons/spatial3d-vysocina.webp",
+        "chrom": "assets/station-icons/chrom-vysocina.webp",
+        "neon": "assets/station-icons/neon-vysocina.webp",
+        "classic3d": "assets/station-icons/classic3d-vysocina.webp"
       }
     },
     "radio jih": {
       "name": "Rádio Jih",
       "icons": {
-        "spatial3d": "assets/station-icons/spatial3d-jih.webp"
+        "spatial3d": "assets/station-icons/spatial3d-jih.webp",
+        "chrom": "assets/station-icons/chrom-jih.webp",
+        "neon": "assets/station-icons/neon-jih.webp",
+        "classic3d": "assets/station-icons/classic3d-jih.webp"
       }
     },
     "rock radio": {
       "name": "Rock Radio",
       "icons": {
-        "spatial3d": "assets/station-icons/spatial3d-rockradio.webp"
+        "spatial3d": "assets/station-icons/spatial3d-rockradio.webp",
+        "chrom": "assets/station-icons/chrom-rockradio.webp",
+        "neon": "assets/station-icons/neon-rockradio.webp",
+        "classic3d": "assets/station-icons/classic3d-rockradio.webp"
       }
     },
     "cro vltava": {
       "name": "ČRo Vltava",
       "icons": {
-        "spatial3d": "assets/station-icons/spatial3d-vltava.webp"
+        "spatial3d": "assets/station-icons/spatial3d-vltava.webp",
+        "chrom": "assets/station-icons/chrom-vltava.webp",
+        "neon": "assets/station-icons/neon-vltava.webp",
+        "classic3d": "assets/station-icons/classic3d-vltava.webp"
       }
     },
     "cro plus": {
       "name": "ČRo Plus",
       "icons": {
-        "spatial3d": "assets/station-icons/spatial3d-plus.webp"
+        "spatial3d": "assets/station-icons/spatial3d-plus.webp",
+        "chrom": "assets/station-icons/chrom-plus.webp",
+        "neon": "assets/station-icons/neon-plus.webp",
+        "classic3d": "assets/station-icons/classic3d-plus.webp"
       }
     },
     "cro d-dur": {
       "name": "ČRo D-Dur",
       "icons": {
-        "spatial3d": "assets/station-icons/spatial3d-ddur.webp"
+        "spatial3d": "assets/station-icons/spatial3d-ddur.webp",
+        "chrom": "assets/station-icons/chrom-ddur.webp",
+        "neon": "assets/station-icons/neon-ddur.webp",
+        "classic3d": "assets/station-icons/classic3d-ddur.webp"
       }
     }
   }

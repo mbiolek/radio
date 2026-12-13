@@ -127,3 +127,11 @@ V místním prohlížeči byl ověřen přechod z Chromu na Neonový styl během
 - Nové efekty: Prstenec Plus, Pulzující segmenty, 3D spektrum a Světelné částice. Zachována analýza dostupných streamů a dekorativní režim tam, kde ji server nepovolí.
 - Chybějících 34 speciálních ikon není součástí tohoto kandidáta; zachováno dosavadní mapování 54 ikon a náhrady téže stanice.
 - Nové tři panoramatické tapety jsou pracovní grafické podklady vyříznuté z vygenerovaného triptychu; doporučena výměna za plnohodnotné samostatné fotografie po vizuálním schválení.
+
+
+## 1.9.5 – kandidát aktualizace
+- Přidáno 34 samostatných stylizovaných ikon WebP, všech 22 stanic má nyní čtyři varianty. Původních 54 ikon je beze změny. Nová grafika není kopií oficiálních log a vyžaduje vizuální schválení.
+- Jaro a léto mají samostatné obrazové podklady pro úsvit, den, stmívání a noc. Podzim, zima, Vánoce a Silvestr zatím používají původní snímky s nasvícením.
+- Zimní námraza a rampouchy, vánoční větvičky a ozdoby na krajích displeje; Vánoce také sněžení.
+- Na nízkém displeji na šířku se oblíbené stanice posouvají vodorovně, změna stylu ikon aktualizuje i oblíbené.
+- Lokální testy Chromium bez živého streamu; před nasazením ověřit aktualizaci PWA a živý zvuk.
