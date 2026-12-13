@@ -215,7 +215,13 @@ body:is([data-theme=spring],[data-theme=summer],[data-theme=autumn],[data-theme=
 @media (orientation:landscape) and (min-height:451px){#favoriteDock{justify-content:center}}
 
 </style><title>Rádio 1.9.5 – Česká rádia</title></head><body data-theme="neon"><div class="backdrop" aria-hidden="true"><div class="glow"></div><svg viewBox="0 0 600 1000" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="wave"><stop stop-color="#00cfff"/><stop offset=".5" stop-color="#755bff"/><stop offset="1" stop-color="#ff19aa"/></linearGradient><filter id="light"><feGaussianBlur stdDeviation="9"/></filter></defs><g fill="none" stroke="url(#wave)"><path d="M-100 270 Q140 0 330 320 T740 200 M-120 690 Q120 780 250 530 T760 430" stroke-width="18" filter="url(#light)"/><path d="M-100 270 Q140 0 330 320 T740 200 M-120 690 Q120 780 250 530 T760 430" stroke-width="2.5"/><g opacity=".28" stroke-width="1"><path d="M-100 305 Q140 35 330 355 T740 235 M-100 315 Q140 45 330 365 T740 245 M-100 325 Q140 55 330 375 T740 255 M-120 715 Q120 805 250 555 T760 455 M-120 725 Q120 815 250 565 T760 465"/></g></g></svg><canvas id="seasonalCanvas" hidden></canvas><div class="season-decor"></div></div><div class="app"><header><div class="brand"><svg class="brand-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="24" cy="16" r="3" fill="currentColor"/><path d="M18 42l6-20 6 20M20 33h8M13 8a12 12 0 0 0 0 17M35 8a12 12 0 0 1 0 17M6 3a21 21 0 0 0 0 27M42 3a21 21 0 0 1 0 27"/></svg><div><h1>Česká rádia</h1><p>Internetové rádio z celé ČR</p></div></div><div class="headbuttons"><button id="landscapeFullscreen" class="round" aria-label="Celá obrazovka" title="Celá obrazovka" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"/></svg></button><button id="settingsOpen" class="round" aria-label="Nastavení" title="Nastavení"></button></div></header><main><section class="player" aria-label="Přehrávač"><div class="station-stage"><canvas id="visualizer" class="visualizer" aria-hidden="true"></canvas><div class="station-art" id="art"><span class="station-mark">RÁDIO</span></div></div><div class="track"><div class="live" id="state" role="status">Připraveno k poslechu</div><h2 id="song">Vyberte rádio</h2><p id="artist">České internetové stanice</p><p id="stationName"></p><p id="streamInfo" class="fine"></p></div><div class="controls"><button id="favorite" class="round" aria-label="Přidat mezi oblíbené" aria-pressed="false"></button><button id="previous" class="skip" aria-label="Předchozí stanice"></button><button id="play" class="play" aria-label="Přehrát"></button><button id="next" class="skip" aria-label="Další stanice"></button><button id="mute" class="round" aria-label="Ztlumit"></button></div><div class="volume"><span id="smallVolume"></span><input type="range" id="volume" min="0" max="100" value="75" aria-label="Hlasitost"><span id="largeVolume"></span></div><p id="notice" class="notice" role="status"></p></section></main><footer id="favoriteFooter"><div id="favoriteDock" class="favorite-dock" role="group" aria-label="Oblíbené stanice"></div></footer></div><section id="drawer" class="drawer" hidden aria-label="Seznam rádií"><div class="drawer-head"><h2 id="drawerTitle">Všechna rádia</h2><button id="catalogOpen" class="pill" aria-label="Přidat stanice">+ Přidat</button><button id="closeDrawer" class="round" aria-label="Skrýt seznam"></button></div><div class="searchline"><input id="search" type="search" placeholder="Hledat rádio…" aria-label="Hledat rádio"><button id="refresh" class="round" aria-label="Aktualizovat katalog"></button></div><p class="catalog" id="catalogStatus" role="status"></p><div id="stations" class="stations"></div><div class="pagebar"><button id="pagePrev" aria-label="Předchozí stránka">‹ Předchozí</button><span id="pageCount"></span><button id="pageNext" aria-label="Další stránka">Další ›</button></div></section><dialog id="settings"><div class="dialog-head"><h2>Nastavení rádia</h2><button id="settingsClose" class="round" aria-label="Zavřít"></button></div><div class="settings-tabs" aria-label="Nastavení"><button data-panel="appearance" aria-pressed="true">Pozadí</button><button data-panel="iconPanel" aria-pressed="false">Styl ikon</button><button data-panel="visualPanel" aria-pressed="false">Vizualizace</button><button data-panel="radioPanel" aria-pressed="false">Rádia</button><button data-panel="drive" aria-pressed="false">Auto a zvuk</button><button data-panel="installPanel" aria-pressed="false">Instalace</button></div><section id="appearance" class="settings-panel"><div class="themes" id="themes"></div><label class="option"><input type="checkbox" id="autoTheme"> Automaticky vybrat roční období</label>
-<label class="option">Denní atmosféra <select id="dayPhaseMode" aria-label="Denní atmosféra"><option value="auto">Automaticky podle času</option><option value="morning">Úsvit</option><option value="day">Den</option><option value="dusk">Stmívání</option><option value="night">Noc</option></select></label><p id="phaseStatus" class="fine" role="status"></p>
+<label class="option">Denní atmosféra <select id="dayPhaseMode" aria-label="Denní atmosféra"><option value="auto">Podle slunce</option><option value="morning">Úsvit</option><option value="day">Den</option><option value="dusk">Stmívání</option><option value="night">Noc</option></select></label><p id="phaseStatus" class="fine" role="status"></p>
+<div id="solarControls" hidden>
+<button type="button" class="pill" id="solarLocate">Použít moji polohu</button>
+<button type="button" class="pill" id="solarReset" hidden>Zapomenout polohu</button>
+<p class="fine">Přibližné místo se uloží jen v tomto zařízení. Po přesunu ho můžeš aktualizovat.</p>
+<p class="fine" role="status" id="solarNote"></p>
+</div>
 <label class="option">Fotka z galerie <input id="wallpaperFile" type="file" accept="image/*"></label>
 <button id="personalWallpaper" class="pill" hidden>Použít vlastní fotku</button>
 <button id="removeWallpaper" class="pill" hidden>Odebrat vlastní fotku</button>
@@ -971,24 +977,69 @@ const dayWallpapers = {
   evening: ['Večer','#10162f,#37335c,#080b22']
 };
 const themes=[['neon','Neonové vlny','#05145f,#e817b8'],['aurora','Polární záře','#063e37,#42df9b'],['sunset','Západ slunce','#3e1230,#ff985b'],['ocean','Oceán','#012747,#40c3ff'],['violet','Fialové světlo','#200849,#d94df7'],['midnight','Noční režim','#080b13,#334354'],['spring','Jaro'],['summer','Léto'],['autumn','Podzim'],['winter','Zima se sněhem'],['christmas','Vánoce'],['newyear','Silvestr'],...Object.entries(dayWallpapers).map(([key,[name,colors]])=>[key,name,colors])];
-// Approximate solar times for central Czechia; no location or weather service is needed.
-function solarTimes(date){
-  const day=(Date.UTC(date.getFullYear(),date.getMonth(),date.getDate())-Date.UTC(date.getFullYear(),0,1))/86400000+1;
-  const g=TAU*(day-1)/365, lat=49.8*Math.PI/180;
-  const decl=.006918-.399912*Math.cos(g)+.070257*Math.sin(g)-.006758*Math.cos(2*g)+.000907*Math.sin(2*g)-.002697*Math.cos(3*g)+.00148*Math.sin(3*g);
-  const eq=229.18*(.000075+.001868*Math.cos(g)-.032077*Math.sin(g)-.014615*Math.cos(2*g)-.040849*Math.sin(2*g));
-  const cosH=Math.cos(90.833*Math.PI/180)/(Math.cos(lat)*Math.cos(decl))-Math.tan(lat)*Math.tan(decl);
-  const minutes=4*Math.acos(Math.max(-1,Math.min(1,cosH)))*180/Math.PI;
-  const noon=720-4*15.5-eq-date.getTimezoneOffset();
-  return {rise:noon-minutes,set:noon+minutes};
+// Coordinates are device-local and deliberately excluded from exported preferences.
+const solarDefault = {lat:49.8, lon:15.5};
+let solarSite = load('solarSite',null);
+if (!solarSite || !Number.isFinite(solarSite.lat) || Math.abs(solarSite.lat)>90 ||
+    !Number.isFinite(solarSite.lon) || Math.abs(solarSite.lon)>180) solarSite=null;
+const phaseNames={morning:'Úsvit',day:'Den',dusk:'Stmívání',night:'Noc'};
+function wallpaperPhase(date,site=solarSite || solarDefault) {
+  // Solar altitude at the given UTC instant. Civil twilight and apparent horizon.
+  const rad=Math.PI/180, days=date.getTime()/86400000-10957.5;
+  const mean=(280.460+.9856474*days)%360;
+  const anomaly=(357.528+.9856003*days)*rad;
+  const lambda=(mean+1.915*Math.sin(anomaly)+.020*Math.sin(2*anomaly))*rad;
+  const tilt=(23.439-.0000004*days)*rad;
+  const ra=Math.atan2(Math.cos(tilt)*Math.sin(lambda),Math.cos(lambda));
+  const decl=Math.asin(Math.sin(tilt)*Math.sin(lambda));
+  const hour=(280.46061837+360.98564736629*days+site.lon)*rad-ra;
+  const lat=site.lat*rad;
+  const sinAlt=Math.sin(lat)*Math.sin(decl)+Math.cos(lat)*Math.cos(decl)*Math.cos(hour);
+  if(sinAlt>=Math.sin(-.833*rad))return 'day';
+  if(sinAlt<Math.sin(-6*rad))return 'night';
+  return Math.sin(hour)<0?'morning':'dusk';
 }
-function wallpaperPhase(date) {
-  const minutes=date.getHours()*60+date.getMinutes(), {rise,set}=solarTimes(date);
-  if(minutes>=rise-45&&minutes<rise+45)return 'morning';
-  if(minutes>=set-45&&minutes<set+45)return 'dusk';
-  if(minutes>=rise+45&&minutes<set-45)return 'day';
-  return 'night';
+let nextSolarChange;
+function solarStatus(now,phase){
+  const minute=Math.floor(now.getTime()/60000);
+  if(!nextSolarChange || nextSolarChange.site!==solarSite || nextSolarChange.from!==phase ||
+      minute<nextSolarChange.start || minute>=nextSolarChange.end){
+    nextSolarChange={site:solarSite,from:phase,start:minute,end:minute+1440};
+    for(let i=1;i<=1440;i++){
+      const when=new Date((minute+i)*60000), next=wallpaperPhase(when);
+      if(next!==phase){
+        Object.assign(nextSolarChange,{end:minute+i,when,next});
+        break;
+      }
+    }
+  }
+  const {when,next}=nextSolarChange;
+  const place=solarSite?'uložená poloha':'střed ČR';
+  if(!when)return phaseNames[phase]+' · '+place;
+  const clock=when.toLocaleTimeString('cs-CZ',{hour:'2-digit',minute:'2-digit'});
+  return phaseNames[phase]+' · '+place+' · '+phaseNames[next]+' od '+clock;
 }
+function useSolarSite(site){
+  solarSite=site;
+  save('solarSite',site);
+  $('solarNote').textContent='';
+  updateWallpaper();
+}
+$('solarLocate').onclick=()=>{
+  const btn=$('solarLocate'), note=$('solarNote');
+  const fail=()=>{btn.disabled=$('solarReset').disabled=false;note.textContent='Polohu se nepodařilo získat. Dosavadní místo zůstává nastavené.';};
+  if(!navigator.geolocation)return fail();
+  btn.disabled=true;
+  $('solarReset').disabled=true;
+  note.textContent='Zjišťuji polohu…';
+  try {
+    navigator.geolocation.getCurrentPosition(({coords})=>{
+      btn.disabled=$('solarReset').disabled=false;
+      useSolarSite({lat:Math.round(coords.latitude*10)/10,lon:Math.round(coords.longitude*10)/10});
+    },fail,{enableHighAccuracy:false,timeout:12000,maximumAge:300000});
+  } catch {fail();}
+};
+$('solarReset').onclick=()=>{if(!$('solarLocate').disabled)useSolarSite(null);};
 function timedWallpaper(date) {
   const month=date.getMonth(), day=date.getDate();
   if ((month===11 && day===31) || (month===0 && day===1)) return 'newyear';
@@ -1019,7 +1070,12 @@ function updateWallpaper() {
   const now=new Date();
   const selectedPhase=['morning','day','dusk','night'].includes(prefs.dayPhaseMode)?prefs.dayPhaseMode:wallpaperPhase(now);
   document.body.dataset.dayPhase=selectedPhase;
-  $('phaseStatus').textContent='Aktuálně: '+({morning:'Úsvit',day:'Den',dusk:'Stmívání',night:'Noc'}[selectedPhase])+' · denní atmosféra, ne aktuální počasí.';
+  const automatic=prefs.dayPhaseMode==='auto';
+  $('solarControls').hidden=!automatic;
+  $('solarReset').hidden=!solarSite;
+  $('solarLocate').textContent=solarSite?'Aktualizovat polohu':'Použít moji polohu';
+  const status=automatic?solarStatus(now,selectedPhase):phaseNames[selectedPhase]+' · ruční volba';
+  if($('phaseStatus').textContent!==status)$('phaseStatus').textContent=status;
   theme(prefs.autoTheme ? timedWallpaper(now) : manual);
 }
 function selectWallpaper(key) {
@@ -1101,7 +1157,11 @@ $('dayPhaseMode').value=prefs.dayPhaseMode;
 $('dayPhaseMode').onchange=event=>{prefs.dayPhaseMode=event.target.value;persist();updateWallpaper();};
 updateWallpaper();
 if ('indexedDB' in window) wallpaperStorage('get').then(photo => { if (photo) showPersonalWallpaper(photo); }).catch(() => {});
-setInterval(updateWallpaper,60000);
+function scheduleWallpaper(){
+  setTimeout(()=>{updateWallpaper();scheduleWallpaper();},60000-Date.now()%60000+25);
+}
+scheduleWallpaper();
+window.addEventListener('pageshow',updateWallpaper);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) updateWallpaper(); });
 async function toggleFullScreen() {
   try {

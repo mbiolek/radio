@@ -101,7 +101,7 @@ V místním prohlížeči byl ověřen přechod z Chromu na Neonový styl během
 
 ## Verze 1.9.1
 
-- Automatické pozadí používá místní čas zařízení. Běžné denní motivy se střídají v 6:00, 10:00, 14:00 a 18:00. V zimních měsících se mezi 22:00 a 6:00 zobrazuje zimní motiv. Vánoce se zobrazují 24.–26. prosince a Silvestr 31. prosince a 1. ledna.
+- Automatická volba ročního období používá datum v zařízení. Vánoce se zobrazují 24.–26. prosince a Silvestr 31. prosince a 1. ledna.
 - Pozadí z galerie zůstává v úložišti prohlížeče v daném zařízení. Samotná fotografie není součástí exportu nastavení.
 - V záložce Instalace je celá obrazovka a sdílení odkazu. Pro zrcadlení na TV použijte funkci telefonu nebo prohlížeče. Přístup k neveřejné aplikaci se ověřuje i na novém zařízení.
 - Ověřena syntaxe přehrávače a service workeru a výběr pozadí na hranicích denních a svátečních režimů.
@@ -114,7 +114,7 @@ V místním prohlížeči byl ověřen přechod z Chromu na Neonový styl během
 ## Verze 1.9.3
 
 - Vánoční prstenec se světelným řetězem a silvestrovský prstenec s ohňostrojem jsou dostupné ručně i automaticky podle pozadí.
-- Sezónní tapety mění nasvícení podle času zařízení. Ráno od 6:00, den od 10:00, stmívání od 17:00 a noc od 21:00.
+- V režimu Podle slunce začíná úsvit při ranním občanském svítání, den při východu slunce, stmívání při západu a noc po večerním občanském soumraku. Časy jsou orientační, bez vlivu terénu.
 - Oblíbené stanice se zalamují. Při větším počtu se posouvají jen uvnitř spodní lišty.
 - Časové hranice a vykreslování obou prstenců ověřila simulace.
 
@@ -122,7 +122,7 @@ V místním prohlížeči byl ověřen přechod z Chromu na Neonový styl během
 
 - V režimu na šířku využívá přehrávač celou dostupnou plochu, bez předchozího limitu 1200 px/90 %. Nastavení obsahuje stávající volbu celé obrazovky; podporované prohlížeče ji mají také v záhlaví při otočení na šířku.
 - Jaro, Léto a Podzim: nové panoramatické podklady, doplněné animacemi okvětních lístků, světlušek a listů. Původní tři zimní a sváteční obrázky zůstávají.
-- Denní atmosféra je samostatná volba (automaticky / úsvit / den / stmívání / noc), funguje se všemi šesti sezónními tapetami. Jde o simulované nasvícení fotografie, nikoli meteorologická data ani šest nových sad fotek. Automatická denní atmosféra počítá orientační východ a západ slunce pro střed ČR podle kalendářního data a časové zóny zařízení (bez polohy a bez meteorologické služby). Úsvit a stmívání trvají přibližně 90 minut.
+- Denní atmosféra se řídí sluncem i při ručně vybraném sezónním motivu. Výchozím místem je střed ČR. Po klepnutí na Použít moji polohu se jednorázově zjistí místo a uloží se zaokrouhlené na desetiny stupně pouze v zařízení. Při cestování použij Aktualizovat polohu. Ruční volby úsvit, den, stmívání a noc zůstávají pevné.
 - Automatický výběr sezóny podle data je volitelný. Předchozí nastavení, záloha a grafické styly ikon zůstávají kompatibilní.
 - Nové efekty: Prstenec Plus, Pulzující segmenty, 3D spektrum a Světelné částice. Zachována analýza dostupných streamů a dekorativní režim tam, kde ji server nepovolí.
 - Chybějících 34 speciálních ikon není součástí tohoto kandidáta; zachováno dosavadní mapování 54 ikon a náhrady téže stanice.
