@@ -150,3 +150,8 @@ Osm krajin má samostatné svislé i vodorovné záběry pro čtyři denní doby
 Oblíbené stanice jsou v jedné vodorovné řadě. Na telefonu přejeď prstem do stran, na počítači můžeš použít i šipky. Klepnutí na ikonu vybere stanici.
 
 Tlačítko Systém u posuvníku zapíná režim bez dalšího zeslabení přehrávače. Před zapnutím zkontroluj hlasitost médií. Hlasitost pak měň na zařízení. Webová aplikace nemění systémové nastavení. Volba Posuvník vrátí původní úroveň rádia. Ztlumení v přehrávači funguje v obou režimech.
+
+
+## Rádio 1.9.9
+
+V Nastavení → Vizualizace přibyla skupina Světelné vizualizace. Skleněná koule obklopí logo paprsky, Polární závoj vytvoří světelnou korunu, Hranol otáčí vrstvy šestiúhelníku a Zvuková krajina kreslí prostorové vlny. Pokud prohlížeč zpřístupní spektrum stanice, efekty reagují na zvuk. Jinak používají plynulý náhradní pohyb. Při pauze nebo omezení pohybu je hlavní obraz statický.
