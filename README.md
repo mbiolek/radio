@@ -140,3 +140,7 @@ V místním prohlížeči byl ověřen přechod z Chromu na Neonový styl během
 
 - Zima – hory a Vánoce u jezera se vybírají ručně. Denní atmosféra u obou respektuje nastavení Podle slunce. Osm obrázků WebP má rozměr 828 × 462 px.
 - Neonové vizualizace zahrnují Prstenec Plus, 3D spektrum, Vlny, Částice, Oběžné dráhy, Tunel, Studio a Tuner. Stupnice FM je dekorativní. Pokud není dostupná analýza zvuku, běží ilustrační pohyb.
+
+## 1.9.7
+
+Osm krajin má samostatné svislé i vodorovné záběry pro čtyři denní doby. Pro jednotlivé tapety a orientace lze uložit velikost a doostření. Volba Celá fotka může ponechat okraje. Velikost ikon oblíbených se řídí dostupným prostorem. Další stránky se ovládají šipkami nebo přejetím prstem.
