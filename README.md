@@ -155,3 +155,8 @@ Tlačítko Systém u posuvníku zapíná režim bez dalšího zeslabení přehr�
 ## Rádio 1.9.9
 
 V Nastavení → Vizualizace přibyla skupina Světelné vizualizace. Skleněná koule obklopí logo paprsky, Polární závoj vytvoří světelnou korunu, Hranol otáčí vrstvy šestiúhelníku a Zvuková krajina kreslí prostorové vlny. Pokud prohlížeč zpřístupní spektrum stanice, efekty reagují na zvuk. Jinak používají plynulý náhradní pohyb. Při pauze nebo omezení pohybu je hlavní obraz statický.
+
+
+## Rádio 1.9.10
+
+Světelná koule 3D je samostatná volba v Nastavení → Vizualizace. Na fotografických tapetách počítá lom obrazu podle povrchu koule. Výřez se ukládá jen do paměti po dobu zobrazení efektu. Na barevném pozadí zůstává sklo průhledné bez lomu. Původní Skleněná koule i uložené volby zůstávají dostupné.
