@@ -180,3 +180,8 @@ Křišťálová koule je v obou orientacích o 12 % menší v klidu. Při přehr
 ## Rádio 1.9.14
 
 Nová vizualizace „Mlhovinová koule“ přidává světelnou, pomalu se vířící kouli s hvězdným pozadím a jemným odrazem. Její velikost pulzuje při přehrávání do rytmu hudby; dosavadní vizualizace i uložená nastavení zůstávají zachované.
+
+
+## Rádio 1.9.15
+
+Oprava vykreslování Mlhovinové koule a izolace chyb jednotlivých náhledů. Pokud chybí soubor pro konkrétní orientaci, přehrávač zkusí základní fotografii stejného prostředí a denní fáze. Názvy místních ikon jsou dostupné i při výpadku souboru station-artwork.json. Service worker instaluje nezbytné soubory odděleně od obrázků a opakuje neúspěšné načítání na vyžádání. Uložená data uživatelů se nemění.

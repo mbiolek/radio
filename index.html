@@ -384,7 +384,7 @@ body[data-theme=winter][data-day-phase=night]{--scene:url(assets/season-phases/w
 .station-stage[data-effect=nebulaOrb] .station-art{width:min(28cqw,28cqh);filter:drop-shadow(0 1px 4px #031630b0) drop-shadow(0 0 7px #9eeaff88)}
 .station-stage[data-effect=vinyl] .station-art{width:min(29cqw,29cqh)}
 .station-stage:is([data-effect=infinityGlow],[data-effect=fractalOrb]) .station-art{width:min(38cqw,38cqh)}
-</style><title>Rádio 1.9.14 – Česká rádia</title></head><body data-theme="neon"><svg style="position:absolute;width:0;height:0;pointer-events:none" aria-hidden="true"><defs><filter id="photoDetail" color-interpolation-filters="sRGB" x="0%" y="0%" width="100%" height="100%"><feConvolveMatrix order="3" kernelMatrix="0 -1 0 -1 12 -1 0 -1 0" divisor="8" preserveAlpha="true" edgeMode="duplicate"/></filter></defs></svg><div class="backdrop" aria-hidden="true"><div class="glow"></div><svg viewBox="0 0 600 1000" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="wave"><stop stop-color="#00cfff"/><stop offset=".5" stop-color="#755bff"/><stop offset="1" stop-color="#ff19aa"/></linearGradient><filter id="light"><feGaussianBlur stdDeviation="9"/></filter></defs><g fill="none" stroke="url(#wave)"><path d="M-100 270 Q140 0 330 320 T740 200 M-120 690 Q120 780 250 530 T760 430" stroke-width="18" filter="url(#light)"/><path d="M-100 270 Q140 0 330 320 T740 200 M-120 690 Q120 780 250 530 T760 430" stroke-width="2.5"/><g opacity=".28" stroke-width="1"><path d="M-100 305 Q140 35 330 355 T740 235 M-100 315 Q140 45 330 365 T740 245 M-100 325 Q140 55 330 375 T740 255 M-120 715 Q120 805 250 555 T760 455 M-120 725 Q120 815 250 565 T760 465"/></g></g></svg><canvas id="seasonalCanvas" hidden></canvas><div class="season-decor"></div></div><div class="app"><header><div class="brand"><svg class="brand-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="24" cy="16" r="3" fill="currentColor"/><path d="M18 42l6-20 6 20M20 33h8M13 8a12 12 0 0 0 0 17M35 8a12 12 0 0 1 0 17M6 3a21 21 0 0 0 0 27M42 3a21 21 0 0 1 0 27"/></svg><div><h1>Česká rádia</h1><p>Internetové rádio z celé ČR</p></div></div><div class="headbuttons"><button id="landscapeFullscreen" class="round" aria-label="Celá obrazovka" title="Celá obrazovka" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"/></svg></button><button id="settingsOpen" class="round" aria-label="Nastavení" title="Nastavení"></button></div></header><main><section class="player" aria-label="Přehrávač"><div class="station-stage"><canvas id="visualizer" class="visualizer" aria-hidden="true"></canvas><div class="station-art" id="art"><span class="station-mark">RÁDIO</span></div></div><div class="track"><div class="live" id="state" role="status">Připraveno k poslechu</div><h2 id="song">Vyberte rádio</h2><p id="artist">České internetové stanice</p><p id="stationName"></p><p id="streamInfo" class="fine"></p></div><div class="controls"><button id="favorite" class="round" aria-label="Přidat mezi oblíbené" aria-pressed="false"></button><button id="previous" class="skip" aria-label="Předchozí stanice"></button><button id="play" class="play" aria-label="Přehrát"></button><button id="next" class="skip" aria-label="Další stanice"></button><button id="mute" class="round" aria-label="Ztlumit"></button></div><div class="volume"><span id="smallVolume"></span><input type="range" id="volume" min="0" max="100" value="75" aria-label="Hlasitost rádia"><span id="largeVolume"></span><span id="deviceHint" hidden>Hlasitost médií · tlačítka − / +</span><button type="button" id="deviceToggle" aria-pressed="false">Systém</button></div><p id="notice" class="notice" role="status"></p></section></main><footer id="favoriteFooter"><button id="dockBack" class="dock-arrow" aria-label="Předchozí oblíbené stanice" hidden>‹</button><div id="favoriteDock" class="favorite-dock" role="group" aria-label="Oblíbené stanice"></div><button id="dockForward" class="dock-arrow" aria-label="Další oblíbené stanice" hidden>›</button></footer></div><section id="drawer" class="drawer" hidden aria-label="Seznam rádií"><div class="drawer-head"><h2 id="drawerTitle">Všechna rádia</h2><button id="catalogOpen" class="pill" aria-label="Přidat stanice">+ Přidat</button><button id="closeDrawer" class="round" aria-label="Skrýt seznam"></button></div><div class="searchline"><input id="search" type="search" placeholder="Hledat rádio…" aria-label="Hledat rádio"><button id="refresh" class="round" aria-label="Aktualizovat katalog"></button></div><p class="catalog" id="catalogStatus" role="status"></p><div id="stations" class="stations"></div><div class="pagebar"><button id="pagePrev" aria-label="Předchozí stránka">‹ Předchozí</button><span id="pageCount"></span><button id="pageNext" aria-label="Další stránka">Další ›</button></div></section><dialog id="settings"><div class="dialog-head"><h2>Nastavení rádia</h2><button id="settingsClose" class="round" aria-label="Zavřít"></button></div><div class="settings-tabs" aria-label="Nastavení"><button data-panel="appearance" aria-pressed="true">Pozadí</button><button data-panel="iconPanel" aria-pressed="false">Styl ikon</button><button data-panel="visualPanel" aria-pressed="false">Vizualizace</button><button data-panel="radioPanel" aria-pressed="false">Rádia</button><button data-panel="drive" aria-pressed="false">Auto a zvuk</button><button data-panel="installPanel" aria-pressed="false">Instalace</button></div><section id="appearance" class="settings-panel"><div class="themes" id="themes"></div><div id="photoOptions" hidden><label for="photoFrame">Velikost tapety</label><select id="photoFrame"><option value="fit">Celá fotka</option><option value="fill">Vyplnit displej</option><option value="zoom">Přiblížit o 15 %</option></select><label for="photoSharp">Jemné doostření</label><input id="photoSharp" type="checkbox"></div><label class="option"><input type="checkbox" id="autoTheme"> Automaticky vybrat roční období</label>
+</style><title>Rádio 1.9.15 – Česká rádia</title></head><body data-theme="neon"><svg style="position:absolute;width:0;height:0;pointer-events:none" aria-hidden="true"><defs><filter id="photoDetail" color-interpolation-filters="sRGB" x="0%" y="0%" width="100%" height="100%"><feConvolveMatrix order="3" kernelMatrix="0 -1 0 -1 12 -1 0 -1 0" divisor="8" preserveAlpha="true" edgeMode="duplicate"/></filter></defs></svg><div class="backdrop" aria-hidden="true"><div class="glow"></div><svg viewBox="0 0 600 1000" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="wave"><stop stop-color="#00cfff"/><stop offset=".5" stop-color="#755bff"/><stop offset="1" stop-color="#ff19aa"/></linearGradient><filter id="light"><feGaussianBlur stdDeviation="9"/></filter></defs><g fill="none" stroke="url(#wave)"><path d="M-100 270 Q140 0 330 320 T740 200 M-120 690 Q120 780 250 530 T760 430" stroke-width="18" filter="url(#light)"/><path d="M-100 270 Q140 0 330 320 T740 200 M-120 690 Q120 780 250 530 T760 430" stroke-width="2.5"/><g opacity=".28" stroke-width="1"><path d="M-100 305 Q140 35 330 355 T740 235 M-100 315 Q140 45 330 365 T740 245 M-100 325 Q140 55 330 375 T740 255 M-120 715 Q120 805 250 555 T760 455 M-120 725 Q120 815 250 565 T760 465"/></g></g></svg><canvas id="seasonalCanvas" hidden></canvas><div class="season-decor"></div></div><div class="app"><header><div class="brand"><svg class="brand-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="24" cy="16" r="3" fill="currentColor"/><path d="M18 42l6-20 6 20M20 33h8M13 8a12 12 0 0 0 0 17M35 8a12 12 0 0 1 0 17M6 3a21 21 0 0 0 0 27M42 3a21 21 0 0 1 0 27"/></svg><div><h1>Česká rádia</h1><p>Internetové rádio z celé ČR</p></div></div><div class="headbuttons"><button id="landscapeFullscreen" class="round" aria-label="Celá obrazovka" title="Celá obrazovka" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"/></svg></button><button id="settingsOpen" class="round" aria-label="Nastavení" title="Nastavení"></button></div></header><main><section class="player" aria-label="Přehrávač"><div class="station-stage"><canvas id="visualizer" class="visualizer" aria-hidden="true"></canvas><div class="station-art" id="art"><span class="station-mark">RÁDIO</span></div></div><div class="track"><div class="live" id="state" role="status">Připraveno k poslechu</div><h2 id="song">Vyberte rádio</h2><p id="artist">České internetové stanice</p><p id="stationName"></p><p id="streamInfo" class="fine"></p></div><div class="controls"><button id="favorite" class="round" aria-label="Přidat mezi oblíbené" aria-pressed="false"></button><button id="previous" class="skip" aria-label="Předchozí stanice"></button><button id="play" class="play" aria-label="Přehrát"></button><button id="next" class="skip" aria-label="Další stanice"></button><button id="mute" class="round" aria-label="Ztlumit"></button></div><div class="volume"><span id="smallVolume"></span><input type="range" id="volume" min="0" max="100" value="75" aria-label="Hlasitost rádia"><span id="largeVolume"></span><span id="deviceHint" hidden>Hlasitost médií · tlačítka − / +</span><button type="button" id="deviceToggle" aria-pressed="false">Systém</button></div><p id="notice" class="notice" role="status"></p></section></main><footer id="favoriteFooter"><button id="dockBack" class="dock-arrow" aria-label="Předchozí oblíbené stanice" hidden>‹</button><div id="favoriteDock" class="favorite-dock" role="group" aria-label="Oblíbené stanice"></div><button id="dockForward" class="dock-arrow" aria-label="Další oblíbené stanice" hidden>›</button></footer></div><section id="drawer" class="drawer" hidden aria-label="Seznam rádií"><div class="drawer-head"><h2 id="drawerTitle">Všechna rádia</h2><button id="catalogOpen" class="pill" aria-label="Přidat stanice">+ Přidat</button><button id="closeDrawer" class="round" aria-label="Skrýt seznam"></button></div><div class="searchline"><input id="search" type="search" placeholder="Hledat rádio…" aria-label="Hledat rádio"><button id="refresh" class="round" aria-label="Aktualizovat katalog"></button></div><p class="catalog" id="catalogStatus" role="status"></p><div id="stations" class="stations"></div><div class="pagebar"><button id="pagePrev" aria-label="Předchozí stránka">‹ Předchozí</button><span id="pageCount"></span><button id="pageNext" aria-label="Další stránka">Další ›</button></div></section><dialog id="settings"><div class="dialog-head"><h2>Nastavení rádia</h2><button id="settingsClose" class="round" aria-label="Zavřít"></button></div><div class="settings-tabs" aria-label="Nastavení"><button data-panel="appearance" aria-pressed="true">Pozadí</button><button data-panel="iconPanel" aria-pressed="false">Styl ikon</button><button data-panel="visualPanel" aria-pressed="false">Vizualizace</button><button data-panel="radioPanel" aria-pressed="false">Rádia</button><button data-panel="drive" aria-pressed="false">Auto a zvuk</button><button data-panel="installPanel" aria-pressed="false">Instalace</button></div><section id="appearance" class="settings-panel"><div class="themes" id="themes"></div><div id="photoOptions" hidden><label for="photoFrame">Velikost tapety</label><select id="photoFrame"><option value="fit">Celá fotka</option><option value="fill">Vyplnit displej</option><option value="zoom">Přiblížit o 15 %</option></select><label for="photoSharp">Jemné doostření</label><input id="photoSharp" type="checkbox"></div><label class="option"><input type="checkbox" id="autoTheme"> Automaticky vybrat roční období</label>
 <label class="option">Denní atmosféra <select id="dayPhaseMode" aria-label="Denní atmosféra"><option value="auto">Podle slunce</option><option value="morning">Úsvit</option><option value="day">Den</option><option value="dusk">Stmívání</option><option value="night">Noc</option></select></label><p id="phaseStatus" class="fine" role="status"></p>
 <div id="solarControls" hidden>
 <button type="button" class="pill" id="solarLocate">Použít moji polohu</button>
@@ -405,7 +405,7 @@ body[data-theme=winter][data-day-phase=night]{--scene:url(assets/season-phases/w
 <button id="importBackup" class="pill">Obnovit ze souboru</button>
 <input id="backupFile" type="file" accept=".json,application/json" hidden>
 <button id="restoreLocalBackup" class="pill" hidden>Obnovit zálohu před aktualizací</button>
-<p id="backupStatus" class="fine" role="status">Záloha ukládá oblíbené, přidané stanice a nastavení.</p><p class="fine">Rádio 1.9.13 · Katalog: Radio Browser.</p></section></dialog><audio id="audio" preload="none" playsinline></audio><audio id="analysisAudio" preload="none" crossorigin="anonymous" playsinline></audio><script src="station-icons.js"></script><script>
+<p id="backupStatus" class="fine" role="status">Záloha ukládá oblíbené, přidané stanice a nastavení.</p><p class="fine">Rádio 1.9.15 · Katalog: Radio Browser.</p></section></dialog><audio id="audio" preload="none" playsinline></audio><audio id="analysisAudio" preload="none" crossorigin="anonymous" playsinline></audio><script src="station-icons.js"></script><script>
 'use strict';
 const $=id=>document.getElementById(id);
 const directAudio=$('audio'), analysisAudio=$('analysisAudio');
@@ -877,7 +877,7 @@ function lightScene(key,S){
    }
    c.restore();
    c.save();c.scale(beat,beat);
-   glow(0,0,R+7,[[0,'#8deaff00'],[.62,'#428dff18'],[.88,'#a8edff58'],[1,'#bdf5ff00']]);
+   fillCircle(0,0,R+7,radial(0,0,R+7,[[0,'#8deaff00'],[.62,'#428dff18'],[.88,'#a8edff58'],[1,'#bdf5ff00']]));
    fillCircle(0,0,R,radial(-7,-9,R*1.2,[[0,'#d9faffd8'],[.23,'#8dd9ffb8'],[.52,'#3578dcb8'],[.78,'#182c69db'],[1,'#071124f2']]));
    c.save();c.beginPath();c.arc(0,0,R,0,tau);c.clip();
    const haze=c.createLinearGradient(-24,-25,26,27);
@@ -898,7 +898,7 @@ function lightScene(key,S){
    // Faint circular contours keep the energy cloud spherical as it turns.
    for(let i=0;i<3;i++){
      c.save();c.rotate(-t*(.09+i*.025)+i*1.8);c.scale(1,.58+i*.12);
-     arc(R*.72,0,tau,colors[i],.42);c.restore();
+     c.beginPath();c.arc(0,0,R*.72,0,tau);c.strokeStyle=colors[i];c.lineWidth=.42;c.stroke();c.restore();
    }
    const edge=radial(0,0,R,[[0,'#ffffff00'],[.73,'#b6efff00'],[.91,'#b9efff44'],[.985,'#effdffc9'],[1,'#ffffff55']]);
    fillCircle(0,0,R,edge);
@@ -1233,9 +1233,19 @@ function studioScene(key,S){
  }
 }
 for(const key of ['crystal','vinyl','infinityGlow','fractalOrb'])visualPainters[key]=S=>studioScene(key,S);
+const failedVisuals=new Set();
 function paintVisual(style,S){
   const painter=visualPainters[style]||visualPainters.ring;
-  S.ctx.save();painter(S);S.ctx.restore();S.ctx.globalAlpha=1;
+  const c=S.ctx;
+  c.save();
+  try{painter(S)}
+  catch(error){
+    // Reset the whole canvas stack so a failed effect cannot break subsequent frames.
+    c.canvas.width=c.canvas.width;
+    c.setTransform(S.scale,0,0,S.scale,0,0);
+    if(!failedVisuals.has(style)){console.warn('Chyba vizualizace',style,error);failedVisuals.add(style)}
+    c.save();c.strokeStyle=S.cyan;c.lineWidth=2;c.beginPath();c.arc(S.x,S.y,S.size*.35,0,TAU);c.stroke();
+  }finally{c.restore();c.globalAlpha=1}
 }
 let lastRingPaint=0,ringPalette;
 function drawRing(time=0){
@@ -1314,13 +1324,41 @@ function setTrack(title,artist=''){
 }
 const olderIcons={'cro radiozurnal':'CRo_Radiozurnal.png','cro dvojka':'CRo_2.png','cro ostrava':'CRo_Ostrava.png'};
 const iconStyles=Object.freeze({chrom:'Chrom',neon:'Neonový',classic3d:'Klasický 3D',spatial3d:'Prostorové 3D'});
+// Keep the bundled station styles usable even if the manifest request fails.
+const bundledStationIds={
+ "evropa 2": "evropa2",
+ "frekvence 1": "frekvence1",
+ "radio kiss": "kiss",
+ "radio impuls": "impuls",
+ "radio blanik": "blanik",
+ "hitradio orion": "orion",
+ "fajn radio": "fajn",
+ "radio cas rock": "casrock",
+ "radio beat": "beat",
+ "country radio": "country",
+ "cro radiozurnal": "radiozurnal",
+ "cro dvojka": "dvojka",
+ "cro ostrava": "ostrava",
+ "radio cas": "cas",
+ "radio spin": "spin",
+ "hitradio zlin": "zlin",
+ "hitradio vysocina": "vysocina",
+ "radio jih": "jih",
+ "rock radio": "rockradio",
+ "cro vltava": "vltava",
+ "cro plus": "plus",
+ "cro d-dur": "ddur"
+};
 let artworkByStation={};
 if(!Object.hasOwn(iconStyles,prefs.iconStyle))prefs.iconStyle='chrom';
 function localArtwork(station,style){
-  const icons=artworkByStation[station.key]?.icons;
+  const id=Object.hasOwn(bundledStationIds,station.key)?bundledStationIds[station.key]:null;
+  const icons=artworkByStation[station.key]?.icons || (id && Object.fromEntries(Object.keys(iconStyles).map(s=>[s,'assets/station-icons/'+s+'-'+id+'.webp'])));
   const paths=[style,'chrom','spatial3d','neon','classic3d'].map(name=>icons?.[name]).filter(path=>typeof path==='string'&&/^assets\/station-icons\/[a-z0-9-]+\.(?:png|webp)$/.test(path));
-  if(Object.hasOwn(stationIcons,station.key))paths.push(stationIcons[station.key]);
-  return {paths:[...new Set(paths)],requested:paths[0]&&paths[0]===icons?.[style]};
+  if(typeof stationIcons!=='undefined'&&Object.hasOwn(stationIcons,station.key))paths.push(stationIcons[station.key]);
+  const unique=[...new Set(paths)];
+  if(unique.length)unique.splice(1,0,unique[0]+'?repair=1');
+  return {paths:unique,requested:paths[0]&&paths[0]===icons?.[style]};
 }
 function stationArtwork(tile,station,style=prefs.iconStyle){
   tile.classList.remove('has-station-icon','has-3d-icon');
@@ -1556,6 +1594,44 @@ if('mediaSession'in navigator){for(const [action,handler] of Object.entries({pla
 let wakePending=false;function wakeMessage(t){$('wakeStatus').textContent=t}async function requestWake(){if(!prefs.wake){wakeMessage('Automatické udržení displeje je vypnuté.');return}if(!window.isSecureContext||!navigator.wakeLock){wakeMessage('Vyžaduje HTTPS a podporovaný prohlížeč.');return}if(document.visibilityState!=='visible'||lock||wakePending)return;wakePending=true;try{const acquired=await navigator.wakeLock.request('screen');if(!prefs.wake){await acquired.release();return}lock=acquired;wakeMessage('Displej je udržován rozsvícený.');acquired.addEventListener('release',()=>{if(lock===acquired){lock=null;wakeMessage('Systém uvolnil zámek displeje.')}})}catch{wakeMessage('Telefon nepovolil zámek displeje.')}finally{wakePending=false}}function releaseWake(){const old=lock;lock=null;if(old)old.release().catch(()=>{});wakeMessage('Automatické udržení displeje je vypnuté.')}document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')requestWake()});document.addEventListener('pointerdown',()=>requestWake(),{passive:true});setInterval(()=>{if(prefs.wake&&document.visibilityState==='visible'&&!lock)requestWake()},15000);
 const seasonalCanvas = document.getElementById('seasonalCanvas');
 const seasonContext = seasonalCanvas.getContext('2d');
+// Check the orientation-specific photo and keep the same phase if its wide/portrait file fails.
+let currentPhotoCheck;
+function checkScene(){
+ const el=document.querySelector('.backdrop'),theme=document.body.dataset.theme;
+ const phase=document.body.dataset.dayPhase;
+ if(!seasonalThemes.has(theme)){
+   currentPhotoCheck=null;el.style.removeProperty('--scene');return;
+ }
+ const source=getComputedStyle(document.body).getPropertyValue('--scene').trim();
+ const key=theme+'|'+phase+'|'+source;
+ if(currentPhotoCheck?.key===key)return;
+ el.style.removeProperty('--scene');
+ const filename=source.match(/url\(["']?([^"')]+)["']?\)/)?.[1];
+ if(!filename)return;
+ const ext=['spring','summer','alpine','festive'].includes(theme)?'webp':'jpg';
+ const base='assets/season-phases/'+theme+'-'+phase+'.'+ext;
+ const other=filename.includes('-portrait.')?'wide':'portrait';
+ const choices=[...new Set([filename,base,filename+'?repair=1',base.replace('.'+ext,'-'+other+'.jpg'),'season-'+({festive:'christmas',alpine:'winter'}[theme]||theme)+'.jpg'])];
+ const state=currentPhotoCheck={key,failed:false};
+ const probe=new Image();let i=0;
+ probe.onload=()=>{
+   if(state!==currentPhotoCheck)return;
+   if(i>0){
+     el.style.setProperty('--scene','url("'+choices[i]+'")');
+     if(['crystal','solarGlass'].includes(resolvedVisual()))refreshRing();
+   }
+ };
+ probe.onerror=()=>{
+   if(state!==currentPhotoCheck)return;
+   state.failed=true;
+   if(choices[++i])probe.src=choices[i];
+ };
+ probe.src=choices[0];
+}
+window.addEventListener('online',()=>{
+ if(currentPhotoCheck?.failed){currentPhotoCheck=null;syncFrame()}
+ loadStationArtwork();
+});
 const seasonalThemes = new Set(['spring','summer','autumn','winter','christmas','newyear','alpine','festive']);
 // Bulbs and star in the square Christmas photos, in source pixels.
 const christmasLights = [
@@ -1830,6 +1906,7 @@ function theme(key) {
 const photoChoices=load('photoChoices',{})||{};
 function frameKey(){return document.body.dataset.theme+(matchMedia('(orientation:portrait)').matches?'-p':'-l')}
 function syncFrame(){
+ checkScene();
  const k=document.body.dataset.theme,active=seasonalThemes.has(k)||k==='personal';
  $('photoOptions').hidden=!active;
  const choice=photoChoices[frameKey()];
@@ -2006,7 +2083,7 @@ function drawVisualPreviews(time=0){
   for(const canvas of panel.querySelectorAll('.visual-style canvas')){
     const w=canvas.clientWidth,h=canvas.clientHeight;
     if(w<1||h<1)continue;
-    if(canvas.width!==Math.round(w*scale)){canvas.width=Math.round(w*scale);canvas.height=Math.round(h*scale);}
+    if(canvas.width!==Math.round(w*scale)||canvas.height!==Math.round(h*scale)){canvas.width=Math.round(w*scale);canvas.height=Math.round(h*scale);}
     const ctx=canvas.getContext('2d');ctx.setTransform(scale,0,0,scale,0,0);ctx.clearRect(0,0,w,h);
     const style=resolvedVisual(canvas.parentElement.dataset.visual),size=Math.min(w,h);
     paintVisual(style,{preview:true,ctx,w,h,x:w/2,y:h/2,size,scale,t,dt:moving?dt:0,playing:true,moving,analysed:moving,bass,pulse:bass,energy,cyan,pink});
