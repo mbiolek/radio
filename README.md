@@ -185,3 +185,10 @@ Nová vizualizace „Mlhovinová koule“ přidává světelnou, pomalu se víř
 ## Rádio 1.9.15
 
 Oprava vykreslování Mlhovinové koule a izolace chyb jednotlivých náhledů. Pokud chybí soubor pro konkrétní orientaci, přehrávač zkusí základní fotografii stejného prostředí a denní fáze. Názvy místních ikon jsou dostupné i při výpadku souboru station-artwork.json. Service worker instaluje nezbytné soubory odděleně od obrázků a opakuje neúspěšné načítání na vyžádání. Uložená data uživatelů se nemění.
+
+
+## Rádio 1.9.16
+
+Osm fotografických náhledů je přímo v HTML. Lišta má o něco větší loga a aktivní stanice je zvýrazněná. V krátkém zobrazení na šířku zabírá logo uvnitř Křišťálové a Mlhovinové koule 35 % kratší strany vizualizace. Velikost koulí a pulzování se nemění.
+
+Zimní noc na šířku používá novou rekonstrukci stejné scény v rozlišení 1774 × 887. Původní fotografie zůstává jako záloha. Na šířku se při zapnuté volbě Jemné doostření více zvýrazní hrany. Výslednou kvalitu při zrcadlení ovlivňuje i rozlišení a komprese přenosu do televize.
